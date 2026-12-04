@@ -20,7 +20,7 @@ The timeline shows stories, not facts. A story is what someone said happened; th
 
 `schema.md` gives the shape of every data file; each pipeline stage's module docstring (its `--help`) is its contract: read it before editing or running the stage.
 
-- `data/stories/<slug>.json`: one story each, the heart of the project. Its `plain` telling is written by `explain.py` for an adult who follows the news (`prompts/explain.md` states the reader), `plain_by: "hand"` when a person wrote it. Its `discussion` (`debunk`, `rebunk`, `note` and `source` entries) is written by hand; recording a debunk asserts nothing about who is right.
+- `data/stories/<slug>.json`: one story each, the heart of the project. Its `plain` telling is written by `explain.py` for an adult who follows the news (`prompts/explain.md` states the reader), `plain_by: "hand"` when a person wrote it. Its `discussion` holds `debunk`, `rebunk` and `note` entries written by hand and the `source` entries `sources.py` writes; recording a debunk asserts nothing about who is right.
 - `data/notes/<story id>.json`: viewer notes on a story, pulled by hand from the page's artifact database and folded into the story by a person (`README.md`, To fold viewer notes). Notes on the page as a whole (the db's `feedback` collection) are read with ArtifactData by the session that acts on them and enter the repo only when a person acts on one, as a change or a line in `notes/`.
 - `data/people/`, `data/episodes/<video id>.json`, `data/documents/`: the tellers, the episodes, the public documents.
 - `data/eras.json`, `data/places.json`: the timeline's axes, hand-edited. `data/place-aliases.json`, `data/person-aliases.json`: free-text places and name spellings to ids.
@@ -49,7 +49,7 @@ A story's independent tellers (one who cites another teller is a repetition; cit
 - An explain shard run (`--shard i/n`) is restarted after any pipeline fix: a running shard keeps the code it started with.
 - A story is edited by hand in its JSON when the pipeline gets it wrong; `check.py` keeps hand edits honest.
 - Quotes are verbatim from the captions, with the video id and the time code: a substring of the caption text with the `[h:mm:ss]` prefixes stripped and whitespace collapsed, case and punctuation exact. A paraphrase is marked as one.
-- The repo is public: no tracked text file holds a path on one machine, and a folder the code needs comes from an environment variable with no default (`check.py`, `public_tree_problems`).
+- The repo is public: no tracked text file holds a path on one machine, no tracked file outside the corpus, the built data and the third-party evidence holds a note on how one machine's tools are set up, and a folder the code needs comes from an environment variable with no default (`check.py`, `public_tree_problems`).
 - Git: commit after each piece of work; `origin` is the GitHub repo `John-Therrien-WA/NHI-timeline`; push at the end of a session; never force-push.
 - Prior art and the hazard list (what must never be stated as fact, the platforms' labelling rules) live in `notes/` and are read before anything is published.
 
@@ -57,6 +57,6 @@ A story's independent tellers (one who cites another teller is a repetition; cit
 
 Each item: where, what is wrong or missing, the fix, the cheapest check.
 
-- `pipeline/check.py:186` (`MACHINE_HOME`) still misses three spellings of a home-folder path in code: the macOS users folder written in backticks with no slash after it, a `getenv` call with spaces inside its parentheses around the quoted name, and the Linux home root. Fix: add the three to the pattern, each literal split as the others are. Check: a throwaway probe line of each spelling matches, and `check` still passes on the tracked tree.
-- `public_tree_problems` (`pipeline/check.py:192`) has no test of its own; it runs only inside the full check (`:2348`). Fix: one `check --fixture` case that plants a tracked file with a machine path and expects the refusal naming it.
+- `pipeline/check.py:187` (`MACHINE_HOME`) still misses three spellings of a home-folder path in code: the macOS users folder written in backticks with no slash after it, a `getenv` call with spaces inside its parentheses around the quoted name, and the Linux home root. Fix: add the three to the pattern, each literal split as the others are. Check: a throwaway probe line of each spelling matches, and `check` still passes on the tracked tree.
+- `public_tree_problems` (`pipeline/check.py:193`) has no test of its own; it runs only inside the full check (`:2349`). Fix: one `check --fixture` case that plants a tracked file with a machine path and expects the refusal naming it.
 - `site/js/desktop.js:27`: before the kit is up, a failure shows in the page's own toast, a second status surface beside the kit's status line. Fix, if the set's rule is one surface: show it in the kit's boot failure line instead.

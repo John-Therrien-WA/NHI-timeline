@@ -191,7 +191,7 @@ The document fold is one fictional log under two titles. The harbour log is held
 extraction credits both titles in one telling. Unfolded, the lantern counts two credited documents and
 the flare two document tellings, both above their `attestation` in expect.json. `data/document-folds.json`
 folds the short id into the full one, which runs after sources and before the person fold: under
-`documents_fold` in expect.json the member's file and text are gone, the canonical keeps its date, takes the
+`documents_fold` in expect.json the member's file and text are gone (`absent_documents`), the canonical keeps its date, takes the
 member's url and attests and carries it as an alias, its text holds both passages under `[3]` and `[4]`, and
 both stories name only the canonical (no telling credits it twice); merge, run again in the second pass, must
 not bring the member back, and a second fold changes nothing. `check.document_fold_problems` (inside the check

@@ -1,6 +1,6 @@
 """Candidates into stories.
 
-    uv run python -m pipeline.merge [--root DIR]
+    uv run python -m pipeline.merge [episode ...] [--root DIR]
 
 Reads every data/candidates/<episode>.json, in episode date order then file order (the order
 link.py links in, so a story a candidate creates exists before a later candidate's `same` names

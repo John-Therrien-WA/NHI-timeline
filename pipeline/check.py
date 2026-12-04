@@ -55,8 +55,9 @@ the built data and the third-party evidence (`MACHINE_NOTE_EXEMPT`) no note on h
 `MACHINE_NOTE`, `public_tree_problems`).
 
 --fixture copies tests/fixtures/ to a temporary directory and runs the whole chain there with the
-prepared answers, no `claude -p` and no fetch; checks the result against tests/fixtures/expect.json and
-that every prepared answer was asked for; runs every stage again and verifies that nothing was asked
+prepared answers and no `claude -p`; checks the result against tests/fixtures/expect.json and
+that every prepared answer was asked for; runs both link modes, merge, clips, sources, documents --fold, people --fold, score and
+explain again and verifies that nothing was asked
 and nothing changed; and runs the `*_problems` cases. tests/fixtures/README.md says what each case
 proves, and every `*_problems` case run_fixture or expectations calls must be named there. Every
 temporary folder the check makes (`TEMP_PREFIXES`) is removed when its case ends, on success or

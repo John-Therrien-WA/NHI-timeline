@@ -115,7 +115,7 @@ run `check` and `build` again.
 ## The page
 
 The page in `site/` is the timeline in 3D, plain HTML, CSS and JS with three.js 0.170.0 from jsDelivr (the
-one CDN), run locally from `site/` as it stands and published from the desktop-app kit's build of it (below).
+one CDN), run locally from `site/` as it stands and published from the desktop-app kit's build of it (To publish the page, above).
 Locally the page has no `<title>` (the build writes it from `app.json`) and its six `kit/` scripts, which it
 loads first in the kit's `page.json` order, are not there (a 404 each, which the page passes over: only the
 published page uses them; the build puts them beside the page, and they are never copied into this repo),

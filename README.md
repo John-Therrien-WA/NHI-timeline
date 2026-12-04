@@ -6,9 +6,7 @@ An interactive timeline of the stories told about non-human intelligence and dis
 
 Python 3.12 and `uv`; `yt-dlp` and `claude` on the path for the first two steps. No dependencies
 beyond the standard library; `../creator-watch` checked out beside this repo, with its `.venv` and
-keys file, for the Gemini fallback only. The link pass works in groups of about ten candidates per
-`claude -p` call (`--batch N`, default 10), saving the candidate file after each group, so a killed
-run picks up at the first candidate without a `link`.
+keys file, for the Gemini fallback only. Each stage's `--help` is its full contract.
 
 Where `uv run` cannot start, each line is `.venv/bin/python -m pipeline.<stage>`.
 
@@ -36,41 +34,6 @@ python3 -m http.server -d site 8000                     # or over http (reads si
 A long explain run splits into n background runs side by side, `explain --all --shard 1/4` to
 `--shard 4/4`: each takes every fourth story of the ordered list from its own start, so together they
 cover the list once over disjoint sets.
-
-The page in `site/` is the timeline in 3D, plain HTML, CSS and JS with three.js from jsDelivr, run locally from
-`site/` as it stands and published from the kit's build of it (below). Locally the page has no `<title>` (the build
-writes it from `app.json`) and its six `kit/` scripts, which it loads first in the kit's `page.json` order, are not there (a 404 each, which the page passes over: only the
-published page uses them), and it shows the pictures under `site/images/`: `index.html`, `style.css`, `app.js` (the controller) and `js/` (`model.js` the data
-check, the score recomputed at the reader's institutional trust and the tiers; `cards.js` the picture
-cards, `corridor.js` and `globe.js` the two views (a story with pictures shows them as cards, in place of
-its sphere in the corridor and above its marker on the globe); `panel.js` the story panel; `notes.js` the notes box; `desktop.js` the page as a desktop app). The corridor is the
-default view: time runs ahead, stretched where many stories are told, the angle is the kind or the
-region, and the rings are the tiers. The globe is the second view: regions as patches sized by story
-count, eras as shells. `M` switches; the keys are listed on the page. On a phone or tablet (a coarse
-pointer) the page shows a touch pad and touch guidance instead of the keys: one finger looks around,
-two fingers move along time in the corridor and pinch the globe. A link may carry
-`#story=<id or alias>`, `mode=globe`, `rail=time|kind|strength|links`, `trust=<0.5 to 1.25>` and
-`touch` (the touch layer on a computer);
-`?data=<path>` loads another data file from a relative path beside the page (a `.js` defining
-`window.NHI_DATA`, or JSON over http), for a test copy. The plain tellings come in a second file the
-page loads after its first draw, from the data file's folder: `plain.json` over http, `plain.js`
-(`window.NHI_PLAIN`) from disk or beside a `.js` data file; until it arrives the panel shows the
-story without its plain telling. At load the page recomputes every attestation
-and score from the profiles and refuses to draw when they differ from the stored values. Published as an artifact with the `db` capability,
-the notes box saves to the collection `notes`; anywhere else it copies the note as text. The published page
-also carries the `desktop` capability: "Install as app" (in the Claude desktop app's artifact menu, or the kit's offer in
-the page's footer where the install is available) makes it an app with its own window, Dock icon and application menu. The menu,
-its keys and the window come from the desktop-app kit's `KitApp` (`kit/app.js`, which the app build puts beside the
-page), in the order every app of the set has: File, Edit, View (Corridor on Cmd-1, Globe on Cmd-2, the view's moves, the
-legend and keys, the trust reset, then Reload on Shift-Cmd-R, zoom and full screen), Story (Back and Forward over the
-stories visited, find, Copy Link to This Story, the rails), Window, Help (About, the page in the browser, the source on
-GitHub). Every menu key holds Command or Control, and the page's plain keys stay its own. As in every app of the set, `f` is
-feedback mode wherever the page is published (in the installed app Help > Feedback Mode too): a click marks a control, a drag loops an area, and copy
-prompt takes the tickets out; a page without an engine keeps them in the browser (the kit's `feedback.local`), so a
-reload keeps them; so `G` flattens the globe. `C`
-angles the corridor here, where the set's other apps give it to loop: this page has no loop. The notes box (saved to
-the artifact's database) stays how the page's viewers leave notes on a story or on the page. `app.json` lists no
-permission, and `check` keeps it so.
 
 Run the first command once after any change to the pipeline; it must print `check: ok (fixture)`.
 It and the review stage read what a published artifact allows a file from the desktop-app kit's `limits.json`, in the
@@ -149,3 +112,45 @@ To fold viewer notes: pull the page's saved notes into `data/notes/<story id>.js
 worth keeping into a `discussion` entry or another edit of the story by hand, mark it `folded` or `dropped`, then
 run `check` and `build` again.
 
+## The page
+
+The page in `site/` is the timeline in 3D, plain HTML, CSS and JS with three.js 0.170.0 from jsDelivr (the
+one CDN), run locally from `site/` as it stands and published from the desktop-app kit's build of it (below).
+Locally the page has no `<title>` (the build writes it from `app.json`) and its six `kit/` scripts, which it
+loads first in the kit's `page.json` order, are not there (a 404 each, which the page passes over: only the
+published page uses them; the build puts them beside the page, and they are never copied into this repo),
+and it shows the pictures under `site/images/`. The files: `index.html`, `style.css`, `app.js` (the
+controller) and `js/`, each with a header comment saying what it does. The corridor is the default view: time runs ahead,
+stretched where many stories are told, the angle is the kind or the region, and the rings are the tiers.
+The globe is the second view: regions as patches sized by story count, eras as shells. `M` switches; the
+keys are listed on the page. On a phone or tablet (a coarse pointer) the page shows a touch pad and touch
+guidance instead of the keys: one finger looks around, two fingers move along time in the corridor and
+pinch the globe.
+
+A link may carry `#story=<id or alias>`, `mode=globe`, `rail=time|kind|strength|links`,
+`trust=<0.5 to 1.25>`, `about` (the About overlay open), `nohint` (it and the keys closed) and `touch` (the
+touch layer on a computer); the page replaces the hash, never pushes it, so a browser keeps one history
+entry. Over http the page reads `data.json`, and `assets.json` from the data file's folder when present
+(a 404 is no map); from disk it reads `data.js` (`window.NHI_DATA`), the same object, because a page from
+disk cannot fetch. `?data=<path>` loads another data file from a relative path beside the page, for a
+test copy. The plain tellings come in a second file the page loads after its first draw, from the data
+file's folder: `plain.json` over http, `plain.js` (`window.NHI_PLAIN`) from disk or beside a `.js` data
+file; until it arrives the panel shows the story without its plain telling. At load the page recomputes
+every attestation and score from the profiles and refuses to draw when they differ from the stored values.
+
+Published as an artifact with the `db` capability, the notes box saves to the collection `notes` (the
+page's own box to `feedback`); anywhere else it copies the note as text. The published page also carries
+the `desktop` capability: "Install as app" (in the Claude desktop app's artifact menu, or the kit's offer
+in the page's footer where the install is available) makes it an app with its own window, Dock icon and
+application menu. The menu, its keys and the window come from the desktop-app kit's `KitApp`
+(`kit/app.js`), in the order every app of the set has: File, Edit, View (Corridor on Cmd-1 and Globe on
+Cmd-2 as a radio pair, the view's moves, the legend and keys, the trust reset, then Reload on Shift-Cmd-R,
+zoom and full screen), Go (Back on Cmd-[ and Forward on Cmd-] over the stories and views visited), Story
+(find, Copy Link to This Story, the rails), Window, Help (How to Read the Timeline beside the kit's About,
+the page in the browser, the source and data on GitHub). Every menu key holds Command or Control, so the
+page's plain keys stay its own. As in every app of the set, `f` is feedback mode wherever the page is
+published (in the installed app Help > Feedback Mode too): a click marks a control, a drag loops an area,
+and copy prompt takes the tickets out; a page without an engine keeps them in the browser (the kit's
+`feedback.local`), so a reload keeps them; so `G` flattens the globe. `C` angles the corridor here, where
+the set's other apps give it to loop: this page has no loop. `app.json` lists no permission, and `check`
+keeps it so.

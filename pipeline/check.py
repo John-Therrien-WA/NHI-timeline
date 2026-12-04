@@ -54,58 +54,13 @@ listed: `warned_pairs`). The repo is public: every text file git tracks holds no
 the built data and the third-party evidence (`MACHINE_NOTE_EXEMPT`) no note on how its tools are set up (the words of
 `MACHINE_NOTE`, `public_tree_problems`).
 
---fixture copies tests/fixtures/ to a temporary directory and runs the chain with the prepared
-answers, no `claude -p` (`explain.json` stands in for the explain stage): the episodes without a `links/<id>.json` are extracted and merged unlinked
-(the corpus as it stood before linking), `link --existing` folds and relates their stories with
-`links/existing.json`, then the episodes with a links file are extracted, linked in one run (so
-one can join a story another creates; each episode's candidates in groups of ten, one prepared
-answer per group) and merged; clips (judged with `clips.json`), sources (`sources/manifest.json`, its
-text served from `sources/served/`), documents --fold, people --fold, score, explain (every story without a hand-written `plain`) and build follow. It checks the result and that every prepared link and clips answer was asked for, then
-runs both link modes, merge, clips, sources, documents --fold, people --fold, score and explain again and verifies that nothing was asked and nothing
-changed. Last it checks `tests/fixtures/expect.json`: the time codes given candidates must have
-(the nearest of two occurrences, quotes across a `>>` or a bracketed tag), the people that must not
-exist (a spelling the person aliases fold), the host and guests `captions.host_and_guests` must take
-from each title, that `captions --refill` fills only host and guests, and that the extraction
-prompt carries the episode's title and date lines; then every story the chain made, with its tier,
-`contradicted` flag and attestation (and for some its years, aliases, episodes, the tellings that
-carry a `difference` and a telling's `as_told`), every story's `discussion` length and `notes_open`
-in site/data.json (0 when expect.json gives none), that site/plain.json carries for every story in
-site/data.json the `plain` telling `explain.json` gives it, or its own hand-written one (the stories `plain_by_hand`
-lists, which keep `plain_by`), that `link.fold` appends a folded story's
-discussion to the survivor's in order, that a group call of `link` resolves `#n` to the story an
-earlier telling of the group ends in, asks a refused group once more with a note, stops on a
-second refusal and resumes after a killed run, the candidates `link` downgraded, and one name
-resolved against the fixture's person aliases and the repo's, which must differ. For the clips
-stage: the ledger's verdicts (`clips`), the tellings that must carry `replay_of` and `teller_was`
-(`replays`) and a story's independent tellers (`tellers`); that a hand-marked `not-a-clip` restores
-the teller and a second apply puts it back; and, with a fake model, that a refused clips answer is
-asked once more with a note and a second refusal stops the run; that a first-hand replay never
-lifts a speaker whose own telling is second-hand; and which person ids the near-duplicate warning pairs.
-For the person fold: the members absent, the canonical's name and aliases in its file and in
-site/data.json, the cites of a telling whose self-cite the fold dropped, and on a tiny root of its own
-every refusal named before anything is written, a new canonical created and a headshot moved.
-For the document fold (`documents_fold`, `absent_documents`): the member absent, the canonical's title,
-aliases and filled url, its text holding both members' passages, the tellings crediting the canonical once,
-and on a tiny root of its own (`document_fold_refusal_problems`) every refusal named before anything is
-written, a passages text renamed and two merged, a manifest id rewritten, and merge and sources resolving
-an alias to the canonical.
-A story that still carries the retired `summary` field is refused by name, and so is a built story in
-site/data.json whose keys are not build.STORY_KEYS. On a copy with the stage's
-plain tellings removed, `explain --shard 1/2` and `--shard 2/2` explain disjoint halves of the ordered list
-that together match the full run, and a malformed shard is refused. Every `*_problems` case
-run_fixture or expectations calls must be named in tests/fixtures/README.md. Every temporary folder the
-check makes (`TEMP_PREFIXES`) is removed when its case ends, on success or failure; `--keep-temp` keeps
-them and prints each path. A fixture run that fails on a broken copy leaves none behind
-(`temp_cleanup_problems`).
-For the sources stage: the documents,
-text files, tellings, source notes and images manifest under `sources`, the documents a story's
-block in site/data.json carries with their provenance, a note-only document among them
-(`site_documents`), the lines explain sends the model (a note-only note marked as from a disputed
-document), and on a copy of the root the passages path, the slug rule and every refusal
-(`source_ingest_problems`: among them a note-only entry with a teller, a kind or no `differs`, or on
-a document without a provenance, the last after a valid entry, each written nothing), and that check
-refuses a note-only document whose provenance is removed or blank, or that shares its url with
-another document of a different provenance.
+--fixture copies tests/fixtures/ to a temporary directory and runs the whole chain there with the
+prepared answers, no `claude -p` and no fetch; checks the result against tests/fixtures/expect.json and
+that every prepared answer was asked for; runs every stage again and verifies that nothing was asked
+and nothing changed; and runs the `*_problems` cases. tests/fixtures/README.md says what each case
+proves, and every `*_problems` case run_fixture or expectations calls must be named there. Every
+temporary folder the check makes (`TEMP_PREFIXES`) is removed when its case ends, on success or
+failure; `--keep-temp` keeps them and prints each path.
 """
 from __future__ import annotations
 

@@ -73,7 +73,8 @@ these (time codes, people that must not exist; under `stories` every story's tie
 flag and attestation, and for the vault its aliases, the tellings that carry a `difference` and the
 `as_told` years; the downgraded candidates; "Beau Fixture" resolving to `bo-fixture` against this
 root and to `beau-fixture` against the repo's), and the host and guests `captions.host_and_guests`
-must take from a set of invented titles.
+must take from a set of invented titles; the check also proves that `captions --refill` fills only host
+and guests, and that the extraction prompt carries the episode's title and date lines.
 
 Two images ride along, both drawn stand-ins a few hundred bytes to a kilobyte in size: a
 `place-then` photograph of Mount Fictus filed under the vault's alias id

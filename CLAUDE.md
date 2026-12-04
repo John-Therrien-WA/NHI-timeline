@@ -57,6 +57,6 @@ A story's independent tellers (one who cites another teller is a repetition; cit
 
 Each item: where, what is wrong or missing, the fix, the cheapest check.
 
-- `pipeline/check.py:231` (`MACHINE_HOME`) still misses three spellings of a home-folder path in code: the macOS users folder written in backticks with no slash after it, a `getenv` call with spaces inside its parentheses around the quoted name, and the Linux home root. Fix: add the three to the pattern, each literal split as the others are. Check: a throwaway probe line of each spelling matches, and `check` still passes on the tracked tree.
-- `public_tree_problems` (`pipeline/check.py:237`) has no test of its own; it runs only inside the full check (`:2393`). Fix: one `check --fixture` case that plants a tracked file with a machine path and expects the refusal naming it.
+- `pipeline/check.py:186` (`MACHINE_HOME`) still misses three spellings of a home-folder path in code: the macOS users folder written in backticks with no slash after it, a `getenv` call with spaces inside its parentheses around the quoted name, and the Linux home root. Fix: add the three to the pattern, each literal split as the others are. Check: a throwaway probe line of each spelling matches, and `check` still passes on the tracked tree.
+- `public_tree_problems` (`pipeline/check.py:192`) has no test of its own; it runs only inside the full check (`:2348`). Fix: one `check --fixture` case that plants a tracked file with a machine path and expects the refusal naming it.
 - `site/js/desktop.js:27`: before the kit is up, a failure shows in the page's own toast, a second status surface beside the kit's status line. Fix, if the set's rule is one surface: show it in the kit's boot failure line instead.

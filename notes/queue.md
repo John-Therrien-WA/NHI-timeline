@@ -136,7 +136,9 @@ Every American Alchemy video (the channel `@JesseMichels`, listed with `yt-dlp -
 | 2026-09-29 | 16 Alien Bodies Crashed HERE… And We Just Found PROOF | `OZ_oCpKYQJ0` | 1:51 | done |  |
 | 2026-10-07 | Secretary Of Energy Breaks Silence on UFOs | `1F7DHbSbgbQ` | 1:49 | done | Members-only on 2026-10-08; podcast feed date (stationlm.com). |
 | 2026-10-14 | “AI Is ALIEN Technology!” -Whistleblower Reveals TRUTH | `h6zMVkncTsE` | 2:53 | done |  |
-| 2026-10-31 | Meet The Scientist That Says The Sun Is Alive (And Monitoring Earth!) | `uvRzhb2Pef4` | 2:17 | to run | Rupert Sheldrake. YouTube asks for a sign-in; no captions yet. |
+| 2026-10-21 | Religious Scholar: “UFO Disclosure Is THE APOCALYPSE!” | `wuVIWaU2k_A` | 2:56 | to run | YouTube asks for a sign-in, and at 2:56 it is longer than the Gemini fallback's two hours a day; no captions yet. |
+| 2026-10-27 | There’s A Cosmic War Going On Above Your Head (Jason Jorjani Part 3) | `QjU7FfTcACE` | 2:37 | to run | Jason Jorjani. YouTube asks for a sign-in, and at 2:37 it is longer than the Gemini fallback's two hours a day; no captions yet. |
+| 2026-10-31 | Meet The Scientist That Says The Sun Is Alive (And Monitoring Earth!) | `uvRzhb2Pef4` | 2:17 | to run | Rupert Sheldrake. YouTube asks for a sign-in, and at 2:17 it is longer than the Gemini fallback's two hours a day; no captions yet. |
 | 2026-11-06 | Japan’s Defense Minister BREAKS SILENCE On UFOs | `U3bNSUiCvPg` | 1:00 | done | Five Japanese lawmakers; the UAP caucus. |
 | 2026-11-11 | Founder Of Israeli Space Force Says We Have Agreement With Aliens | `jMJDFndJAwc` | 1:40 | done | Jonathan Caplan KC; the palace, MJ-12, Haim Eshed. |
 | 2026-11-16 | Lifelong Abductee Reveals Alien AGENDA! | `4zd4LhS1WpM` | 2:55 | done | Steve Aspin. |
@@ -145,8 +147,6 @@ Every American Alchemy video (the channel `@JesseMichels`, listed with `yt-dlp -
 | 2026-12-05 | There’s a UFO Buried Underneath THIS House In Estonia! | `WRNngby7hk8` | 1:25 | done | Mart Sander; Object M in Merivälja. |
 | 2026-12-12 | President’s Journal Confirms: 300-Person Spacecraft & "People on Venus" | `M6tnYsvAD8g` | 2:14 | done | Jason Samosa; the World Commerce Corporation. |
 | 2026-12-17 | The White House Staffer Who Channeled Aliens (Then Vanished) | `wE_hmeP-Q30` | 2:16 | done | Greg Mallozzi; Valerie Ransone. |
-| after 2026-10-14 | (title not read yet) | `QjU7FfTcACE` | 2:37 | to run | YouTube asks for a sign-in; no captions yet. |
-| after 2026-10-14 | (title not read yet) | `wuVIWaU2k_A` |  | to run | YouTube asks for a sign-in; no captions yet. |
 
 ## Not in the corpus: 18 videos
 

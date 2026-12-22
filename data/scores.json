@@ -18,16 +18,16 @@
   "median_floor": 0.5,
   "median_attestation": 0.5,
   "tiers": {
-    "well-attested": 362,
+    "well-attested": 363,
     "told-by-several": 154,
-    "told-once": 6128
+    "told-once": 6127
   },
   "counts": {
     "stories": 6644,
-    "tellings": 9566,
-    "independent_tellers": 7294,
+    "tellings": 9569,
+    "independent_tellers": 7295,
     "repetitions": 352,
-    "documents": 2416,
+    "documents": 2418,
     "contradicted": 0,
     "by_kind": {
       "cosmology": 128,
@@ -159899,25 +159899,26 @@
       }
     },
     "townsend-brown-s-electrogravitics-experiments-in-the-late-19-1928": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
+      "attestation": 2.5,
+      "score": 5.0,
+      "tier": "well-attested",
       "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
+        "independent_tellers": 2,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 1,
         "host": 0,
-        "documents": 0,
+        "documents": 2,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "researcher",
+        "strongest_kind": "firsthand",
         "tellers": [
-          "steven-greer"
+          "steven-greer",
+          "thomas-townsend-brown"
         ],
         "episodes": [
           "areO7Mej44E"

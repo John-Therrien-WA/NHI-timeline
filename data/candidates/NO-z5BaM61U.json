@@ -1,0 +1,886 @@
+{
+  "episode": "NO-z5BaM61U",
+  "captions": "sources/captions/NO-z5BaM61U.en.txt",
+  "model": "sonnet",
+  "chunks": 1,
+  "candidates": [
+    {
+      "title": "Takano borrows NASA hardware for Cosmo Isle for 100 years",
+      "story_kind": "program",
+      "years_text": "1990s",
+      "years": {
+        "from": 1990,
+        "to": 1999
+      },
+      "place_text": "NASA storage facility, USA; Cosmo Isle, Hakui, Japan",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "Takeno says when he filled out the loan form, it asked how long he wanted the artifacts for. So he wrote 10 decades.",
+      "from_s": 458.0,
+      "to_s": 469.0,
+      "cites": [
+        "Takano Josen"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Cernan tells Takano he was told never to come back to the moon",
+      "story_kind": "encounter",
+      "years_text": "1972 (Apollo 17)",
+      "years": {
+        "from": 1972,
+        "to": 1972
+      },
+      "place_text": "The moon",
+      "teller": "Takano Josen",
+      "kind": "secondhand",
+      "quote": "And and his answer was they said to me never come back again.",
+      "from_s": 550.0,
+      "to_s": 555.0,
+      "cites": [
+        "Gene Cernan"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Cernan's photo of artificial structures on the far side of the moon",
+      "story_kind": "document",
+      "years_text": "Apollo 17 era",
+      "years": null,
+      "place_text": "Far side of the moon",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "He said that Cernan saw structures on the far side of the moon and that he gave Takeno a photo of them.",
+      "from_s": 5348.0,
+      "to_s": 5364.0,
+      "cites": [
+        "Takano Josen",
+        "Gene Cernan"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Apollo 17 transcript: Cernan sees a flashing rotating object",
+      "story_kind": "sighting",
+      "years_text": "1972",
+      "years": {
+        "from": 1972,
+        "to": 1972
+      },
+      "place_text": "Space, Apollo 17 mission",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Mid-mission, Cernan spots a bright object flashing [music] in the distance. He's adamant it's not nearby particles, but something pulsing in a regular pattern, clearly rotating.",
+      "from_s": 652.0,
+      "to_s": 663.0,
+      "cites": [
+        "Gene Cernan"
+      ],
+      "documents": [
+        "Apollo 17 transcript",
+        "2026 Pentagon UFO file drop"
+      ]
+    },
+    {
+      "title": "Stargate remote viewers warned not to look further",
+      "story_kind": "program",
+      "years_text": "Cold War era",
+      "years": null,
+      "place_text": "USA; the moon",
+      "teller": "Takano Josen",
+      "kind": "researcher",
+      "quote": "例えば スター ゲート プロジェクト は これ CIA が 中心 に なって やっ て た やつ で あの エクストラ センサー、 ま 超 超 能力 者 を 使っ て やっ た 実験 で も これ 以上 見る な。",
+      "from_s": 741.0,
+      "to_s": 755.0,
+      "cites": [
+        "Ingo Swann"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Ingo Swann remote views bases and humanoids on the moon",
+      "story_kind": "program",
+      "years_text": "1975",
+      "years": {
+        "from": 1975,
+        "to": 1975
+      },
+      "place_text": "Underground facility; dark side of the moon",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "According to Swann's book, Penetration, in 1975, he was recruited by a mysterious man he calls [music] Mr. Axelrod.",
+      "from_s": 798.0,
+      "to_s": 807.0,
+      "cites": [
+        "Ingo Swann",
+        "Mr. Axelrod"
+      ],
+      "documents": [
+        "Penetration"
+      ]
+    },
+    {
+      "title": "NASA UFO code words: bogey, skunk, Santa Claus",
+      "story_kind": "testimony",
+      "years_text": "Gemini and Apollo era",
+      "years": null,
+      "place_text": "NASA space missions",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "Because you don't say UFO, not to Houston. You say bogey. You say skunk. You say Santa Claus. Or maybe you say moon pigeons.",
+      "from_s": 953.0,
+      "to_s": 965.0,
+      "cites": [
+        "Takano Josen",
+        "Gene Cernan"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Gemini 7 bogey at 10 o'clock high",
+      "story_kind": "sighting",
+      "years_text": "1965",
+      "years": {
+        "from": 1965,
+        "to": 1965
+      },
+      "place_text": "Earth orbit, Gemini 7",
+      "teller": "Frank Borman",
+      "kind": "firsthand",
+      "quote": "So we have a bogie at 10:00 high.",
+      "from_s": 986.0,
+      "to_s": 989.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Apollo 8: 'there is a Santa Claus'",
+      "story_kind": "sighting",
+      "years_text": "1968",
+      "years": {
+        "from": 1968,
+        "to": 1968
+      },
+      "place_text": "Lunar orbit, Apollo 8",
+      "teller": "Jim Lovell",
+      "kind": "firsthand",
+      "quote": "Please be informed there is a Santa Claus.",
+      "from_s": 1069.0,
+      "to_s": 1072.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Donna Hare: Santa Claus was the code word for the craft",
+      "story_kind": "testimony",
+      "years_text": "Apollo era",
+      "years": null,
+      "place_text": "Building 8, Johnson Space Center",
+      "teller": "Donna Hare",
+      "kind": "firsthand",
+      "quote": "And I think that and this is the best of my memory that the code word [music] was Santa Claus for these",
+      "from_s": 1105.0,
+      "to_s": 1112.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Donna Hare shown a UFO photo to be airbrushed",
+      "story_kind": "testimony",
+      "years_text": "Apollo era",
+      "years": null,
+      "place_text": "Building 8 photo lab, Johnson Space Center",
+      "teller": "Donna Hare",
+      "kind": "firsthand",
+      "quote": "And he said, well, we always have to airbrush them out before we sell them to the public.",
+      "from_s": 1307.0,
+      "to_s": 1311.0,
+      "cites": [
+        "unnamed photo lab colleague"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Three craft on the moon when the astronauts landed",
+      "story_kind": "sighting",
+      "years_text": "Apollo era",
+      "years": null,
+      "place_text": "The moon",
+      "teller": "Donna Hare",
+      "kind": "secondhand",
+      "quote": "He said that a lot of them talked about their experience in seeing these craft follow them. I believe there was three on the moon when they landed.",
+      "from_s": 1390.0,
+      "to_s": 1400.0,
+      "cites": [
+        "unnamed man from the astronaut quarantine zone"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Gary McKinnon hacks NASA and sees a cigar-shaped object",
+      "story_kind": "testimony",
+      "years_text": "early 2000s",
+      "years": {
+        "from": 2000,
+        "to": 2003
+      },
+      "place_text": "UK; Building 8, Johnson Space Center",
+      "teller": "Gary McKinnon",
+      "kind": "firsthand",
+      "quote": "And then suddenly there's a big straight kind of silvery line that is coming down. Then that's I guess what they now call a Tic Tac, but it's what we used to call cigar-shaped object.",
+      "from_s": 1362.0,
+      "to_s": 1378.0,
+      "cites": [
+        "Donna Hare"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Takano copies NASA UFO footage and puts it in a video game",
+      "story_kind": "testimony",
+      "years_text": "early to mid 1990s",
+      "years": {
+        "from": 1990,
+        "to": 1993
+      },
+      "place_text": "Johnson Space Center, Houston; Japan",
+      "teller": "Takano Josen",
+      "kind": "firsthand",
+      "quote": "NASA が あの 密か に 隠し て た UFO 映像 が ここ に 詰まっ て る。 みんな で この ゲーム 会話 しよう ねっ て いう。",
+      "from_s": 1592.0,
+      "to_s": 1603.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "1996 PlayStation game as lead to the smuggled footage",
+      "story_kind": "document",
+      "years_text": "1996",
+      "years": {
+        "from": 1996,
+        "to": 1996
+      },
+      "place_text": "Japan",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "There's a 1996 Japanese PlayStation [music] game called Junichi Yaoi Top Secret Project Chase the UFO.",
+      "from_s": 1651.0,
+      "to_s": 1662.0,
+      "cites": [
+        "Junichi Yaoi",
+        "Takano Josen"
+      ],
+      "documents": [
+        "Junichi Yaoi Top Secret Project Chase the UFO"
+      ]
+    },
+    {
+      "title": "Takano confronts Edward Teller with UFO project documents",
+      "story_kind": "encounter",
+      "years_text": "1980s-1990s",
+      "years": {
+        "from": 1980,
+        "to": 1999
+      },
+      "place_text": "San Jose, California",
+      "teller": "Takano Josen",
+      "kind": "firsthand",
+      "quote": "え、 先生 は これまで アメリカ の 空軍 の UFO プロジェクト に 全部 関わっ て き て ます よ ね。 プロジェクト ブルー ブック を 除い て は。",
+      "from_s": 1968.0,
+      "to_s": 1979.0,
+      "cites": [
+        "Edward Teller"
+      ],
+      "documents": [
+        "Project Sign documents",
+        "Project Grudge documents"
+      ]
+    },
+    {
+      "title": "1949 Los Alamos meeting on the green fireballs with Teller",
+      "story_kind": "document",
+      "years_text": "1949",
+      "years": {
+        "from": 1949,
+        "to": 1949
+      },
+      "place_text": "Los Alamos, New Mexico",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "A declassified report from February 16th, [music] 1949 by Commander Richard Mandelcorn. The subject line names Project Grudge",
+      "from_s": 2014.0,
+      "to_s": 2026.0,
+      "cites": [
+        "Richard Mandelcorn",
+        "Edward Teller"
+      ],
+      "documents": [
+        "February 16, 1949 report by Commander Richard Mandelcorn"
+      ]
+    },
+    {
+      "title": "Project Twinkle and La Paz's call to collect specimens",
+      "story_kind": "program",
+      "years_text": "1949",
+      "years": {
+        "from": 1949,
+        "to": 1949
+      },
+      "place_text": "New Mexico",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "In a follow-up memo from that May, meteorite expert Dr. Lincoln La Paz recommended [music] trying to collect physical material specimens from the objects.",
+      "from_s": 2128.0,
+      "to_s": 2139.0,
+      "cites": [
+        "Lincoln La Paz",
+        "Edward Teller"
+      ],
+      "documents": [
+        "May 1949 follow-up memo"
+      ]
+    },
+    {
+      "title": "Laser rifle sight trained on Takano in San Jose",
+      "story_kind": "testimony",
+      "years_text": "1980s-1990s",
+      "years": {
+        "from": 1980,
+        "to": 1999
+      },
+      "place_text": "Hotel hallway, San Jose",
+      "teller": "Takano Josen",
+      "kind": "firsthand",
+      "quote": "サンノゼ で ライフル の 標準、 レザー ライフル の 標準 を 当て られ た こと あり ます。",
+      "from_s": 2187.0,
+      "to_s": 2194.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Bob Lazar meets Teller and is directed to EG&G and S4",
+      "story_kind": "testimony",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "Los Alamos; S4",
+      "teller": "Bob Lazar",
+      "kind": "firsthand",
+      "quote": "I made reference to that meeting when I sent him a resume after I had moved upon from Los Alamos and he remembered me. And that's who directed me to EG&G.",
+      "from_s": 2474.0,
+      "to_s": 2486.0,
+      "cites": [
+        "Edward Teller"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Takano sees the Blue Gill Triple Prime films in the 1960s",
+      "story_kind": "testimony",
+      "years_text": "1967 or 1968",
+      "years": {
+        "from": 1967,
+        "to": 1968
+      },
+      "place_text": "Not stated in the captions",
+      "teller": "Takano Josen",
+      "kind": "firsthand",
+      "quote": "Uh, I saw that film.",
+      "from_s": 2579.0,
+      "to_s": 2581.0,
+      "cites": [],
+      "documents": [
+        "Kettle One and Kettle Two films"
+      ]
+    },
+    {
+      "title": "Blue Gill Triple Prime footage with an object and a white triangle",
+      "story_kind": "sighting",
+      "years_text": "1962",
+      "years": {
+        "from": 1962,
+        "to": 1962
+      },
+      "place_text": "Johnston Island, Pacific",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "In the Kettle One footage, something appears to shoot out from the nuclear fireball, but in the Kettle Two footage, that same area is covered by a white triangle",
+      "from_s": 2668.0,
+      "to_s": 2682.0,
+      "cites": [
+        "Jeffrey Cruickshank"
+      ],
+      "documents": [
+        "Kettle One and Kettle Two films"
+      ]
+    },
+    {
+      "title": "Takano: the Blue Gill test aimed to shoot down a UFO",
+      "story_kind": "program",
+      "years_text": "1962",
+      "years": {
+        "from": 1962,
+        "to": 1962
+      },
+      "place_text": "Pacific test range",
+      "teller": "Takano Josen",
+      "kind": "secondhand",
+      "quote": "The purpose is that foreign down to the aims is to broken the UFO.",
+      "from_s": 2685.0,
+      "to_s": 2695.0,
+      "cites": [
+        "unnamed person"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Harold Malmgren handles debris that came down",
+      "story_kind": "crash-retrieval",
+      "years_text": "1960s",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "USA",
+      "teller": "Harold Malmgren",
+      "kind": "firsthand",
+      "quote": "There was some stuff sitting on his desk. These these are things that have come down.",
+      "from_s": 2716.0,
+      "to_s": 2725.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Bissell told Malmgren a UFO was downed and recovered by the Navy",
+      "story_kind": "crash-retrieval",
+      "years_text": "1962",
+      "years": {
+        "from": 1962,
+        "to": 1962
+      },
+      "place_text": "Pacific Ocean",
+      "teller": "Unnamed clip speaker",
+      "kind": "secondhand",
+      "quote": "reported that he'd been told directly by Bissell is that we downed a UFO that was monitoring closely monitoring that test and [music] it tumbled into the ocean and that the Navy picked it up.",
+      "from_s": 2759.0,
+      "to_s": 2770.0,
+      "cites": [
+        "Harold Malmgren",
+        "Bissell"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Gallaudet reads Navy deck logs around Blue Gill",
+      "story_kind": "document",
+      "years_text": "1962",
+      "years": {
+        "from": 1962,
+        "to": 1962
+      },
+      "place_text": "Pacific Ocean",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "he personally looked at the Navy deck logs around the Blue Gill Triple Prime test and realized [music] something was up and something might have been recovered.",
+      "from_s": 2780.0,
+      "to_s": 2791.0,
+      "cites": [
+        "Tim Gallaudet"
+      ],
+      "documents": [
+        "Navy deck logs"
+      ]
+    },
+    {
+      "title": "Huge cigar-shaped object at a Marshall Islands test",
+      "story_kind": "sighting",
+      "years_text": "nuclear testing era",
+      "years": null,
+      "place_text": "Marshall Islands",
+      "teller": "David Noble White Crow",
+      "kind": "firsthand",
+      "quote": "what I saw was a huge cigar-shaped object coming toward us",
+      "from_s": 2811.0,
+      "to_s": 2817.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Request to declassify Kettle 2 answered with lost footage",
+      "story_kind": "document",
+      "years_text": "after 1998 or unstated",
+      "years": {
+        "from": 1998,
+        "to": 1998
+      },
+      "place_text": "USA",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "when Jeffrey Krubshank sent a formal request to officially declassify the Kettle 2 footage [music] and remove the white triangle covering up the UFO, the response was telling. They literally told him they lost the footage.",
+      "from_s": 2823.0,
+      "to_s": 2839.0,
+      "cites": [
+        "Jeffrey Cruickshank"
+      ],
+      "documents": [
+        "Kettle 2 footage"
+      ]
+    },
+    {
+      "title": "Surviving Roswell being gives the idea of X-ray blasts against UFOs",
+      "story_kind": "testimony",
+      "years_text": "1947 onward",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "Roswell; USA",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "Harold said that after the 1947 Roswell crash, one alien being survived. That survivor was apparently held and questioned for years.",
+      "from_s": 2909.0,
+      "to_s": 2921.0,
+      "cites": [
+        "Pippa Malmgren",
+        "Harold Malmgren"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Takano says he is not allowed back in the United States",
+      "story_kind": "testimony",
+      "years_text": "unstated",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "According to him, he's not allowed back in the United States.",
+      "from_s": 2976.0,
+      "to_s": 2988.0,
+      "cites": [
+        "Takano Josen"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Roswell debris and Major Marcel's memory metal",
+      "story_kind": "crash-retrieval",
+      "years_text": "1947",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "Foster ranch near Corona, New Mexico",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "In the summer of 1947, rancher Mac Brazel found strange debris scattered across the JB Foster ranch he worked on.",
+      "from_s": 3012.0,
+      "to_s": 3027.0,
+      "cites": [
+        "Mac Brazel",
+        "Jesse Marcel",
+        "Walter Haut"
+      ],
+      "documents": [
+        "July 8th, 1947 press release"
+      ]
+    },
+    {
+      "title": "Roswell fragment displayed at Cosmo Isle",
+      "story_kind": "crash-retrieval",
+      "years_text": "1947; later expedition",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "New Mexico; Cosmo Isle, Hakui",
+      "teller": "Takano Josen",
+      "kind": "firsthand",
+      "quote": "Uh this is a uh Roswell material.",
+      "from_s": 3070.0,
+      "to_s": 3075.0,
+      "cites": [
+        "Takiharu Mikami",
+        "Walter Haut"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Jesse Marcel Jr.'s symbols and the Project Mogul explanation",
+      "story_kind": "document",
+      "years_text": "1947; later interviews",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "Roswell, New Mexico",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "In later interviews, Jesse Marcel Jr. said that his dad not only showed him the Roswell material, he showed him metallic looking beams marked [music] with strange symbols.",
+      "from_s": 3237.0,
+      "to_s": 3248.0,
+      "cites": [
+        "Jesse Marcel Jr.",
+        "Colonel Tracewski"
+      ],
+      "documents": [
+        "Air Force official Roswell report"
+      ]
+    },
+    {
+      "title": "Treasure map to wreckage buried by the Marcels",
+      "story_kind": "crash-retrieval",
+      "years_text": "1947 onward",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "Near the Marcel home",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "He said that Jesse Marcel and Jesse Marcel Jr. dug a hole near their home and buried some of the remaining Roswell wreckage.",
+      "from_s": 5279.0,
+      "to_s": 5289.0,
+      "cites": [
+        "Takano Josen",
+        "Jesse Marcel Jr."
+      ],
+      "documents": [
+        "treasure map"
+      ]
+    },
+    {
+      "title": "1979 Japanese defence memo on a recovered UFO and alien body at Cape Canaveral",
+      "story_kind": "document",
+      "years_text": "1979",
+      "years": {
+        "from": 1979,
+        "to": 1979
+      },
+      "place_text": "Japan; Cape Canaveral; near the Mexican border",
+      "teller": "Takano Josen",
+      "kind": "researcher",
+      "quote": "どこ に エイリアン の 死体 が 置い て ある か 書い て ある ん です。 ケープ カナベラル の 使わ れ なく なっ た",
+      "from_s": 3544.0,
+      "to_s": 3552.0,
+      "cites": [
+        "Officer Yamada",
+        "Tsuki Tsuruta"
+      ],
+      "documents": [
+        "May 1st, 1979 Japan Ministry of Defense memo"
+      ]
+    },
+    {
+      "title": "Takano's friend saw an alien body at Cape Canaveral",
+      "story_kind": "encounter",
+      "years_text": "1970s",
+      "years": {
+        "from": 1970,
+        "to": 1979
+      },
+      "place_text": "Cape Canaveral",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "he says a friend saw an alien body at Cape Canaveral, that this friend is an aerospace engineer who would never lie.",
+      "from_s": 5224.0,
+      "to_s": 5234.0,
+      "cites": [
+        "Takano Josen",
+        "unnamed friend"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Nixon shows Jackie Gleason alien bodies at Homestead",
+      "story_kind": "encounter",
+      "years_text": "1970s",
+      "years": {
+        "from": 1970,
+        "to": 1979
+      },
+      "place_text": "Homestead Air Force Base, Florida",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "According to Gleason 's ex-wife, Nixon sent up a visit for him at Homestead Air Force Base where he was shown alien bodies lying on four tables.",
+      "from_s": 3826.0,
+      "to_s": 3836.0,
+      "cites": [
+        "Jackie Gleason's ex-wife",
+        "Roger Stone"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Dr. Gregory Rogers sees a US Air Force saucer on a video feed",
+      "story_kind": "reverse-engineering",
+      "years_text": "1992",
+      "years": {
+        "from": 1992,
+        "to": 1992
+      },
+      "place_text": "Cape Canaveral Air Force Station",
+      "teller": "Gregory Rogers",
+      "kind": "firsthand",
+      "quote": "And I saw US Air Force on it.",
+      "from_s": 3990.0,
+      "to_s": 3992.0,
+      "cites": [
+        "unnamed Air Force major"
+      ],
+      "documents": []
+    },
+    {
+      "title": "UFOs protect Nichiren on the execution ground",
+      "story_kind": "place-lore",
+      "years_text": "13th century",
+      "years": null,
+      "place_text": "Japan",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "it's a coincidence that Nichiren Shōshu had UFOs protecting him through his entire life, even saving his life?",
+      "from_s": 4410.0,
+      "to_s": 4418.0,
+      "cites": [
+        "Takano Josen"
+      ],
+      "documents": []
+    },
+    {
+      "title": "The 1803 Hitachi drifting pod and the red-haired woman",
+      "story_kind": "place-lore",
+      "years_text": "around 1803",
+      "years": {
+        "from": 1803,
+        "to": 1803
+      },
+      "place_text": "Hitachi province, Japan",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "legend is usually dated to around 1803 [music] during Japan's Edo period when fishermen in the Hitachi province [music] found a round object drifting in the water.",
+      "from_s": 4306.0,
+      "to_s": 4318.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Legend of the falling pot that abducts children",
+      "story_kind": "place-lore",
+      "years_text": "old folklore",
+      "years": null,
+      "place_text": "Japan",
+      "teller": "Takano Josen",
+      "kind": "researcher",
+      "quote": "大きな 鍋 が 降っ て き て 子供 たち が さらわ れ るっていう 話 が 残っ てる ん です よ。",
+      "from_s": 4354.0,
+      "to_s": 4363.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "American abductee sees a toothless Asian man on a craft",
+      "story_kind": "encounter",
+      "years_text": "unstated",
+      "years": null,
+      "place_text": "Aboard a craft",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "It involves an American abductee who described seeing a mysterious Asian man on a craft.",
+      "from_s": 4464.0,
+      "to_s": 4606.0,
+      "cites": [
+        "Takano Josen",
+        "American abductee",
+        "Akinori Kimura"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Kimura's miracle apple orchard",
+      "story_kind": "testimony",
+      "years_text": "about a decade, unstated",
+      "years": null,
+      "place_text": "Kimura's orchard, Japan",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "And after almost 10 years [music] of failure, the impossible happened. His orchard bloomed with apples",
+      "from_s": 4696.0,
+      "to_s": 4703.0,
+      "cites": [
+        "Akinori Kimura"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Kimura's UFOs, Grays and tall humans",
+      "story_kind": "encounter",
+      "years_text": "unstated",
+      "years": null,
+      "place_text": "Kimura's apple orchard, Japan",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "Takano says Kimura also told him about his journey with the Grays and about the tall Greek-looking humans he saw [music] alongside them",
+      "from_s": 4912.0,
+      "to_s": 4922.0,
+      "cites": [
+        "Takano Josen",
+        "Akinori Kimura"
+      ],
+      "documents": [
+        "Kimura's book about UFOs"
+      ]
+    },
+    {
+      "title": "The asteroid belt as a planet destroyed by our ancestors",
+      "story_kind": "cosmology",
+      "years_text": "ancient past",
+      "years": null,
+      "place_text": "Asteroid belt between Mars and Jupiter",
+      "teller": "Takano Josen",
+      "kind": "researcher",
+      "quote": "例えば 火星 と 木星 の 間 に 小 惑星 群 って ある でしょ。 あれ は かつて です ね、 惑星 を 壊し た 残念 な ん です。",
+      "from_s": 5022.0,
+      "to_s": 5033.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Armstrong overheard saying not to return to the moon without permission",
+      "story_kind": "testimony",
+      "years_text": "after Apollo 11",
+      "years": null,
+      "place_text": "A party; the moon",
+      "teller": "Unnamed clip speaker",
+      "kind": "secondhand",
+      "quote": "Well, Armstrong Armstrong Armstrong was overheard at a party saying that.",
+      "from_s": 5342.0,
+      "to_s": 5345.0,
+      "cites": [
+        "Neil Armstrong"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Edgar Mitchell's samadhi on the return from the moon",
+      "story_kind": "testimony",
+      "years_text": "1971 (Apollo 14)",
+      "years": {
+        "from": 1971,
+        "to": 1971
+      },
+      "place_text": "Space, returning from the moon",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "said that the ride from Apollo XIV cracked him wide open.",
+      "from_s": 5433.0,
+      "to_s": 5438.0,
+      "cites": [
+        "Edgar Mitchell"
+      ],
+      "documents": []
+    }
+  ],
+  "dropped": []
+}

@@ -1,0 +1,1303 @@
+{
+  "episode": "M6tnYsvAD8g",
+  "captions": "sources/captions/M6tnYsvAD8g.en.txt",
+  "model": "sonnet",
+  "chunks": 3,
+  "candidates": [
+    {
+      "title": "Green fireball discussion mentions German space stations",
+      "story_kind": "document",
+      "years_text": "1948",
+      "years": {
+        "from": 1948,
+        "to": 1948
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Someone asks, could this be anything to [0:00:10] do with German technology?",
+      "from_s": 8.0,
+      "to_s": 12.0,
+      "cites": [],
+      "documents": [
+        "Unnamed document describing a conversation about the green fireballs"
+      ]
+    },
+    {
+      "title": "Tim Taylor's El Segundo jump room",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "El Segundo, California",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "meets Tim Taylor, the NASA mission controller, and he tells Grant that there's a jump room that we have access to in El Segundo.",
+      "from_s": 3973.0,
+      "to_s": 3981.0,
+      "cites": [
+        "Grant Cameron",
+        "Tim Taylor"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Ron Pandolfi also speaks of time travel access",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Jason Samosa",
+      "kind": "secondhand",
+      "quote": "Ron Pandolfi says the same thing.",
+      "from_s": 3992.0,
+      "to_s": 3993.0,
+      "cites": [
+        "Ron Pandolfi"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Pandolfi ran the CIA 'weird desk'",
+      "story_kind": "program",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "CIA",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Dr. Ron Pandolfi ran the weird desk at the CIA. Uh basically a guy who's so deeply connected to the UFO issue",
+      "from_s": 3996.0,
+      "to_s": 4004.0,
+      "cites": [
+        "Ron Pandolfi"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Pandolfi said to be in with Tom DeLonge",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Jason Samosa",
+      "kind": "secondhand",
+      "quote": "there's a conversation where um a couple of researchers are talking who know Delong, and they said that Pandolfi was in with him.",
+      "from_s": 4035.0,
+      "to_s": 4045.0,
+      "cites": [
+        "Tom DeLonge",
+        "Ron Pandolfi"
+      ],
+      "documents": []
+    },
+    {
+      "title": "JFK tried to open up the UFO issue",
+      "story_kind": "theory",
+      "years_text": "1961-1963",
+      "years": {
+        "from": 1961,
+        "to": 1963
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "JFK, the evidence seems to be pointing in this direction, was trying to open up the UFO issue, trying to open up conversations about what these things are, the science, the files.",
+      "from_s": 4230.0,
+      "to_s": 4242.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "The Kennedys target World Commerce Corporation figures",
+      "story_kind": "theory",
+      "years_text": "1961-1963",
+      "years": {
+        "from": 1961,
+        "to": 1963
+      },
+      "place_text": "United States and Southeast Asia",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "he puts out um an indictment again against a guy called Willis Bird, who was running drugs for the WCC over in China and in Southeast Asia.",
+      "from_s": 4299.0,
+      "to_s": 4309.0,
+      "cites": [
+        "Willis Bird",
+        "William Harvey",
+        "Alan Dulles",
+        "Santo Trafficante"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Gary Underhill's warning after the JFK killing",
+      "story_kind": "testimony",
+      "years_text": "1963-1964",
+      "years": {
+        "from": 1963,
+        "to": 1964
+      },
+      "place_text": "Washington, DC area",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "He says, I think I know who killed JFK and I think they know that I know. And what he says is it's a group of high-powered figures involved in drug running and arms trafficking and that they're very dangerous. Six months later, he's found dead and it's ruled a suicide.",
+      "from_s": 4360.0,
+      "to_s": 4379.0,
+      "cites": [
+        "Gary Underhill"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Clay Shaw, Permindex and the WCC",
+      "story_kind": "theory",
+      "years_text": "1960s",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Clay Shaw, of course, was the only person ever brought to trial for the JFK assassination. He worked for Permindex, which was basically another front for the World Commerce Corporation.",
+      "from_s": 4427.0,
+      "to_s": 4437.0,
+      "cites": [
+        "Clay Shaw"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Trillions missing from the HUD budget",
+      "story_kind": "theory",
+      "years_text": "1990s",
+      "years": {
+        "from": 1990,
+        "to": 1999
+      },
+      "place_text": "United States Department of Housing",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "So trillions of dollars missing in the in the Department of Housing budget in the 90s under Bush 41. And then she says, I think it's being invested in space, in breakaway technology.",
+      "from_s": 4501.0,
+      "to_s": 4513.0,
+      "cites": [
+        "Katherine Austin Fitts",
+        "Richard Dolan"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Six WCC-linked spaceports",
+      "story_kind": "program",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "Saudi Arabia, Pakistan, Bangladesh, Sri Lanka, Tunisia, Nigeria",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Well, there's six locations again with Saudi Arabia, Pakistan, Bangladesh, Sri Lanka, Tunisia, Nigeria.",
+      "from_s": 4535.0,
+      "to_s": 4543.0,
+      "cites": [],
+      "documents": [
+        "Secret Machines"
+      ]
+    },
+    {
+      "title": "Past life regression points to Mertens",
+      "story_kind": "encounter",
+      "years_text": "recent",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Jason Samosa",
+      "kind": "firsthand",
+      "quote": "in this regression, um someone else brought back some information uh through through their higher self.",
+      "from_s": 4559.0,
+      "to_s": 4568.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Mertens and Skorzeny's Merex arms network",
+      "story_kind": "program",
+      "years_text": "1950s-1960s",
+      "years": {
+        "from": 1950,
+        "to": 1969
+      },
+      "place_text": "Egypt, West Germany, Pakistan, Saudi Arabia",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Merex an arms trafficking network which actually was involved in selling a lot of aerospace technology from West Germany to Pakistan, for example, or Saudi Arabia.",
+      "from_s": 4656.0,
+      "to_s": 4667.0,
+      "cites": [
+        "Gerhard Mertens",
+        "Otto Skorzeny"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Pakistan's early SUPARCO space program",
+      "story_kind": "program",
+      "years_text": "1960s",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "Pakistan",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Like in the 60s, they were putting things up in space.",
+      "from_s": 4681.0,
+      "to_s": 4683.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "The Vela incident flashes",
+      "story_kind": "program",
+      "years_text": "1979",
+      "years": {
+        "from": 1979,
+        "to": 1979
+      },
+      "place_text": "South Africa",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "1979, a Vella satellite detects two huge flashes over South Africa.",
+      "from_s": 4717.0,
+      "to_s": 4723.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Skorzeny meets the Mossad and the Sweep network",
+      "story_kind": "theory",
+      "years_text": "1963-1964",
+      "years": {
+        "from": 1963,
+        "to": 1964
+      },
+      "place_text": "Egypt and Israel",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "And then Skorzeny goes over to the to the Mossad in 1963.",
+      "from_s": 5350.0,
+      "to_s": 5355.0,
+      "cites": [
+        "Otto Skorzeny",
+        "Tom DeLonge"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Richard Miethe's flying disk account after Egypt",
+      "story_kind": "testimony",
+      "years_text": "1940s-1960s",
+      "years": {
+        "from": 1940,
+        "to": 1969
+      },
+      "place_text": "Israel, Egypt, Germany",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Well, a guy who claimed that he was working on this V7 project involving a flying disk. Yes, Richard Miethke goes to Israel and gives that interview after he's been in Egypt claiming he was working on a program down there.",
+      "from_s": 4816.0,
+      "to_s": 4829.0,
+      "cites": [
+        "Richard Miethe"
+      ],
+      "documents": []
+    },
+    {
+      "title": "German scientists and Factory 333 in Egypt",
+      "story_kind": "program",
+      "years_text": "early 1960s",
+      "years": {
+        "from": 1960,
+        "to": 1963
+      },
+      "place_text": "Egypt",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "there was a place called Factory 333. They were definitely building ballistic missiles.",
+      "from_s": 4926.0,
+      "to_s": 4931.0,
+      "cites": [
+        "Wilhelm Voss",
+        "Otto Skorzeny",
+        "Reinhard Gehlen"
+      ],
+      "documents": []
+    },
+    {
+      "title": "John Keel's first UFO sighting in Egypt",
+      "story_kind": "sighting",
+      "years_text": "early 1960s or earlier",
+      "years": {
+        "from": 1960,
+        "to": 1963
+      },
+      "place_text": "Egypt",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "the legendary UFO author John Keel would see his first UFO in Egypt at exactly this time, and it had a very interesting detail. The outer rim rotated around the core of the body.",
+      "from_s": 4948.0,
+      "to_s": 4961.0,
+      "cites": [
+        "John Keel"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Victor Schauberger's saucer diagrams",
+      "story_kind": "reverse-engineering",
+      "years_text": "World War II era",
+      "years": null,
+      "place_text": "Germany",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Like Victor Schauberger had flying saucer diagrams.",
+      "from_s": 5025.0,
+      "to_s": 5029.0,
+      "cites": [
+        "Victor Schauberger"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Paul Mellon and Allen Dulles see a German disc",
+      "story_kind": "crash-retrieval",
+      "years_text": "1940s",
+      "years": {
+        "from": 1940,
+        "to": 1949
+      },
+      "place_text": "Czechoslovakia",
+      "teller": "John Warner IV",
+      "kind": "secondhand",
+      "quote": "My grandfather said, look, you know, we we were in a facility, a hangar, and we saw, you know, a German flying disc.",
+      "from_s": 5058.0,
+      "to_s": 5065.0,
+      "cites": [
+        "Paul Mellon",
+        "Alan Dulles"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Paul Perel's Black Forest flying disk report",
+      "story_kind": "document",
+      "years_text": "1962 report about World War II",
+      "years": {
+        "from": 1962,
+        "to": 1962
+      },
+      "place_text": "Black Forest, Germany",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Paul Perel went to the FBI in 1962, reported working on a flying disk in the Black Forest, which again had a central component with a rotating outer rim.",
+      "from_s": 5085.0,
+      "to_s": 5096.0,
+      "cites": [
+        "Paul Perel"
+      ],
+      "documents": [
+        "PURSUE releases"
+      ]
+    },
+    {
+      "title": "Miethe tells a Paris paper the saucers are German-built",
+      "story_kind": "testimony",
+      "years_text": "postwar",
+      "years": null,
+      "place_text": "Paris",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "I think Richard Me told a Parisian newspaper as well, if you see any saucers in the sky, it's probably ours that we built.",
+      "from_s": 5112.0,
+      "to_s": 5120.0,
+      "cites": [
+        "Richard Miethe"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Kammlerstab and Skoda as an SS nuclear research site",
+      "story_kind": "program",
+      "years_text": "World War II",
+      "years": null,
+      "place_text": "Pilsen, Czechoslovakia",
+      "teller": "Nick Cook",
+      "kind": "journalist",
+      "quote": "Over time, I have come to conclude that it was probably a one of several sites that the Germans, the SS in particular, were using to look into uh nuclear weapons, nuclear technology",
+      "from_s": 5204.0,
+      "to_s": 5220.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Wiretapped Heisenberg and captive German physicists",
+      "story_kind": "document",
+      "years_text": "1945",
+      "years": {
+        "from": 1945,
+        "to": 1945
+      },
+      "place_text": "England",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "you even have transcripts of uh actually a wiretapped room in in England that um Heisenberg is speaking in with a lot of his fellow captive uh Nazi nuclear program colleagues.",
+      "from_s": 5171.0,
+      "to_s": 5186.0,
+      "cites": [
+        "Werner Heisenberg"
+      ],
+      "documents": [
+        "Transcripts of a wiretapped room in England"
+      ]
+    },
+    {
+      "title": "Todd Rider: the Nazis had nuclear weapons",
+      "story_kind": "theory",
+      "years_text": "World War II",
+      "years": null,
+      "place_text": "Germany and America",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "there's a guy named Todd Rider, who I believe is a very impressive physicist at MIT, who also says that he fully thinks that uh the Nazis had nukes.",
+      "from_s": 5225.0,
+      "to_s": 5237.0,
+      "cites": [
+        "Todd Rider"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Kammler's move to the United States",
+      "story_kind": "document",
+      "years_text": "1945 onward",
+      "years": {
+        "from": 1945,
+        "to": 1945
+      },
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "I think we now have documents from the Air Force saying that Kammler made his way to the United States.",
+      "from_s": 5277.0,
+      "to_s": 5283.0,
+      "cites": [
+        "Hans Kammler"
+      ],
+      "documents": [
+        "Air Force documents on Kammler"
+      ]
+    },
+    {
+      "title": "The Plumbat uranium diversion",
+      "story_kind": "program",
+      "years_text": "1960s",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "Belgium, West Germany, Israel",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "using a West German front company that the Germans provided, the Mossad was able to basically steal and and and divert all of that uranium to its own secret program.",
+      "from_s": 5403.0,
+      "to_s": 5413.0,
+      "cites": [
+        "Victor Ostrovsky"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Operation Hannibal arms route to Iran",
+      "story_kind": "program",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "West Germany, Israel, Iran",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Operation Hannibal, which is where you have an arms trafficking deal where West Germany helps the Mossad to move arms to Iran",
+      "from_s": 5417.0,
+      "to_s": 5428.0,
+      "cites": [
+        "Victor Ostrovsky"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Thatcher advised against South African sanctions",
+      "story_kind": "theory",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "Britain and South Africa",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "lots of members from Hambros Bank, from the World Commerce Corporation, were advising Margaret Thatcher not to apply sanctions on South",
+      "from_s": 5507.0,
+      "to_s": 5515.0,
+      "cites": [
+        "Margaret Thatcher"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Magenta 1933 crash and Marconi's panel",
+      "story_kind": "crash-retrieval",
+      "years_text": "1933",
+      "years": {
+        "from": 1933,
+        "to": 1933
+      },
+      "place_text": "Magenta, Italy",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "the story is that something crashed in Magenta in 1933. Some sort of non-human craft, presumably. Um Mussolini orders lockdown, sets up a panel which is run by Guglielmo Marconi.",
+      "from_s": 5597.0,
+      "to_s": 5612.0,
+      "cites": [
+        "Guglielmo Marconi",
+        "Mussolini"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Dylan Borland hears of UFO reverse engineering at BAE",
+      "story_kind": "reverse-engineering",
+      "years_text": "recent",
+      "years": null,
+      "place_text": "BAE",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Dylan Borland, for example, worked at BAE and he said that I don't know if it was like water cooler or hallway conversation, but he bumped into a bunch of colleagues who were working directly on UFO reverse engineering.",
+      "from_s": 5547.0,
+      "to_s": 5560.0,
+      "cites": [
+        "Dylan Borland"
+      ],
+      "documents": []
+    },
+    {
+      "title": "The Al Yamamah arms deal",
+      "story_kind": "program",
+      "years_text": "1980s-1990s",
+      "years": {
+        "from": 1980,
+        "to": 1999
+      },
+      "place_text": "Britain and Saudi Arabia",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "It was called the Al Yamamah deal. It involved 40 billion pounds of technology, aviation, aerospace stuff being sold from BAE to Saudi Arabia.",
+      "from_s": 5658.0,
+      "to_s": 5672.0,
+      "cites": [
+        "Tom DeLonge",
+        "Douglas Leese",
+        "Adnan Khashoggi"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Adnan Khashoggi and Iran-Contra",
+      "story_kind": "program",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "unspecified",
+      "teller": "Unidentified narrator",
+      "kind": "journalist",
+      "quote": "Adnan Kashogi was a wheeler and dealer, a well-connected, ruthless tycoon who made billions of dollars from dealing arms. He was caught in the middle of the Iran-Contra affair.",
+      "from_s": 5703.0,
+      "to_s": 5715.0,
+      "cites": [
+        "Adnan Khashoggi"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Epstein's Iran-China arms deal with Leese",
+      "story_kind": "testimony",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "Iran and China",
+      "teller": "Jason Samosa",
+      "kind": "secondhand",
+      "quote": "He actually was involved in a huge $1.3 billion deal between Iran and China with Sir Douglas Lise.",
+      "from_s": 5723.0,
+      "to_s": 5733.0,
+      "cites": [
+        "Steve Hoffenberg",
+        "Douglas Leese"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Epstein's entry through the Dalton School",
+      "story_kind": "theory",
+      "years_text": "1970s",
+      "years": {
+        "from": 1970,
+        "to": 1979
+      },
+      "place_text": "Dalton School",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "His first entry into the world of the elite establishment is at the Dalton School, which had been run by Donald Barr, who also was part of the OSS.",
+      "from_s": 5744.0,
+      "to_s": 5754.0,
+      "cites": [
+        "Donald Barr"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Epstein's 'reverse Ponzi scheme'",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "He said that Epstein ran sort of a reverse Ponzi scheme.",
+      "from_s": 5793.0,
+      "to_s": 5798.0,
+      "cites": [
+        "Michael Wolff"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Pons and Fleischmann fusion claims and Mallove's death",
+      "story_kind": "program",
+      "years_text": "1989 onward",
+      "years": {
+        "from": 1989,
+        "to": 1989
+      },
+      "place_text": "Utah",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "this guy named Eugene Mallove at MIT started to review their work. Mallove died in this very suspicious, bizarre, and sudden way.",
+      "from_s": 5944.0,
+      "to_s": 5954.0,
+      "cites": [
+        "Eugene Mallove",
+        "Pons",
+        "Fleischmann"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Epstein says he killed Pons and lobbied against funding",
+      "story_kind": "document",
+      "years_text": "1990s",
+      "years": {
+        "from": 1990,
+        "to": 1999
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "And also said that he was like lobbying the government not to fund research into this science, right? That was part of the trail and said he met with the head of the Mormon Church as part of this.",
+      "from_s": 5963.0,
+      "to_s": 5972.0,
+      "cites": [
+        "Jeffrey Epstein"
+      ],
+      "documents": [
+        "Epstein email"
+      ]
+    },
+    {
+      "title": "UFO technology moved to Dugway",
+      "story_kind": "reverse-engineering",
+      "years_text": "1990s",
+      "years": {
+        "from": 1990,
+        "to": 1999
+      },
+      "place_text": "Dugway Proving Ground, Utah",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "according to UAP Gerb's research, uh some of the UFO tech was transferred in the 90s to uh Dugway Proving Grounds, which is, you know, in Utah.",
+      "from_s": 6015.0,
+      "to_s": 6028.0,
+      "cites": [
+        "UAP Gerb"
+      ],
+      "documents": []
+    },
+    {
+      "title": "BYU rumored to supply the legacy program",
+      "story_kind": "place-lore",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "Brigham Young University, Utah",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "BYU, Brigham Young University is rumored to I think supply some of the legacy program.",
+      "from_s": 6042.0,
+      "to_s": 6051.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Ben-Menashe: met Epstein through Robert Maxwell",
+      "story_kind": "testimony",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "unspecified",
+      "teller": "Jason Samosa",
+      "kind": "secondhand",
+      "quote": "he says that he met Jeffrey Epstein through Robert Maxwell in the context of of uh intelligence operations",
+      "from_s": 6088.0,
+      "to_s": 6096.0,
+      "cites": [
+        "Ari Ben-Menashe",
+        "Robert Maxwell"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Epstein knew about Eric Weinstein's work",
+      "story_kind": "encounter",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Eric Weinstein",
+      "kind": "firsthand",
+      "quote": "Jeffrey Epstein knew a tremendous amount about my work when nobody knew anything about my work. And he had a pipeline into me that I didn't understand",
+      "from_s": 6129.0,
+      "to_s": 6137.0,
+      "cites": [
+        "Jeffrey Epstein"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Jim Semivan's non-state hostile actor remark",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Famously, Jim Semivan, who is, you know, very high up at the CIA, I think said this is clearly a, you know, a non-state hostile actor.",
+      "from_s": 6240.0,
+      "to_s": 6250.0,
+      "cites": [
+        "Jim Semivan"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Havana Syndrome cases",
+      "story_kind": "encounter",
+      "years_text": "2016 onward",
+      "years": {
+        "from": 2016,
+        "to": 2016
+      },
+      "place_text": "US embassy in Cuba and worldwide",
+      "teller": "Unidentified news reporter",
+      "kind": "journalist",
+      "quote": "2016 officials at the US embassy in Cuba started reporting head pressure, ear pain, dizziness, and nausea, and they they couldn't explain it.",
+      "from_s": 6252.0,
+      "to_s": 6261.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "FDR's letter on financial control of government",
+      "story_kind": "document",
+      "years_text": "1930s",
+      "years": {
+        "from": 1930,
+        "to": 1939
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "even FDR would come back in the mid-thirties, 1930s, and write to a friend saying that the government's been controlled by financial interests for 100 years",
+      "from_s": 6323.0,
+      "to_s": 6335.0,
+      "cites": [
+        "FDR"
+      ],
+      "documents": [
+        "FDR letter to a friend"
+      ]
+    },
+    {
+      "title": "Wartime intelligence offices in Rockefeller Center",
+      "story_kind": "place-lore",
+      "years_text": "World War II",
+      "years": null,
+      "place_text": "Rockefeller Center, New York",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "all the intelligence agencies I mentioned earlier, the OSS, BSC, SOE, OCI, all the wartime intel, were all working out of the Rockefeller Center.",
+      "from_s": 6580.0,
+      "to_s": 6588.0,
+      "cites": [
+        "William Stephenson"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Manned Orbiting Laboratory secret space program",
+      "story_kind": "program",
+      "years_text": "1960s",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "Vandenberg",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "there was something called the Manned Orbital Lab program at Vandenberg, which was side by side with the Apollo program, where the Air Force was literally it was a secret space program.",
+      "from_s": 6714.0,
+      "to_s": 6726.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "The NRO as a secret space agency",
+      "story_kind": "program",
+      "years_text": "1960s-1990s",
+      "years": {
+        "from": 1960,
+        "to": 1999
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "secondhand",
+      "quote": "we do know a lot of that got reintegrated into the NRO, which has been described, literally John Ramirez, a CIA analyst described that as the Secret Space Agency",
+      "from_s": 6742.0,
+      "to_s": 6753.0,
+      "cites": [
+        "John Ramirez"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Green fireball meeting mentions German space stations",
+      "story_kind": "document",
+      "years_text": "1948",
+      "years": {
+        "from": 1948,
+        "to": 1948
+      },
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "someone asks, could this be anything to do with German technology? To which one of the figures responds, well, they do have their so-called space stations, right?",
+      "from_s": 6790.0,
+      "to_s": 6802.0,
+      "cites": [
+        "Lincoln La Paz",
+        "Edward Teller"
+      ],
+      "documents": [
+        "Document on a green fireball conversation (PURSUE drops)"
+      ]
+    },
+    {
+      "title": "LaViolette's 'Tom': V2s modified for space in 1948",
+      "story_kind": "testimony",
+      "years_text": "1948",
+      "years": {
+        "from": 1948,
+        "to": 1948
+      },
+      "place_text": "unspecified",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Tom tells him, and this is prior to these new drops coming out, that there was actually work going on to modify V2 rockets to get them up into space early, right?",
+      "from_s": 6848.0,
+      "to_s": 6861.0,
+      "cites": [
+        "Paul LaViolette",
+        "Tom",
+        "Timothy Good",
+        "Townsend Brown"
+      ],
+      "documents": [
+        "PURSUE drops"
+      ]
+    },
+    {
+      "title": "Ian Fleming, the WCC and Moonraker",
+      "story_kind": "theory",
+      "years_text": "1940s-1950s",
+      "years": {
+        "from": 1940,
+        "to": 1959
+      },
+      "place_text": "Jamaica",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Ian Fleming, the guy who wrote the James Bond novels, worked for the World Commerce Corporation.",
+      "from_s": 6903.0,
+      "to_s": 6910.0,
+      "cites": [
+        "Ian Fleming",
+        "Allen Dulles",
+        "William Stephenson"
+      ],
+      "documents": [
+        "Moonraker"
+      ]
+    },
+    {
+      "title": "SDI as a defense against anomalous phenomena",
+      "story_kind": "program",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "United States and space",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "the real purpose of this wasn't just to defend against intercontinental ballistic missiles, but also to create a new type of defense system against anomalous phenomena.",
+      "from_s": 7047.0,
+      "to_s": 7058.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Tom: SDI sent satellites to planets with people",
+      "story_kind": "testimony",
+      "years_text": "1980s",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "Venus, Mercury, Mars and unnamed planets",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "He says the SDI program also involved deploying satellites to Venus, Mercury, Mars, and other planets that couldn't be named.",
+      "from_s": 7078.0,
+      "to_s": 7090.0,
+      "cites": [
+        "Tom",
+        "Paul LaViolette",
+        "Air Force general"
+      ],
+      "documents": []
+    },
+    {
+      "title": "NRO gives NASA spare telescope lenses",
+      "story_kind": "program",
+      "years_text": "James Webb planning era",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "the NRO comes to NASA and says, oh hey, take these extra lenses. We don't need them anymore.",
+      "from_s": 7231.0,
+      "to_s": 7237.0,
+      "cites": [],
+      "documents": [
+        "An obscure article"
+      ]
+    },
+    {
+      "title": "Project Orion nuclear-bomb spacecraft",
+      "story_kind": "program",
+      "years_text": "1950s-1960s",
+      "years": {
+        "from": 1950,
+        "to": 1969
+      },
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Project Orion, maybe? Yeah, Freeman Dyson was going to work on this, and Curtis LeMay was it champion of it, and then JFK shut it down.",
+      "from_s": 7294.0,
+      "to_s": 7301.0,
+      "cites": [
+        "Freeman Dyson",
+        "Curtis LeMay"
+      ],
+      "documents": []
+    },
+    {
+      "title": "DeLonge told the NRO has its own craft",
+      "story_kind": "document",
+      "years_text": "recent",
+      "years": null,
+      "place_text": "unspecified",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "And then he says, Tom also was told that the NRO has its own craft. And me and my friends have suspected this for a long time.",
+      "from_s": 7334.0,
+      "to_s": 7342.0,
+      "cites": [
+        "Jacques Vallée",
+        "Tom DeLonge"
+      ],
+      "documents": [
+        "Jacques Vallée's journals"
+      ]
+    },
+    {
+      "title": "Reagan's journal: shuttle capacity for hundreds",
+      "story_kind": "document",
+      "years_text": "1985",
+      "years": {
+        "from": 1985,
+        "to": 1985
+      },
+      "place_text": "White House",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "Reagan in his journal says, sat down with some top scientists today. Our capacities are mind-blowing. We can now orbit hundreds of people in a shuttle.",
+      "from_s": 7366.0,
+      "to_s": 7375.0,
+      "cites": [
+        "Ronald Reagan",
+        "Edward Teller",
+        "George K. O'Neil"
+      ],
+      "documents": [
+        "Reagan's journal"
+      ]
+    },
+    {
+      "title": "NRO head says they reached the stars",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "A conference",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "he starts off his conversation at that conference by saying, because of all of you in this room, we've literally been able to reach the stars.",
+      "from_s": 7441.0,
+      "to_s": 7451.0,
+      "cites": [
+        "John Sherman"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Lockheed's attempted UFO material transfer to Bigelow",
+      "story_kind": "reverse-engineering",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "we've had multiple people come and say that uh Lockheed Martin, you know, Jim Rider, this VP of space systems there, was trying to transfer UFO material to Robert Bigelow and his company.",
+      "from_s": 7495.0,
+      "to_s": 7507.0,
+      "cites": [
+        "Jim Ryder",
+        "Robert Bigelow",
+        "Jay Stratton"
+      ],
+      "documents": [
+        "Out of the Shadows"
+      ]
+    },
+    {
+      "title": "Oberth's 1929 space mirror plan",
+      "story_kind": "program",
+      "years_text": "1929",
+      "years": {
+        "from": 1929,
+        "to": 1929
+      },
+      "place_text": "Germany",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "1929, Hermann Oberth was involved in a plan called what's it the the space ray? This huge like 100 mile wide space mirror made of sodium",
+      "from_s": 7538.0,
+      "to_s": 7550.0,
+      "cites": [
+        "Hermann Oberth"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Directed energy weapons in space from SDI",
+      "story_kind": "program",
+      "years_text": "1980s to present",
+      "years": {
+        "from": 1980,
+        "to": 1989
+      },
+      "place_text": "Space",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "just the other day, I think there was a revelation that the amount of direct energy weapons that are in space as a consequence of Reagan's SDI initiative are much bigger than people realize.",
+      "from_s": 7579.0,
+      "to_s": 7590.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "French officials report unclaimed satellites",
+      "story_kind": "testimony",
+      "years_text": "unspecified",
+      "years": null,
+      "place_text": "Space",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "the the the French intelligence officials who blew the whistle on dozens of satellites that didn't report into any nation that were floating up in space",
+      "from_s": 7593.0,
+      "to_s": 7604.0,
+      "cites": [
+        "French intelligence officials"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Haim Eshed: bases, crash retrievals and a Galactic Federation",
+      "story_kind": "testimony",
+      "years_text": "recent",
+      "years": null,
+      "place_text": "Moon, Mars, Grand Canyon",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "in his own biography is saying that we have bases that are with men on the on not only the moon, but on Mars, underground in Mars.",
+      "from_s": 7620.0,
+      "to_s": 7636.0,
+      "cites": [
+        "Haim Eshed"
+      ],
+      "documents": [
+        "Haim Eshed's biography"
+      ]
+    },
+    {
+      "title": "Former Israeli space program figure puts his claim in his official autobiography",
+      "story_kind": "testimony",
+      "years_text": "Not stated; described as recent",
+      "years": null,
+      "place_text": "Israel; Mars",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "the Israeli space program is literally putting that to his name in his official autobiography as well",
+      "from_s": 7698.0,
+      "to_s": 7707.0,
+      "cites": [
+        "Uri Geller"
+      ],
+      "documents": [
+        "His official autobiography (in Hebrew)"
+      ]
+    },
+    {
+      "title": "Ron Blackburn told Jacques Vallée of a base on Mars",
+      "story_kind": "testimony",
+      "years_text": "Not stated",
+      "years": null,
+      "place_text": "Mars",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "other person who said there was a base on the on on Mars was Ron Blackburn, who worked for Lockheed Martin Skunkworks.",
+      "from_s": 7756.0,
+      "to_s": 7762.0,
+      "cites": [
+        "Ron Blackburn",
+        "Jacques Vallée"
+      ],
+      "documents": [
+        "Jacques Vallée's journals"
+      ]
+    },
+    {
+      "title": "Albert Stubblebine's claim of remote-viewed machines under Mars",
+      "story_kind": "testimony",
+      "years_text": "Not stated",
+      "years": null,
+      "place_text": "Mars, underground",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "There's also the testimony of Albert Stubblebine, um, who claimed that there are machines on Mars underground and that they've they've remote viewed that.",
+      "from_s": 7767.0,
+      "to_s": 7775.0,
+      "cites": [
+        "Albert Stubblebine"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Remote viewers saw Jupiter's rings",
+      "story_kind": "program",
+      "years_text": "Not stated",
+      "years": null,
+      "place_text": "Jupiter",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "there were some individuals who remote viewed the the rings of Jupiter, I think before.",
+      "from_s": 7783.0,
+      "to_s": 7787.0,
+      "cites": [
+        "Ingo Swann"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Stories of a moon base and structures on the moon",
+      "story_kind": "place-lore",
+      "years_text": "Not stated; Elizondo's remark described as recent",
+      "years": null,
+      "place_text": "The Moon",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "there's the stories about a a moon base as well, which I think are very interesting, too. Um, Tom Delonge has pointed in that direction. Lou Elizondo recently said there's likely going to be evidence coming out about structures on the moon.",
+      "from_s": 7791.0,
+      "to_s": 7802.0,
+      "cites": [
+        "Tom DeLonge",
+        "Lou Elizondo"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Marex arms network as a possible key to a secret space program",
+      "story_kind": "theory",
+      "years_text": "Not stated",
+      "years": null,
+      "place_text": "Pakistan and Saudi Arabia; unspecified remote locations",
+      "teller": "Jason Samosa",
+      "kind": "researcher",
+      "quote": "this Gerhard Mertens guy who worked with Scott Zany, and they were an arms trafficking network that were enabling Pakistan, Saudi Arabia to get their hands on advanced aerospace equipment.",
+      "from_s": 7894.0,
+      "to_s": 7906.0,
+      "cites": [
+        "Gerhard Mertens",
+        "Scott Zany",
+        "Tom DeLonge"
+      ],
+      "documents": []
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Rudolf Schriever's saucer flight claim",
+      "quote": "there's another guy, Rudolph Schriever, who was an engineer who says that we flew a saucer to 40,000 feet. It took a few seconds to get up there.",
+      "reason": "quote is not a verbatim substring of the caption text",
+      "where": "chunk 2 story 20"
+    }
+  ]
+}

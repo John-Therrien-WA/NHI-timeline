@@ -715,17 +715,24 @@
     }
     const placeSorted = placeLabels.slice().sort((a, b) => b.userData.n - a.userData.n);
     let nameRects = [];
+    const pad = document.getElementById("pad");
     function declutter() {
       const taken = cardRects.slice(), top = canvas.clientWidth < 760 ? 104 : 58;
       const w = canvas.clientWidth - viewShift * 2, foot = canvas.clientHeight - (C.onRail() ? 262 : 150);
-      const hit = r => r.x0 < 10 || r.x1 > w - 10 || r.y0 < top || r.y1 > foot || taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0);
+      const over = (r, t) => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0;
+      const b = C.touch ? pad.getBoundingClientRect() : null, padRect = b && { x0: b.left - 4, x1: b.right + 4, y0: b.top - 4, y1: b.bottom + 4 };
+      if (padRect) taken.push(padRect);   // no name under the touch pad
+      const hit = r => r.x0 < 10 || r.x1 > w - 10 || r.y0 < top || r.y1 > foot || taken.some(t => over(r, t));
       regionLabels.forEach(o => {
         if (!o.visible) return;
         const r = rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5);
-        if (r.y0 < top || r.y1 > foot) o.visible = false; else taken.push(r);
+        if (r.y0 < top || r.y1 > foot || (padRect && over(r, padRect))) o.visible = false; else taken.push(r);
       });
       placeSorted.forEach(o => { if (!o.visible) return; const r = rectOf(o, o.userData.w, 14, 0.5, -0.4); if (hit(r)) o.visible = false; else taken.push(r); });
-      if (state.ts > 0.6) eraRings.forEach(E => taken.push(rectOf(E.lbl, E.lbl.element.offsetWidth || 160, 18, E.lbl.center.x, 0.5)));
+      if (state.ts > 0.6) eraRings.forEach(E => {
+        const r = rectOf(E.lbl, E.lbl.element.offsetWidth || 160, 18, E.lbl.center.x, 0.5);
+        if (padRect && over(r, padRect)) E.lbl.visible = false; else taken.push(r);
+      });
       nameRects = taken;
     }
     function labelCandidates(w, h) {
@@ -786,7 +793,8 @@
         E.line.material.opacity = (E.line.userData.base != null ? E.line.userData.base : 0.5) * ts;
         E.line.visible = ts > 0.05;
         const rm = (R + LIFT + (E.L.a + E.L.b) / 2), rmm = rm * Math.sqrt(Math.max(0, 1 - (rm * rm) / (dist * dist)));
-        const ang = THREE.MathUtils.degToRad(4 + i * (62 / Math.max(1, LAYERS.length - 1)));
+        const low = narrow && C.touch ? 40 : 4, high = narrow && C.touch ? 84 : 66;   // on a phone the names climb above the touch pad
+        const ang = THREE.MathUtils.degToRad(low + i * ((high - low) / Math.max(1, LAYERS.length - 1)));
         E.lbl.position.set(Math.cos(ang) * rmm, Math.sin(ang) * rmm, rm * rm / dist);
         E.lbl.visible = ts > 0.6;
         E.lbl.center.set(narrow ? 1 : 0, 0.5);

@@ -22,6 +22,9 @@ const { launchChrome } = await import(pathToFileURL(resolve(dir, "chrome.mjs")).
 const DESK = { width: 1440, height: 900 }, PHONE = { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
 const DRAWS_MAX = 100;
 const FIND = q => [["click", "#search"], ["type", q], ["wait", 300], ["key", "Enter"]];
+// no era or region name of the globe lies under the touch pad
+const PAD_CLEAR = `(() => { const p = document.getElementById("pad").getBoundingClientRect(), n = [...document.querySelectorAll(".era, .region")].map(e => e.getBoundingClientRect()).filter(r => r.width);
+  return p.width > 0 && n.length > 0 && n.every(r => r.right <= p.left || r.left >= p.right || r.bottom <= p.top || r.top >= p.bottom); })()`;
 const STOPS = {
   welcome:   { hash: "", steps: [] },
   entrance:  { hash: "nohint", steps: [] },
@@ -55,7 +58,8 @@ const STOPS = {
   about:     { hash: "about", steps: [] },
   phone:     { hash: "nohint", view: PHONE, steps: [["wait", 500]] },
   phonemap:  { hash: "nohint&mode=map", view: PHONE, steps: [["wait", 1000]] },
-  phoneglobe: { hash: "nohint&mode=globe", view: PHONE, steps: [["wait", 2000]] },
+  phoneglobe: { hash: "nohint&mode=globe", view: PHONE, steps: [["wait", 2000], ["expect", PAD_CLEAR]] },
+  phoneregion: { hash: "nohint&mode=globe&region=North%20America", view: PHONE, steps: [["wait", 2500], ["expect", PAD_CLEAR]] },
   phonestory: { hash: "nohint", view: PHONE, steps: [...FIND("roswell"), ["wait", 4000]] },
 };
 

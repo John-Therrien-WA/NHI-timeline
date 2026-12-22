@@ -7,7 +7,7 @@
     "to": 1968
   },
   "place": "moon",
-  "place_text": "Lunar orbit, Apollo 8",
+  "place_text": "Apollo 8, just out of lunar orbit",
   "coordinates": null,
   "kind": "sighting",
   "claims": [],
@@ -21,11 +21,29 @@
       "kind": "firsthand",
       "cites": [],
       "documents": []
+    },
+    {
+      "document": "apollo-8-flight-journal-day-4-trans-earth-injection",
+      "page": "089:34:25, Jim Lovell",
+      "teller": "jim-lovell",
+      "quote": "Roger. Please be informed there is a Santa Claus.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "apollo-8-flight-journal-day-4-trans-earth-injection",
+      "page": "089:34:37, Jim Lovell",
+      "teller": "jim-lovell",
+      "quote": "And burn status report: it burned on time",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
     }
   ],
   "related": [],
   "tags": [],
-  "score": 2.0,
+  "score": 3.0,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 1,
@@ -35,7 +53,7 @@
     "secondhand": 0,
     "researcher": 0,
     "host": 0,
-    "documents": 0,
+    "documents": 1,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
@@ -47,7 +65,16 @@
       "NO-z5BaM61U"
     ]
   },
-  "attestation": 1.0,
+  "attestation": 1.5,
   "tier": "told-once",
-  "plain": "In 1968, while Apollo 8 was in orbit around the Moon, the astronaut Jim Lovell said over the radio: \"Please be informed there is a Santa Claus.\" The words are Lovell's own, heard on the show in an episode about a Japanese monk and NASA's UFO footage. There the line is treated as a possible sighting, which would mean that a cheerful Christmas remark was a hint at something the crew had seen."
+  "plain": "On Christmas Day 1968, as Apollo 8 came out from behind the Moon and back into radio contact, the astronaut Jim Lovell told Houston: \"Please be informed there is a Santa Claus.\" The show plays his words as a possible code for something strange the crew had seen out there. The mission transcript has the line just after the crew had fired their engine to start for home, and Lovell goes straight on to say \"it burned on time\", so the remark sits beside good news about the engine, and the hidden meaning is the show's reading.",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Apollo 8 Flight Journal, Day 4: Trans-Earth Injection",
+      "date": "1968-12-25",
+      "source": "https://apollojournals.org/afj/ap08fj/22b-day4_tei.html",
+      "text": "The corrected transcript has the line on Christmas Day 1968, seconds after radio contact came back: Apollo 8 had just fired its engine behind the Moon to start for home. Houston answers \"You're the best ones to know\", and Lovell goes straight on to his \"burn status report: it burned on time\". In that run of talk the remark sits beside the good news about the engine; taking Santa Claus as a word for something the crew saw is the show's reading."
+    }
+  ]
 }

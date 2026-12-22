@@ -26,33 +26,61 @@
         "apollo-17-transcript",
         "2026-pentagon-ufo-file-drop"
       ]
+    },
+    {
+      "document": "apollo-17-transcript",
+      "page": "Tape 46/6, Eugene Cernan",
+      "teller": "eugene-cernan",
+      "quote": "it's definitely not a particle that's nearby because there is another one I can look at and get a three-dimensional comparison with. It is a - it is a bright object, and it's obviously rotating because it's flashing.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "apollo-17-transcript",
+      "page": "Tape 46/7, Eugene Cernan",
+      "teller": "eugene-cernan",
+      "quote": "It's something physical in the distance.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.2,
+  "score": 3.7,
   "profile": {
-    "independent_tellers": 1,
-    "firsthand": 0,
+    "independent_tellers": 2,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 0,
     "host": 1,
-    "documents": 0,
-    "credited_documents": 2,
+    "documents": 1,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "firsthand",
     "tellers": [
+      "eugene-cernan",
       "jesse-michels"
     ],
     "episodes": [
       "NO-z5BaM61U"
     ]
   },
-  "attestation": 0.6,
-  "tier": "told-once",
-  "plain": "Partway through the Apollo 17 mission to the Moon in 1972, the astronaut Eugene Cernan is said to have spotted a bright object flashing in the distance. Michels tells this himself, crediting the mission transcript and a batch of UFO files the Pentagon released in 2026: in his account, Cernan was adamant that these were not particles drifting near the spacecraft, but something farther off, pulsing in a regular pattern and \"clearly rotating\". If he was right, an astronaut reported an unexplained object in space while the mission was still under way."
+  "attestation": 1.85,
+  "tier": "well-attested",
+  "plain": "On the Apollo 17 flight to the Moon in December 1972, the astronaut Eugene Cernan reported a bright object flashing in the distance, apparently spinning. Michels tells the story from NASA's transcript of the crew's radio talk, and stresses that Cernan was adamant it was no nearby speck. The transcript has Cernan saying \"it's definitely not a particle that's nearby\", because he could compare it with another one in view. He goes on: \"it is a bright object, and it's obviously rotating because it's flashing\", and later, \"It's something physical in the distance.\" For Michels it matters because it would mean a trained astronaut met something strange in space and said so on an open radio line. The same transcript gives the crew's own guesses. Cernan's crewmate Harrison Schmitt had looked through a small telescope and said it \"sure looks like the S-IVB\", the spent upper stage of their own rocket, and Cernan later counted two flashing objects and said they \"could be SLA panels\", covers the rocket had shed, adding \"I don't know\". That it was something stranger is the step the show takes.",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Apollo 17 Air-to-Ground Voice Transcription",
+      "date": "1972-12",
+      "source": "https://watchthestars.pages.dev/documents/apollo-17-flight-transcript-1972.pdf",
+      "text": "Cernan's words are in the transcript as Michels gives them. He is taking up what his crewmate Harrison Schmitt had just reported: Schmitt had looked through a monocular and said it \"sure looks like the S-IVB\", the spent upper stage of their own rocket. Later Cernan counts two such flashers and says they \"could be SLA panels\", covers the rocket had shed, and adds \"I don't know\". So the crew's own guesses were pieces of their rocket; that it was something stranger is the step the show takes."
+    }
+  ]
 }

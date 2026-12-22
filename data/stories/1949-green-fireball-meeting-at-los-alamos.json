@@ -35,7 +35,7 @@
       "quote": "A declassified report from February 16th, [music] 1949 by Commander Richard Mandelcorn. The subject line names Project Grudge",
       "kind": "host",
       "cites": [
-        "richard-mandelcorn",
+        "richard-mandelkorn",
         "edward-teller"
       ],
       "documents": [
@@ -52,34 +52,80 @@
         "place_text": "Los Alamos, New Mexico",
         "story_kind": "document"
       }
+    },
+    {
+      "document": "february-16-1949-report-by-commander-richard-mandelcorn",
+      "page": "Page 90, subject line",
+      "teller": "richard-mandelkorn",
+      "quote": "Subject Project “Grudge”",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "february-16-1949-report-by-commander-richard-mandelcorn",
+      "page": "Page 90",
+      "teller": "richard-mandelkorn",
+      "quote": "a conference was held at Los Alamos to consider the so-called green fireball phenomena which commenced about December 1948",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "february-16-1949-report-by-commander-richard-mandelcorn",
+      "page": "Page 92",
+      "teller": "richard-mandelkorn",
+      "quote": "Mr Teller has the tentative opinion they are not material objects passing through the air",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "february-16-1949-report-by-commander-richard-mandelcorn",
+      "page": "Page 93",
+      "teller": "richard-mandelkorn",
+      "quote": "there is cause for concern of the continued occurrences of unexplainable phenomena of this nature in the vicinity of sensitive installations",
+      "kind": "official",
+      "cites": [],
+      "documents": []
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.2,
+  "score": 3.3,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
-    "official_records": 0,
+    "official_records": 1,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 0,
     "host": 1,
-    "documents": 0,
-    "credited_documents": 2,
+    "documents": 1,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "official",
     "tellers": [
-      "jesse-michels"
+      "jesse-michels",
+      "richard-mandelkorn"
     ],
     "episodes": [
       "1F7DHbSbgbQ",
       "NO-z5BaM61U"
     ]
   },
-  "attestation": 0.6,
-  "tier": "told-once",
-  "plain": "In February 1949, scientists and officers met at Los Alamos, the nuclear weapons laboratory in New Mexico, to discuss the \"green fireball problem\", a puzzle over glowing green objects in the sky. Michels tells this himself from a declassified report dated February 16, 1949, by a Commander Richard Mandelcorn, and says it carries the names of the physicist Edward Teller and Lincoln LaPaz, a scientist who studied meteors. He says its subject line names Project Grudge, the Air Force's UFO study of the time, and he brings it up because it would mean some of the country's leading nuclear minds were taking strange lights seriously."
+  "attestation": 1.65,
+  "tier": "well-attested",
+  "plain": "In February 1949, scientists and military officers met at Los Alamos, the nuclear weapons laboratory in New Mexico, to work out what strange green lights had been crossing the sky nearby. Michels tells this from a declassified report, and points to two of the names in it: the physicist Edward Teller and a meteor expert named Lincoln LaPaz. For him it matters because it would mean leading weapons scientists were taking unexplained objects seriously, in secret, from early on. The report was written on 18 February 1949 by a Navy commander, Richard Mandelkorn, two days after the meeting. Its subject line reads \"Project 'Grudge'\", the name of the Air Force's UFO study at the time, and it says the \"so-called green fireball phenomena\" had begun about December 1948. It records Teller's \"tentative opinion\" that the lights \"are not material objects passing through the air\", since something solid moving that fast would have been heard; he pointed to electronics and optics instead. Mandelkorn himself saw \"cause for concern\" in \"unexplainable phenomena of this nature in the vicinity of sensitive installations\". What the lights were, the meeting left to further study.",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Report of Trip to Los Alamos, New Mexico, 16 February 1949",
+      "date": "1949-02-18",
+      "source": "https://uapbrowser.com/en/cases/dow-uap-d017-uap-reported-at-sandia-base-1948-1950",
+      "text": "The report is dated 18 February 1949 and tells of the meeting on the 16th; its author's name is spelled Mandelkorn. It bears out the subject line, and Teller and LaPaz at the table. It also gives Teller's view: something solid moving that fast would have been heard, so he thought the lights were \"not material objects\" and pointed to electronics and optics. Mandelkorn found \"cause for concern\" in lights nobody could explain near sensitive sites; what they were, the meeting left to further study."
+    }
+  ]
 }

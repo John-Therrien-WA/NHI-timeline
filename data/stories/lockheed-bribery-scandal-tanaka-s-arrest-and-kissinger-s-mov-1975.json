@@ -20,38 +20,90 @@
       "quote": "In February of 1976, the Church Subcommittee revealed that this same company had spent the better part of two decades funneling millions of dollars in secret payments to the most powerful men in Japan,",
       "kind": "host",
       "cites": [
-        "senator-frank-church",
+        "frank-church",
         "kakuei-tanaka",
         "henry-kissinger"
       ],
+      "documents": []
+    },
+    {
+      "document": "lockheed-corporation-or-political-actor",
+      "page": "On Yoshio Kodama",
+      "teller": "frank-church",
+      "quote": "Kodoma received from Lockheed approximately $7 million.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "lockheed-corporation-or-political-actor",
+      "page": "On the hearings of 4 and 6 February 1976",
+      "teller": "frank-church",
+      "quote": "In line with its policy, the subcommittee did not make public the names of the intended recipients.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "telegram-11294-from-the-embassy-in-japan-arrest-of-former-pr",
+      "page": "Summary",
+      "teller": "us-embassy-in-tokyo",
+      "quote": "KAKUEI TANAKA, JAPAN’S PRIME MINISTER FROM 1972 TO 1974, WAS ARRESTED ON JULY 27 ON CHARGES OF VIOLATING THE FOREIGN EXCHANGE LAW BY TAKING SOME FIVE HUNDRED MILLION YEN ($1.7 MILLION) IN FUNDS SUPPLIED BY THE LOCKHEED CORPORATION.",
+      "kind": "official",
+      "cites": [],
       "documents": []
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.2,
+  "score": 5.4,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 3,
     "firsthand": 0,
-    "official_records": 0,
+    "official_records": 2,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 0,
     "host": 1,
-    "documents": 0,
+    "documents": 2,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "official",
     "tellers": [
-      "jesse-michels"
+      "frank-church",
+      "jesse-michels",
+      "us-embassy-in-tokyo"
     ],
     "episodes": [
       "U3bNSUiCvPg"
     ]
   },
-  "attestation": 0.1,
-  "tier": "told-once",
-  "plain": "The American aircraft maker Lockheed secretly paid millions of dollars to the most powerful men in Japan over the better part of two decades, and a Senate subcommittee under Senator Frank Church revealed it in February 1976, as Michels tells it. The story also takes in the arrest of Kakuei Tanaka, a former Japanese prime minister, and a move by Henry Kissinger, then US secretary of state, to keep the names of those involved from coming out. Michels tells it himself, citing the Church subcommittee, and it matters to him as a sign of how much hidden influence an American defence company had in Japan."
+  "attestation": 2.7,
+  "tier": "well-attested",
+  "plain": "The American aircraft maker Lockheed spent the better part of two decades secretly paying millions of dollars to the most powerful men in Japan, and Washington then moved to keep their names quiet. That is how Michels tells it, and if he is right, the US government shielded powerful friends abroad from a scandal. The payments came out in February 1976, in hearings held by a Senate subcommittee under Senator Frank Church. Church himself, writing in The Harvard Crimson that October, says that Yoshio Kodama, a power broker with ties to the underworld, \"received from Lockheed approximately $7 million\". He adds that his subcommittee, as a matter of policy, \"did not make public the names of the intended recipients\", and that the evidence went to the State Department. A letter to President Ford dated 24 February 1976, printed in the State Department's documentary history, has Japan's prime minister, Takeo Miki, asking for everything to be released, \"including the names of the officials involved, if any\"; that Henry Kissinger, then Secretary of State, worked against this is Michels's own account. A cable from the US embassy in Tokyo reports what came next: Kakuei Tanaka, prime minister from 1972 to 1974, was arrested on 27 July 1976 over some 500 million yen, about $1.7 million, \"in funds supplied by the Lockheed Corporation\". The charge that day was breaking the foreign exchange law, and the cable says he was \"suspected\" of bribery but not yet charged with it.",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Lockheed: Corporation or Political Actor?",
+      "date": "1976-10-26",
+      "source": "https://www.thecrimson.com/article/1976/10/26/lockheed-corporation-or-political-actor-pon/",
+      "text": "Church, who led the subcommittee, confirms the hearings of February 1976 and names one man who was paid: Yoshio Kodama, a power broker with ties to the underworld, who got about 7 million dollars. The names of the officials the money was meant for, he writes, his subcommittee kept back as a matter of policy, and the evidence went to the State Department."
+    },
+    {
+      "kind": "source",
+      "by": "Telegram 11294 from the Embassy in Japan: Arrest of Former Prime Minister Tanaka",
+      "date": "1976-07-27",
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d227",
+      "text": "The US embassy's cable of the day confirms the arrest, its date and the 500 million yen. The charge on that day was breaking the foreign exchange law; of bribery, it says, Tanaka was \"suspected\" and not yet charged."
+    },
+    {
+      "kind": "source",
+      "by": "Letter from Japanese Prime Minister Miki to President Ford, 24 February 1976",
+      "date": "1976-02-24",
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d218",
+      "text": "A letter from Japan's prime minister, printed in the State Department's documentary history. This is the request Michels describes: Japan's prime minister asks the American president to release everything, \"including the names of the officials involved, if any\". Kissinger's move against it is Michels's own account."
+    }
+  ]
 }

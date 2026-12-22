@@ -23,33 +23,67 @@
         "e-howard-hunt"
       ],
       "documents": []
+    },
+    {
+      "document": "hunt-v-liberty-lobby-inc-824-f-2d-916",
+      "page": "Paragraph 1",
+      "teller": "phyllis-kravitch",
+      "quote": "The jury on retrial rendered a verdict for Liberty Lobby. We affirm.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "hunt-v-liberty-lobby-inc-824-f-2d-916",
+      "page": "Paragraph 2",
+      "teller": "phyllis-kravitch",
+      "quote": "an article which stated that the Central Intelligence Agency would attempt to implicate Hunt and others in the 1963 assassination of President John F. Kennedy.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.5,
+  "score": 3.1,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
-    "official_records": 0,
+    "official_records": 1,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 1,
     "host": 0,
-    "documents": 0,
+    "documents": 1,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "official",
     "tellers": [
-      "jonathan-caplan"
+      "jonathan-caplan",
+      "phyllis-kravitch"
     ],
     "episodes": [
       "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.25,
-  "tier": "told-once",
-  "plain": "In 1985, an American jury ruled against E. Howard Hunt, a former CIA officer, who had sued for libel over a published claim that he was involved in the assassination of President Kennedy. A guest named Jonathan Caplan tells Michels about it, summarising the case without naming a source: the jury that sat to hear the action Hunt brought against \"a newspaper called Liberty Lobby\", he says, \"found against Hunt\". He raises it because, on his telling, a jury heard Hunt's complaint about being linked to the killing and did not side with him."
+  "attestation": 1.55,
+  "tier": "well-attested",
+  "plain": "A former CIA officer named E. Howard Hunt sued a publisher for linking him to the murder of President Kennedy, and in 1985 a jury found against him. Jonathan Caplan, a guest who recounts the case from his reading of it, tells Michels about the verdict and says the head of the jury told reporters that the CIA had killed Kennedy and that Hunt had been part of it. If the verdict means that, an American jury accepted that the CIA had a hand in the killing. The publisher was a group called Liberty Lobby, and its weekly paper, the Spotlight, had run an article saying the CIA \"would attempt to implicate Hunt\" in the assassination. The court record comes from a federal appeals judge, Phyllis Kravitch, who wrote in August 1987: \"The jury on retrial rendered a verdict for Liberty Lobby. We affirm.\" It was the second trial, because a first jury had awarded Hunt $650,000 and that award was overturned. The case turned on libel, on what the publisher knew or should have doubted, so taking the verdict to show that Hunt took part is a further step. An unsigned web page that argues against Liberty Lobby's lawyer also reports the jury head's remark, but quotes other jurors giving a different reason: one called the article \"sloppy\" and not malicious.",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Hunt v. Liberty Lobby, Inc., 824 F.2d 916",
+      "date": "1987-08-19",
+      "source": "https://law.resource.org/pub/us/case/reporter/F2/824/824.F2d.916.85-6078.85-5400.html",
+      "text": "The appeal court confirms the verdict Caplan tells of. It adds that this was the second trial: a first jury had awarded Hunt $650,000, and that award was overturned. The paper was the weekly Spotlight, which Liberty Lobby published, and its article said the CIA \"would attempt to implicate Hunt\" in the killing. The case turned on libel, on what the publisher knew or should have doubted; that the verdict also shows Hunt took part is a further step."
+    },
+    {
+      "kind": "source",
+      "by": "Implausible Assertions: Plausible Denial, Mark Lane, E. Howard Hunt, and the Liberty Lobby Trial",
+      "source": "https://www.jfk-assassination.net/denial.htm",
+      "text": "An unsigned web page that argues against Liberty Lobby's lawyer, Mark Lane, and quotes what jurors told the press after the verdict. It bears out what Caplan goes on to say on the show, that the head of the jury told reporters the CIA had killed Kennedy and Hunt had been part of it. Other jurors gave the press another reason: one called the article \"sloppy\" and not malicious, another said they looked at \"whether there was any instances of malice\". So the one verdict was reached by jurors who did not all read it the same way."
+    }
+  ]
 }

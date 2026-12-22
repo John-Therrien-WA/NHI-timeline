@@ -3,8 +3,8 @@
   "title": "Reagan diary on the capacity to put 300 people in orbit",
   "era": "cold-war-late",
   "years": {
-    "from": 1980,
-    "to": 1989
+    "from": 1985,
+    "to": 1985
   },
   "place": "united-states",
   "place_text": "United States",
@@ -77,6 +77,15 @@
         "place_text": "White House",
         "story_kind": "document"
       }
+    },
+    {
+      "document": "ronald-reagan-diary-entry-june-11-1985",
+      "page": "Entry for 11 June 1985",
+      "teller": "ronald-reagan",
+      "quote": "Lunch was with 5 top space scientists. It was fascinating. Space truly is the last frontier and some of the developments there in astronomy etc. are like science fiction except they are real. I learned that our shuttle capacity is such we could orbit 300 people.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
     }
   ],
   "related": [
@@ -112,24 +121,25 @@
     }
   ],
   "tags": [],
-  "score": 1.7,
+  "score": 4.2,
   "profile": {
-    "independent_tellers": 2,
-    "firsthand": 0,
+    "independent_tellers": 3,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 1,
     "host": 1,
-    "documents": 0,
-    "credited_documents": 2,
+    "documents": 1,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "firsthand",
     "tellers": [
       "jason-simosa",
-      "jesse-michels"
+      "jesse-michels",
+      "ronald-reagan"
     ],
     "episodes": [
       "2ttdlCa5ZCI",
@@ -137,7 +147,22 @@
       "uVVqFg2v7ro"
     ]
   },
-  "attestation": 0.85,
+  "attestation": 2.1,
   "tier": "well-attested",
-  "plain": "President Ronald Reagan wrote in his diary that America could put 300 people into orbit, and some people take the line as a slip about a secret space fleet. The entry is dated June 11, 1985, and Michels reads it out: \"I learned that our shuttle capacity is such we could orbit 300 people.\" In another episode he says Reagan wrote it after meeting top astronomers from NASA. A researcher named Jason Samosa tells it too, from memory and more loosely, with Reagan calling the country's capacities \"mind-blowing\" and speaking of \"hundreds of people in a shuttle\". Samosa also brings in the physicists Edward Teller and Gerard K. O'Neill. Neither man claims inside knowledge: both are reading a published diary and saying what they think it implies. The line itself speaks of what the shuttles could do, and leaves open whether Reagan meant one flight, many flights or a future plan. If the tellers' reading is right, the president had been told of spacecraft far beyond those the public knew about."
+  "plain": "In the summer of 1985, President Ronald Reagan wrote in his diary that America could put 300 people in orbit, and some readers take the line as a slip about a second, secret space fleet. The entry, dated 11 June 1985, describes a lunch with \"5 top space scientists\" and says that some developments in the field \"are like science fiction except they are real\". Then comes the line that gets repeated: \"I learned that our shuttle capacity is such we could orbit 300 people.\" Michels brings the diary up himself on more than one show, once giving the exact date and reading the line out. A researcher named Jason Samosa tells it more loosely, as \"hundreds of people in a shuttle\", and brings in two physicists, Edward Teller and Gerard K. O'Neill. An editor's footnote in the State Department's documentary history, drawing on the president's daily diary, also puts Teller at the table, and says the White House lunch was about \"space exploration and space technology\". Reagan's words speak of what the shuttle \"could\" do, and leave open whether he meant one flight, the whole shuttle fleet or many flights added up; the secret fleet is a step the tellers take from there.",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Ronald Reagan, diary entry of 11 June 1985",
+      "date": "1985-06-11",
+      "source": "https://www.reaganfoundation.org/ronald-reagan/white-house-diaries/diary-entry-06111985",
+      "text": "Reagan wrote the line on 11 June 1985, after a lunch with five space scientists. He speaks of \"our shuttle capacity\" and of what it \"could\" do. Whether the 300 are one flight, the whole shuttle fleet or many flights added up, the line leaves open; reading it as a slip about a second, secret fleet is the tellers' step."
+    },
+    {
+      "kind": "source",
+      "by": "Foreign Relations of the United States, 1981-1988, volume XLIV, part 1, document 48, note 2",
+      "source": "https://history.state.gov/historicaldocuments/frus1981-88v44p1/d48",
+      "text": "An editor's footnote in the State Department's documentary history, drawing on the president's daily diary. The State Department's historians place the lunch in the White House from 12:02 to 1:17 p.m. on 11 June 1985, with the physicist Edward Teller at the table, as Samosa says, and give its subject as \"space exploration and space technology\"."
+    }
+  ]
 }

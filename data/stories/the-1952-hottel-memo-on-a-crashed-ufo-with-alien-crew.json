@@ -1,10 +1,10 @@
 {
   "id": "the-1952-hottel-memo-on-a-crashed-ufo-with-alien-crew",
-  "title": "The 1952 Hottel memo on a crashed UFO with alien crew",
+  "title": "The 1950 Hottel memo on three crashed saucers with bodies inside",
   "era": "cold-war-early",
   "years": {
-    "from": 1952,
-    "to": 1952
+    "from": 1950,
+    "to": 1950
   },
   "place": "united-states",
   "place_text": "United States (FBI)",
@@ -101,42 +101,54 @@
         "place_text": "New Mexico",
         "story_kind": "crash-retrieval"
       }
-    }
-  ],
-  "related": [
-    {
-      "story": "cia-memo-calls-ufos-a-national-security-matter-1952",
-      "relation": "same-event",
-      "note": "same years, place and kind (merge)"
     },
     {
-      "story": "majestic-12-briefing-document-1952",
-      "relation": "same-event",
-      "note": "same years, place and kind (merge)"
+      "document": "hottel-memo",
+      "page": "Second paragraph",
+      "teller": "guy-hottel",
+      "quote": "An investigator for the Air Forces stated that three so-called flying saucers had been recovered in New Mexico. They were described as being circular in shape with raised centers, approximately 50 feet in diameter. Each one was occupied by three bodies of human shape but only 3 feet tall, dressed in metallic cloth of a very fine texture.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
     },
     {
-      "story": "ruppelt-in-look-magazine-on-sightings-at-atomic-sites-1952",
-      "relation": "same-event",
-      "note": "same years, place and kind (merge)"
+      "document": "hottel-memo",
+      "page": "Third paragraph",
+      "teller": "guy-hottel",
+      "quote": "it is believed the radar interferes with the controling mechanism of the saucers.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "document": "hottel-memo",
+      "page": "Fourth paragraph",
+      "teller": "guy-hottel",
+      "quote": "No further evaluation was attempted by SA KURTZMAN concerning the above.",
+      "kind": "official",
+      "cites": [],
+      "documents": []
     }
   ],
+  "related": [],
   "tags": [],
-  "score": 1.9,
+  "score": 4.0,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 3,
     "firsthand": 0,
-    "official_records": 0,
+    "official_records": 1,
     "official_conclusions": 0,
     "journalist": 1,
     "secondhand": 0,
     "researcher": 0,
     "host": 1,
-    "documents": 0,
-    "credited_documents": 1,
+    "documents": 1,
+    "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "journalist",
+    "strongest_kind": "official",
     "tellers": [
+      "guy-hottel",
       "jesse-michels",
       "unnamed-clip-narrator"
     ],
@@ -147,7 +159,23 @@
       "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.95,
+  "attestation": 2.0,
   "tier": "well-attested",
-  "plain": "An FBI memo is said to record that the Air Force had recovered crashed flying saucers, with alien crew inside. It was written in 1950 by Guy Hottel, then head of the FBI's Washington field office, though Michels dates it to 1952 in one of his tellings. Michels brings it up often, calling it the most read document on the FBI's website. In his fullest version, an Air Force officer tells Hottel about a crashed UFO \"with an alien crew inside of it\"; in another he mentions only the craft. A news-style clip played on the show is more specific: Hottel writes that an Air Force investigator \"stated that three so-called flying saucers had been recovered in New Mexico\". As the tellers describe it, then, the memo passes on what an investigator said, and Hottel does not claim to have seen anything himself. Michels also ties it to the idea that radar brought the saucers down, and notes that it dates from the same year as a book on crashed saucers by the writer Frank Scully. It is told because it would mean that word of recovered alien craft had reached the FBI's own files."
+  "plain": "An FBI memo says that three flying saucers were recovered in New Mexico with small bodies inside, and Michels calls it the most read document on the FBI's website. It was written on 22 March 1950 by Guy Hottel, head of the FBI's Washington office, and sent to the FBI's director; Michels dates it to 1952 on one show and to 1950 on another. The memo says an Air Force investigator described the saucers as round, with raised centers, about 50 feet across. Each held \"three bodies of human shape but only 3 feet tall, dressed in metallic cloth of a very fine texture\". It adds a cause: \"it is believed the radar interferes with the controling mechanism of the saucers.\" Michels tells the story on several shows, once as a single craft with an alien crew, and a narrator in a news-style clip played on another gives the version with three saucers. For them it matters because it would mean the government knew of crashed craft and their crews as early as 1950. The memo shows that the FBI wrote the account down, after it had passed from the Air Force investigator to a Washington police detective to an FBI agent, and it says \"no further evaluation was attempted\"; that it happened as told is the step the tellers add. A 2013 FBI article, as reproduced on a website that collects government files, calls it \"a second- or third-hand claim that we never investigated\".",
+  "discussion": [
+    {
+      "kind": "source",
+      "by": "Flying Saucers, Information Concerning (the Hottel memo)",
+      "date": "1950-03-22",
+      "source": "https://www.theblackvault.com/documentarchive/wp-content/uploads/2020/10/8-8-2022-11-19-03-AM.png",
+      "text": "The memo is dated 22 March 1950 and goes from Guy Hottel, head of the FBI's Washington office, to the FBI director. What it passes on had come through three people before him: an Air Force investigator told a Washington police detective, Karl Howe, who told an FBI agent named Kurtzman, whose report Hottel sent on. So it shows that the FBI wrote this account down in 1950, saucers, small bodies, radar and all; that the thing happened as told is the step the tellers add."
+    },
+    {
+      "kind": "source",
+      "by": "FBI statement on the Guy Hottel memo",
+      "date": "2013-03",
+      "source": "https://www.theblackvault.com/documentarchive/the-guy-hottel-memo-and-the-crashed-flying-saucers-of-new-mexico-march-22-1950/",
+      "text": "The FBI's own article of 2013 about the memo's popularity on its website, read as reproduced by the Black Vault site. The FBI calls the memo \"a second- or third-hand claim that we never investigated\". It adds that some people take it for a hoax going round at the time, and that its files hold nothing to verify that either."
+    }
+  ]
 }

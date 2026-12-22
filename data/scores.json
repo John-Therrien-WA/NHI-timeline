@@ -18,16 +18,16 @@
   "median_floor": 0.5,
   "median_attestation": 0.5,
   "tiers": {
-    "well-attested": 363,
+    "well-attested": 367,
     "told-by-several": 154,
-    "told-once": 6127
+    "told-once": 6123
   },
   "counts": {
     "stories": 6644,
-    "tellings": 9569,
-    "independent_tellers": 7295,
+    "tellings": 9586,
+    "independent_tellers": 7302,
     "repetitions": 352,
-    "documents": 2418,
+    "documents": 2422,
     "contradicted": 0,
     "by_kind": {
       "cosmology": 128,
@@ -707,25 +707,26 @@
       }
     },
     "1949-green-fireball-meeting-at-los-alamos": {
-      "attestation": 0.6,
-      "score": 1.2,
-      "tier": "told-once",
+      "attestation": 1.65,
+      "score": 3.3,
+      "tier": "well-attested",
       "profile": {
-        "independent_tellers": 1,
+        "independent_tellers": 2,
         "firsthand": 0,
-        "official_records": 0,
+        "official_records": 1,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 0,
         "host": 1,
-        "documents": 0,
-        "credited_documents": 2,
+        "documents": 1,
+        "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "host",
+        "strongest_kind": "official",
         "tellers": [
-          "jesse-michels"
+          "jesse-michels",
+          "richard-mandelkorn"
         ],
         "episodes": [
           "1F7DHbSbgbQ",
@@ -11605,24 +11606,25 @@
       }
     },
     "apollo-17-transcript-cernan-sees-a-flashing-rotating-object-1972": {
-      "attestation": 0.6,
-      "score": 1.2,
-      "tier": "told-once",
+      "attestation": 1.85,
+      "score": 3.7,
+      "tier": "well-attested",
       "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
+        "independent_tellers": 2,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 0,
         "host": 1,
-        "documents": 0,
-        "credited_documents": 2,
+        "documents": 1,
+        "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "host",
+        "strongest_kind": "firsthand",
         "tellers": [
+          "eugene-cernan",
           "jesse-michels"
         ],
         "episodes": [
@@ -11683,8 +11685,8 @@
       }
     },
     "apollo-8-there-is-a-santa-claus-1968": {
-      "attestation": 1.0,
-      "score": 2.0,
+      "attestation": 1.5,
+      "score": 3.0,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -11695,7 +11697,7 @@
         "secondhand": 0,
         "researcher": 0,
         "host": 0,
-        "documents": 0,
+        "documents": 1,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
@@ -83708,25 +83710,26 @@
       }
     },
     "jury-finds-against-hunt-in-the-liberty-lobby-libel-case": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
+      "attestation": 1.55,
+      "score": 3.1,
+      "tier": "well-attested",
       "profile": {
-        "independent_tellers": 1,
+        "independent_tellers": 2,
         "firsthand": 0,
-        "official_records": 0,
+        "official_records": 1,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 1,
         "host": 0,
-        "documents": 0,
+        "documents": 1,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "researcher",
+        "strongest_kind": "official",
         "tellers": [
-          "jonathan-caplan"
+          "jonathan-caplan",
+          "phyllis-kravitch"
         ],
         "episodes": [
           "jMJDFndJAwc"
@@ -92263,25 +92266,27 @@
       }
     },
     "lockheed-bribery-scandal-tanaka-s-arrest-and-kissinger-s-mov-1975": {
-      "attestation": 0.1,
-      "score": 0.2,
-      "tier": "told-once",
+      "attestation": 2.7,
+      "score": 5.4,
+      "tier": "well-attested",
       "profile": {
-        "independent_tellers": 1,
+        "independent_tellers": 3,
         "firsthand": 0,
-        "official_records": 0,
+        "official_records": 2,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 0,
         "host": 1,
-        "documents": 0,
+        "documents": 2,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "host",
+        "strongest_kind": "official",
         "tellers": [
-          "jesse-michels"
+          "frank-church",
+          "jesse-michels",
+          "us-embassy-in-tokyo"
         ],
         "episodes": [
           "U3bNSUiCvPg"
@@ -128590,26 +128595,27 @@
       }
     },
     "reagan-diary-on-the-capacity-to-put-300-people-in-orbit-1980": {
-      "attestation": 0.85,
-      "score": 1.7,
+      "attestation": 2.1,
+      "score": 4.2,
       "tier": "well-attested",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 0,
+        "independent_tellers": 3,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 1,
         "host": 1,
-        "documents": 0,
-        "credited_documents": 2,
+        "documents": 1,
+        "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "researcher",
+        "strongest_kind": "firsthand",
         "tellers": [
           "jason-simosa",
-          "jesse-michels"
+          "jesse-michels",
+          "ronald-reagan"
         ],
         "episodes": [
           "2ttdlCa5ZCI",
@@ -153690,24 +153696,25 @@
       }
     },
     "the-1952-hottel-memo-on-a-crashed-ufo-with-alien-crew": {
-      "attestation": 0.95,
-      "score": 1.9,
+      "attestation": 2.0,
+      "score": 4.0,
       "tier": "well-attested",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 3,
         "firsthand": 0,
-        "official_records": 0,
+        "official_records": 1,
         "official_conclusions": 0,
         "journalist": 1,
         "secondhand": 0,
         "researcher": 0,
         "host": 1,
-        "documents": 0,
-        "credited_documents": 1,
+        "documents": 1,
+        "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "journalist",
+        "strongest_kind": "official",
         "tellers": [
+          "guy-hottel",
           "jesse-michels",
           "unnamed-clip-narrator"
         ],

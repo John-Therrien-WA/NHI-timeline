@@ -767,6 +767,7 @@ def expectations(root: Root) -> list[str]:
         if people_built.get(pid, {}).get("aliases") != e["aliases"]:
             out.append(f"expect: person {pid} has aliases {people_built.get(pid, {}).get('aliases')} in site/data.json, expected {e['aliases']}")
     out += image_refusal_problems(root)
+    out += image_lead_problems(root)
     out += image_ingest_problems(root)
     out += person_fold_refusal_problems()
     out += document_fold_expectations(root, exp)
@@ -884,6 +885,49 @@ def image_refusal_problems(root: Root) -> list[str]:
     left = images.problems(root, stories, alias, people)
     if left:
         out.append(f"expect: the fixture's own images have problems after the refusal cases: {left}")
+    return out
+
+
+def image_lead_problems(root: Root) -> list[str]:
+    """The picture marked `lead` stands first in the story's block whatever its directory, number and kind,
+    and is the only one to carry the field; a second lead under the story's alias stops check and build, and
+    a lead that is not true or is on a headshot is refused."""
+    vault = "the-vault-beneath-mount-fictus-1971"  # an alias directory holding one place-then picture
+    stories, alias, people = _image_context(root)
+    survivor = alias[vault]
+    sc = {**load_json(root.data / "images" / "bo-fixture" / "1.json"), "kind": "object", "caption": "A fictional crate."}
+    png = (root.site / "images" / "bo-fixture" / "1.png").read_bytes()
+    held = load_json(root.data / "images" / vault / "1.json")
+    out: list[str] = []
+    try:
+        (root.site / "images" / survivor).mkdir(parents=True)
+        for n in (1, 2):
+            save_json(root.data / "images" / survivor / f"{n}.json",
+                      {**sc, "file": f"images/{survivor}/{n}.png", "image_url": f"https://example.org/fixture/lead{n}.png",
+                       **({"lead": True} if n == 2 else {})})
+            (root.site / "images" / survivor / f"{n}.png").write_bytes(png)
+        if got := images.problems(root, stories, alias, people):
+            out.append(f"expect: images.problems refused a story's lead picture: {got}")
+        got = [(b["file"], b.get("lead")) for b in images.blocks(root, stories, alias, people)[0][survivor]]
+        want = [(f"images/{survivor}/2.png", True), (f"images/{survivor}/1.png", None), (held["file"], None)]
+        if got != want:
+            out.append(f"expect: images.blocks gave {got}, expected the lead picture first: {want}")
+        save_json(root.data / "images" / vault / "1.json", {**held, "lead": True})
+        if not any("a second lead picture" in g for g in images.problems(root, stories, alias, people)):
+            out.append("expect: images.problems let a second lead picture under the story's alias through")
+        try:
+            images.blocks(root, stories, alias, people)
+            out.append("expect: images.blocks built a story with two lead pictures")
+        except SystemExit as x:
+            if "2 lead pictures" not in str(x):
+                out.append(f"expect: images.blocks stopped on two lead pictures without saying so: {x}")
+        for bad, typ, words in (({"lead": False}, "story", "lead is true or left out"), ({"lead": True}, "person", "not a headshot")):
+            if not any(words in g for g in images.fields_problems("case", {**sc, **bad}, images.SIDECAR_KEYS, images.SIDECAR_OPTIONAL, typ)):
+                out.append(f"expect: images.fields_problems let {bad} on a {typ}'s picture through")
+    finally:
+        save_json(root.data / "images" / vault / "1.json", held)
+        for d in (root.data / "images" / survivor, root.site / "images" / survivor):
+            shutil.rmtree(d, ignore_errors=True)
     return out
 
 

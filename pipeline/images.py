@@ -11,11 +11,12 @@ showing someone the story is about, named in `person` (their person id when they
 else their name), allowed only when two or more independent tellers tell the story or the person shown
 tells it themselves (read from data/scores.json), so a face never stands beside one other person's
 claim about them. A person's own image is a `headshot`, free-licensed only, and the page shows it only
-beside that person's own tellings, never as a story's picture.
+beside that person's own tellings, never as a story's picture. One picture of a story may carry
+`"lead": true`: the one a person chose to stand first, whatever its kind.
 Free images are at most 1200 px on the long side, fair-use ones at most 480 px.
 
 The manifest is a JSON list of `{ "owner", "kind", "image_url", "source", "licence", "licence_kind",
-"credit", "caption", "date"?, "person"? }`. Every entry is checked before anything is downloaded: an owner that
+"credit", "caption", "date"?, "person"?, "lead"? }`. Every entry is checked before anything is downloaded: an owner that
 resolves to no story, alias or person, a kind that does not fit the owner, a fair-use headshot or
 person picture, a person picture the story's tellers do not allow, an
 `image_url` or `source` that is not http(s), or a missing or unknown field stops the run. An entry
@@ -64,10 +65,10 @@ from .common import DATE, HTTP, PICTURE_DATE_RULE, REPO, Root, load_json, rel, s
 STORY_IMAGE_KINDS = ("object", "place-then", "place-now", "person")
 PERSON_IMAGE_KINDS = ("headshot",)
 LICENCE_KINDS = ("free", "fair-use")
-SIDECAR_KEYS = ("file", "kind", "caption", "source", "image_url", "licence", "licence_kind", "credit", "date", "person", "fetched")
-SIDECAR_OPTIONAL = ("date", "person")
-MANIFEST_KEYS = ("owner", "kind", "image_url", "source", "licence", "licence_kind", "credit", "caption", "date", "person")
-MANIFEST_OPTIONAL = ("date", "person")
+SIDECAR_KEYS = ("file", "kind", "caption", "source", "image_url", "licence", "licence_kind", "credit", "date", "person", "lead", "fetched")
+SIDECAR_OPTIONAL = ("date", "person", "lead")
+MANIFEST_KEYS = ("owner", "kind", "image_url", "source", "licence", "licence_kind", "credit", "caption", "date", "person", "lead")
+MANIFEST_OPTIONAL = ("date", "person", "lead")
 BLOCK_KEYS = ("file", "kind", "caption", "credit", "licence", "licence_kind", "source", "date", "person")
 MAX_PX = {"free": 1200, "fair-use": 480}
 USER_AGENT = "NHI-timeline/0.1 (research; contact via github John-Therrien-WA)"
@@ -237,6 +238,11 @@ def fields_problems(where: str, e: dict, keys: tuple, optional: tuple, owner_typ
             out.append(f"{where}: a person picture must be free-licensed, never fair use")
     elif "person" in e:
         out.append(f"{where}: person belongs to a person picture only, not a {e.get('kind')!r} one")
+    if "lead" in e:
+        if e["lead"] is not True:
+            out.append(f"{where}: lead is true or left out, not {e['lead']!r}")
+        if owner_type == "person":
+            out.append(f"{where}: lead belongs to a story's picture, not a headshot")
     return out
 
 
@@ -292,6 +298,7 @@ def problems(root: Root, stories: dict, story_alias: dict[str, str], people: dic
     claimed: set[str] = set()
     profiles = load_profiles(root)
     seen_urls: dict[tuple[str, str], dict[str, str]] = {}  # resolved owner -> {image_url: "<dir>/<n>"}
+    leads: dict[tuple[str, str], str] = {}  # resolved owner -> "<dir>/<n>" of its lead picture
     for owner, rows in sorted(sidecars.items()):
         try:
             resolved = resolve_owner(owner, stories, story_alias, people)
@@ -313,6 +320,10 @@ def problems(root: Root, stories: dict, story_alias: dict[str, str], people: dic
                 if url in urls:
                     out.append(f"{where}: image_url is the same as data/images/{urls[url]}.json's")
                 urls[url] = f"{owner}/{n}"
+            if sc.get("lead") is True and resolved:
+                if resolved in leads:
+                    out.append(f"{where}: a second lead picture for the story, beside data/images/{leads[resolved]}.json")
+                leads[resolved] = f"{owner}/{n}"
             f = sc.get("file")
             if not isinstance(f, str):
                 out.append(f"{where}: file must be a path relative to site/")
@@ -341,13 +352,14 @@ def site_image_files(root: Root) -> list[str]:
 
 
 def block(sc: dict) -> dict:
-    """The image as the page gets it."""
-    return {k: sc.get(k) for k in BLOCK_KEYS}
+    """The image as the page gets it; `lead` is there only on the picture chosen to stand first."""
+    return {**{k: sc.get(k) for k in BLOCK_KEYS}, **({"lead": True} if sc.get("lead") is True else {})}
 
 
 def blocks(root: Root, stories: dict, story_alias: dict[str, str], people: dict) -> tuple[dict[str, list[dict]], dict[str, dict]]:
     """({story id: [blocks]}, {person id: first headshot block}) for build.py; an alias's images fold into
-    the surviving story after the story's own. Fails on an owner that resolves to nothing."""
+    the surviving story after the story's own, and the `lead` picture stands before all of them. Fails on an
+    owner that resolves to nothing and on a story with two leads."""
     by_story: dict[str, list[tuple[int, int, dict]]] = {}
     by_person: dict[str, dict] = {}
     for owner, rows in sorted(load_sidecars(root).items()):
@@ -362,7 +374,10 @@ def blocks(root: Root, stories: dict, story_alias: dict[str, str], people: dict)
                 by_story.setdefault(oid, []).append((0 if owner == oid else 1, n, block(sc)))
             elif oid not in by_person:
                 by_person[oid] = block(sc)
-    return ({sid: [b for _, _, b in sorted(rows, key=lambda r: (r[0], r[1]))] for sid, rows in by_story.items()}, by_person)
+    for sid, rows in by_story.items():
+        if (n := sum("lead" in b for _, _, b in rows)) > 1:
+            raise SystemExit(f"build: story {sid} has {n} lead pictures, one at most (run pipeline.check)")
+    return ({sid: [b for _, _, b in sorted(rows, key=lambda r: ("lead" not in r[2], r[0], r[1]))] for sid, rows in by_story.items()}, by_person)
 
 
 # ---------- ingest ----------

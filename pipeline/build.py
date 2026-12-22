@@ -19,7 +19,7 @@ never a link, since one host telling fifty stories would link every story to eve
 story's `discussion` (the debunk, rebunk, note and source entries, an empty list when it has none; an
 entry with an episode also gets the YouTube `url` at its `time`) and `notes_open` (the open entries of data/notes/<id>.json and of the notes files of its
 aliases, 0 when there are none), the story's `images` (the object and place photographs of
-data/images/<id> and of its aliases' directories, an empty list when it has none), each person's
+data/images/<id> and of its aliases' directories, the one marked `lead` first, an empty list when it has none), each person's
 `aliases` (the ids `pipeline.people --fold` folded into them, an empty list when none) and `image` (the
 first headshot, or null), the
 axes, the corpus date (the latest episode published), and beside the stories the scoring block

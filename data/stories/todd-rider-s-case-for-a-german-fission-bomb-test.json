@@ -1,0 +1,73 @@
+{
+  "id": "todd-rider-s-case-for-a-german-fission-bomb-test",
+  "title": "Todd Rider's case for a German fission bomb test",
+  "era": null,
+  "years": null,
+  "place": "united-states",
+  "place_text": "Germany",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 4599.0,
+      "to_s": 4606.0,
+      "teller": "todd-rider",
+      "quote": "Germany [1:16:41] successfully tested one or more fission [1:16:43] bombs at the end of the war.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5225.0,
+      "to_s": 5237.0,
+      "teller": "jesse-michels",
+      "quote": "there's a guy named Todd Rider, who I believe is a very impressive physicist at MIT, who also says that he fully thinks that uh the Nazis had nukes.",
+      "kind": "host",
+      "cites": [
+        "todd-rider"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both are Todd Rider's case that Nazi Germany had working nuclear weapons by the end of the war.",
+      "as_told": {
+        "title": "Todd Rider: the Nazis had nuclear weapons",
+        "years": null,
+        "place_text": "Germany and America",
+        "story_kind": "theory"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "aliases": [
+    "todd-rider-the-nazis-had-nuclear-weapons"
+  ],
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 1,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "todd-rider"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g",
+      "WRNngby7hk8"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

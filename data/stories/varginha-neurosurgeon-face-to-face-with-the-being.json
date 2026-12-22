@@ -1,0 +1,53 @@
+{
+  "id": "varginha-neurosurgeon-face-to-face-with-the-being",
+  "title": "Varginha neurosurgeon face to face with the being",
+  "era": null,
+  "years": null,
+  "place": "brazil-varginha",
+  "place_text": "Varginha, Brazil",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2292.0,
+      "to_s": 2299.0,
+      "teller": "jesse-michels",
+      "quote": "there's you know the chief neurosurgeon\nof Varginha uh says he was face to face\nwith the alien being for four minutes.",
+      "kind": "host",
+      "cites": [
+        "james-fox"
+      ],
+      "documents": [
+        "moment-of-contact"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.7,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.35,
+  "tier": "told-once"
+}

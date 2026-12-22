@@ -1,0 +1,51 @@
+{
+  "id": "robin-s-hematologist-was-away-at-chernobyl",
+  "title": "Robin's hematologist was away at Chernobyl",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "London and Chernobyl",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 5958.0,
+      "to_s": 5969.0,
+      "teller": "tara-swart",
+      "quote": "When Robin was sick the first time, the only reason he didn't get the top hematologist in London was because that hematologist was at Chernobyl.",
+      "kind": "secondhand",
+      "cites": [
+        "robin"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "laviolette-s-tom-v2s-modified-for-space-in-1948",
+  "title": "LaViolette's 'Tom': V2s modified for space in 1948",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1948,
+    "to": 1948
+  },
+  "place": null,
+  "place_text": "unspecified",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6848.0,
+      "to_s": 6861.0,
+      "teller": "jason-simosa",
+      "quote": "Tom tells him, and this is prior to these new drops coming out, that there was actually work going on to modify V2 rockets to get them up into space early, right?",
+      "kind": "researcher",
+      "cites": [
+        "paul-laviolette",
+        "tom",
+        "timothy-good",
+        "thomas-townsend-brown"
+      ],
+      "documents": [
+        "pursue-files"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

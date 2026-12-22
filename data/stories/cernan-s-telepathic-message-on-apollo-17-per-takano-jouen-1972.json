@@ -24,6 +24,29 @@
         "eugene-cernan"
       ],
       "documents": []
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 550.0,
+      "to_s": 555.0,
+      "teller": "takano-josen",
+      "quote": "And and his answer was they said to me never come back again.",
+      "kind": "secondhand",
+      "cites": [
+        "eugene-cernan"
+      ],
+      "documents": [],
+      "difference": "Words the message as 'never come back again' and does not mention telepathy in the quoted line.",
+      "link_reason": "Both are Takano's account that Cernan said he received a message on Apollo 17 that humans were not wanted back at the Moon.",
+      "as_told": {
+        "title": "Cernan tells Takano he was told never to come back to the moon",
+        "years": {
+          "from": 1972,
+          "to": 1972
+        },
+        "place_text": "The moon",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
@@ -40,13 +63,14 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
-      "jesse-michels"
+      "takano-josen"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "uVVqFg2v7ro"
     ]
   },

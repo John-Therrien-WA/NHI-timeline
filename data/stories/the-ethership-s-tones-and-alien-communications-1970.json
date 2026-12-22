@@ -1,0 +1,56 @@
+{
+  "id": "the-ethership-s-tones-and-alien-communications-1970",
+  "title": "The Ethership's tones and alien communications",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1970,
+    "to": 1979
+  },
+  "place": null,
+  "place_text": "not stated",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 3498.0,
+      "to_s": 3516.0,
+      "teller": "greg-malatzi",
+      "quote": "he often talks about these these messages of trying to again explain that this is this is how we communicate. This is how the universe is connected. It's all sound, you know?",
+      "kind": "secondhand",
+      "cites": [
+        "willard-van-de-bogart"
+      ],
+      "documents": [
+        "the-ethership"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

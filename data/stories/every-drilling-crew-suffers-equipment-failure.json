@@ -13,11 +13,35 @@
       "episode": "uYyXpx7ADJQ",
       "from_s": 6054.0,
       "to_s": 6065.0,
-      "teller": "breaks-silence",
+      "teller": "brandon-fugal",
       "quote": "boring. We start drilling. Well, every drilling expert, and I'm talking every one of them that we brought out, has had dramatic equipment malfunction.",
       "kind": "firsthand",
       "cites": [],
-      "documents": []
+      "documents": [],
+      "teller_was": "breaks-silence"
+    },
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 2897.0,
+      "to_s": 2905.0,
+      "teller": "brandon-fugal",
+      "quote": "Every drilling expert, and I'm talking [0:48:19] every one of them that we brought out [0:48:22] has had dramatic equipment malfunction",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "The speaker is left unnamed, from a clip.",
+      "link_reason": "Both are the same claim that every drilling expert brought to Skinwalker Ranch had dramatic equipment malfunction.",
+      "as_told": {
+        "title": "Drilling malfunctions at Skinwalker Ranch",
+        "years": null,
+        "place_text": "Skinwalker Ranch",
+        "story_kind": "encounter"
+      },
+      "replay_of": {
+        "episode": "uYyXpx7ADJQ",
+        "from_s": 6054.0
+      },
+      "teller_was": "unnamed-speaker-in-skinwalker-ranch-clip"
     }
   ],
   "related": [],
@@ -38,9 +62,10 @@
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
-      "breaks-silence"
+      "brandon-fugal"
     ],
     "episodes": [
+      "WRNngby7hk8",
       "uYyXpx7ADJQ"
     ]
   },

@@ -1,0 +1,52 @@
+{
+  "id": "pakistan-s-early-suparco-space-program-1960",
+  "title": "Pakistan's early SUPARCO space program",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1960,
+    "to": 1969
+  },
+  "place": null,
+  "place_text": "Pakistan",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4681.0,
+      "to_s": 4683.0,
+      "teller": "jason-simosa",
+      "quote": "Like in the 60s, they were putting things up in space.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

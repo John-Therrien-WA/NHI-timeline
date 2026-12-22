@@ -35,6 +35,29 @@
       "kind": "firsthand",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4438.0,
+      "to_s": 4446.0,
+      "teller": "jonathan-caplan",
+      "quote": "maybe those experiences\nuh were instrumental in leading him to\nwrite this critical book on UFOs and\nNukes.",
+      "kind": "secondhand",
+      "cites": [
+        "robert-hastings"
+      ],
+      "documents": [
+        "confessions",
+        "ufos-and-nukes"
+      ],
+      "difference": "Suggests these experiences, from childhood on, may have led him to write UFOs and Nukes.",
+      "link_reason": "Both concern Robert Hastings's own experiences as recounted in Confessions, the book he wrote after UFOs and Nukes.",
+      "as_told": {
+        "title": "Robert Hastings's own experiences leading him to write on UFOs and nukes",
+        "years": null,
+        "place_text": "not stated",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [
@@ -45,14 +68,14 @@
     }
   ],
   "tags": [],
-  "score": 4.2,
+  "score": 5.2,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 3,
     "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
     "host": 1,
     "documents": 1,
@@ -62,13 +85,15 @@
     "strongest_kind": "firsthand",
     "tellers": [
       "jesse-michels",
+      "jonathan-caplan",
       "robert-hastings"
     ],
     "episodes": [
-      "bVhSPH2A5Vw"
+      "bVhSPH2A5Vw",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 2.1,
+  "attestation": 2.6,
   "tier": "well-attested",
   "plain": "Robert Hastings, a researcher known for gathering stories of UFOs over US nuclear weapons sites, says he has himself been taken by aliens. Michels says that after his book UFOs and Nukes, Hastings wrote another called Confessions, about his own personal abduction experiences. Hastings says so in his own words in an article dated 16 November 2025: 'as an abductee myself, who has repeatedly experienced the physical reality of these amazing encounters, I am admittedly biased.' In that passage he is writing about his hope that humanity as a whole will come to accept these encounters. It matters to the tellers because a leading collector of military witnesses counts himself among the witnesses. The two tellers are Michels, describing the book, and Hastings, speaking for himself in print."
 }

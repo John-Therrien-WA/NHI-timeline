@@ -111,6 +111,29 @@
         "place_text": "U.S. Congress, Washington, D.C.",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4783.0,
+      "to_s": 4791.0,
+      "teller": "jonathan-caplan",
+      "quote": "I really would rate highly as a watershed moment David Grush's testimony. I think that's fundamental.",
+      "kind": "researcher",
+      "cites": [
+        "david-grusch"
+      ],
+      "documents": [],
+      "difference": "Rates the testimony as a fundamental watershed moment.",
+      "link_reason": "Both are David Grusch's testimony to Congress about UFO programs.",
+      "as_told": {
+        "title": "David Grusch's testimony as a watershed",
+        "years": {
+          "from": 2017,
+          "to": 2017
+        },
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -243,7 +266,7 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 3,
+    "repetitions": 4,
     "contradicted": false,
     "strongest_kind": "official",
     "tellers": [
@@ -255,7 +278,8 @@
       "6bqaHVSlVeU",
       "DPmO-2E7Ayg",
       "aa9Xx5wI8Rw",
-      "dnnpyNuPdXs"
+      "dnnpyNuPdXs",
+      "jMJDFndJAwc"
     ]
   },
   "attestation": 1.3,

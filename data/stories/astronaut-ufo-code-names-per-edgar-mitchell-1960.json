@@ -24,6 +24,27 @@
         "edgar-mitchell"
       ],
       "documents": []
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 953.0,
+      "to_s": 965.0,
+      "teller": "jesse-michels",
+      "quote": "Because you don't say UFO, not to Houston. You say bogey. You say skunk. You say Santa Claus. Or maybe you say moon pigeons.",
+      "kind": "secondhand",
+      "cites": [
+        "takano-josen",
+        "eugene-cernan"
+      ],
+      "documents": [],
+      "difference": "Credits Cernan as well as Takano rather than Edgar Mitchell, and lists bogey, skunk, Santa Claus and moon pigeons.",
+      "link_reason": "Both are the claim, relayed through Takano from an astronaut, that NASA astronauts used code names for UFOs.",
+      "as_told": {
+        "title": "NASA UFO code words: bogey, skunk, Santa Claus",
+        "years": null,
+        "place_text": "NASA space missions",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -47,6 +68,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "uVVqFg2v7ro"
     ]
   },

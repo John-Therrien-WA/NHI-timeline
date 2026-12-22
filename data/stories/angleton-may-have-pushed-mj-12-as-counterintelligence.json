@@ -70,6 +70,31 @@
         "place_text": "USA",
         "story_kind": "theory"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1490.0,
+      "to_s": 1500.0,
+      "teller": "jesse-michels",
+      "quote": "And my understanding is that\nthey were released as kind of a counter\nintel initiative under James Jesus\nAngleton,",
+      "kind": "host",
+      "cites": [
+        "james-angleton"
+      ],
+      "documents": [
+        "mj12-documents"
+      ],
+      "difference": "",
+      "link_reason": "Both put the MJ-12 documents down to James Jesus Angleton releasing them as counterintelligence.",
+      "as_told": {
+        "title": "Majestic 12 documents as an Angleton counterintelligence release",
+        "years": {
+          "from": 1980,
+          "to": 1999
+        },
+        "place_text": "United States",
+        "story_kind": "theory"
+      }
     }
   ],
   "related": [],
@@ -95,7 +120,8 @@
     "episodes": [
       "GQlWf54K_7Y",
       "ScE9FaDy-mE",
-      "areO7Mej44E"
+      "areO7Mej44E",
+      "jMJDFndJAwc"
     ]
   },
   "attestation": 0.35,

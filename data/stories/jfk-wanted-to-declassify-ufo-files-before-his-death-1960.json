@@ -25,19 +25,40 @@
       "documents": [
         "secret-files-concerning-aliens-and-ufos"
       ]
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4230.0,
+      "to_s": 4242.0,
+      "teller": "jason-simosa",
+      "quote": "JFK, the evidence seems to be pointing in this direction, was trying to open up the UFO issue, trying to open up conversations about what these things are, the science, the files.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [],
+      "difference": "Hedged as where the evidence seems to point, and speaks of opening conversations about the science and files rather than a declared wish to declassify.",
+      "link_reason": "Both claim that President Kennedy sought to open up or declassify UFO information during his presidency.",
+      "as_told": {
+        "title": "JFK tried to open up the UFO issue",
+        "years": {
+          "from": 1961,
+          "to": 1963
+        },
+        "place_text": "United States",
+        "story_kind": "theory"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.5,
+  "score": 2.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 1,
-    "researcher": 0,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
@@ -45,13 +66,15 @@
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
+      "jason-simosa",
       "kiran-ilum-xenov"
     ],
     "episodes": [
-      "IFaXi-NrPV0"
+      "IFaXi-NrPV0",
+      "M6tnYsvAD8g"
     ]
   },
-  "attestation": 0.75,
-  "tier": "told-once",
+  "attestation": 1.0,
+  "tier": "well-attested",
   "plain": "John F. Kennedy is said to have declared, in the years before his death, that he wanted to declassify secret files about aliens and UFOs. The claim comes from Kiran Ilum Xenov, a former president of one of Russia's republics, who says he was taken by aliens himself in 1997 and tells Michels that \"John Kennedy declared he wanted to declassify some secret files concerning aliens and UFOs.\" If true, it would mean a sitting president meant to open records the government was keeping secret."
 }

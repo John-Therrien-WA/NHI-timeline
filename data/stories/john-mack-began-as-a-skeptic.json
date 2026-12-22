@@ -1,0 +1,49 @@
+{
+  "id": "john-mack-began-as-a-skeptic",
+  "title": "John Mack began as a skeptic",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 6043.0,
+      "to_s": 6053.0,
+      "teller": "john-mack",
+      "quote": "I approached as a huge skeptic. I mean, this is simply not possible. Charlie, when I started this, I had no investment in finding this to be true, not true, didn't even know about it.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "john-mack"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

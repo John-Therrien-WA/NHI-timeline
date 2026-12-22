@@ -1,0 +1,53 @@
+{
+  "id": "american-abductee-sees-a-toothless-asian-man-on-a-craft",
+  "title": "American abductee sees a toothless Asian man on a craft",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Aboard a craft",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 4464.0,
+      "to_s": 4606.0,
+      "teller": "jesse-michels",
+      "quote": "It involves an American abductee who described seeing a mysterious Asian man on a craft.",
+      "kind": "secondhand",
+      "cites": [
+        "takano-josen",
+        "american-abductee",
+        "akinori-kimura"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

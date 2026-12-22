@@ -23,6 +23,27 @@
         "tim-taylor"
       ],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 3973.0,
+      "to_s": 3981.0,
+      "teller": "jesse-michels",
+      "quote": "meets Tim Taylor, the NASA mission controller, and he tells Grant that there's a jump room that we have access to in El Segundo.",
+      "kind": "host",
+      "cites": [
+        "grant-cameron",
+        "tim-taylor"
+      ],
+      "documents": [],
+      "difference": "Told second hand, places the jump room in El Segundo, says 'we have access' to it, and gives no 2013 date or building description.",
+      "link_reason": "Both say Tim Taylor told Grant Cameron about a jump room at a specific site; this telling is the host relaying what Cameron reported.",
+      "as_told": {
+        "title": "Tim Taylor's El Segundo jump room",
+        "years": null,
+        "place_text": "El Segundo, California",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -39,13 +60,14 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
       "grant-cameron"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "fpUa3xJN64Q"
     ]
   },

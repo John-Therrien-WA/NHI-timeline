@@ -1,0 +1,53 @@
+{
+  "id": "plato-the-eleusinian-mysteries-and-remembering-the-soul-self",
+  "title": "Plato, the Eleusinian mysteries and remembering the soul self",
+  "era": null,
+  "years": null,
+  "place": "ancient-greece",
+  "place_text": "Eleusis, Greece",
+  "coordinates": null,
+  "kind": "cosmology",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4343.0,
+      "to_s": 4350.0,
+      "teller": "jesse-michels",
+      "quote": "And Plato\nhimself actually went through rituals,\nyou know, the Eleusinian mystery rituals",
+      "kind": "host",
+      "cites": [
+        "plato"
+      ],
+      "documents": [
+        "myth-of-air"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.7,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.35,
+  "tier": "told-once"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "clay-shaw-permindex-and-the-wcc-1960",
+  "title": "Clay Shaw, Permindex and the WCC",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1960,
+    "to": 1969
+  },
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4427.0,
+      "to_s": 4437.0,
+      "teller": "jason-simosa",
+      "quote": "Clay Shaw, of course, was the only person ever brought to trial for the JFK assassination. He worked for Permindex, which was basically another front for the World Commerce Corporation.",
+      "kind": "researcher",
+      "cites": [
+        "clay-shaw"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [
+    {
+      "story": "families-selected-for-the-program-by-demographics-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "jfk-back-channels-with-khrushchev-and-dulles-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "jfk-s-planned-ussoviet-alliance-against-the-nordics-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "jolly-west-s-mk-ultra-violence-creation-for-mass-pacificatio-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "manson-modeled-his-life-on-heinlein-s-stranger-in-a-strange-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

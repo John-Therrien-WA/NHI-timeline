@@ -25,6 +25,30 @@
         "john-f-kennedy"
       ],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7294.0,
+      "to_s": 7301.0,
+      "teller": "jesse-michels",
+      "quote": "Project Orion, maybe? Yeah, Freeman Dyson was going to work on this, and Curtis LeMay was it champion of it, and then JFK shut it down.",
+      "kind": "host",
+      "cites": [
+        "freeman-dyson",
+        "curtis-lemay"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both tell of Project Orion nuclear-bomb propulsion, with Freeman Dyson working on it, Curtis LeMay backing it and JFK ending it.",
+      "as_told": {
+        "title": "Project Orion nuclear-bomb spacecraft",
+        "years": {
+          "from": 1950,
+          "to": 1969
+        },
+        "place_text": "United States",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [
@@ -89,7 +113,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "1F7DHbSbgbQ"
+      "1F7DHbSbgbQ",
+      "M6tnYsvAD8g"
     ]
   },
   "attestation": 0.1,

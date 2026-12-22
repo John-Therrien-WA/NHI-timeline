@@ -24,6 +24,34 @@
         "majestic-documents",
         "burned-memo"
       ]
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 3700.0,
+      "to_s": 3711.0,
+      "teller": "jonathan-caplan",
+      "quote": "um Kennedy they used his code name\nLancer is interfering too much in our\nactivities\nand you know, we need to do something\nabout it.",
+      "kind": "researcher",
+      "cites": [
+        "james-angleton",
+        "john-mccone",
+        "robert-wood",
+        "ryan-wood"
+      ],
+      "documents": [
+        "burned-memo"
+      ],
+      "difference": "Quotes the memo as saying Lancer is interfering too much in their activities and something must be done, crediting Angleton, McCone and the Woods.",
+      "link_reason": "Both tell of the burned memo that refers to Kennedy by the code name Lancer, dated 1963 and tied to MJ-12.",
+      "as_told": {
+        "title": "The burnt memo about Lancer interfering in MJ-12 activities",
+        "years": {
+          "from": 1963,
+          "to": 1963
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [
@@ -39,15 +67,15 @@
     }
   ],
   "tags": [],
-  "score": 1.5,
+  "score": 2.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 0,
     "documents": 0,
     "credited_documents": 2,
@@ -55,13 +83,15 @@
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
+      "jonathan-caplan",
       "richard-dolan"
     ],
     "episodes": [
-      "GQlWf54K_7Y"
+      "GQlWf54K_7Y",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.75,
-  "tier": "told-once",
+  "attestation": 1.0,
+  "tier": "well-attested",
   "plain": "Among the so-called Majestic documents, papers that describe a secret group of officials said to handle UFOs, there is said to be a partly burned memo that discusses \"Lancer,\" the code name for John F. Kennedy, in 1963. The UFO historian Richard Dolan mentions it to Michels without naming a source, calling it the \"so-called burned memo where Lancer, and that was the code name for Kennedy, was described.\" He brings it up because it would tie Kennedy's fate to the secret group that, by these papers' account, controlled the UFO question."
 }

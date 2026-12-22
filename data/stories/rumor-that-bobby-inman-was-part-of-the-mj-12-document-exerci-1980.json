@@ -1,0 +1,62 @@
+{
+  "id": "rumor-that-bobby-inman-was-part-of-the-mj-12-document-exerci-1980",
+  "title": "Rumor that Bobby Inman was part of the MJ-12 document exercise",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1980,
+    "to": 1999
+  },
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1548.0,
+      "to_s": 1551.0,
+      "teller": "jonathan-caplan",
+      "quote": "I was uh Bobby Inman is supposed to be.",
+      "kind": "secondhand",
+      "cites": [
+        "bobby-inman"
+      ],
+      "documents": [
+        "mj12-documents"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "story": "nasp-as-cover-program-for-aurora-1980",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

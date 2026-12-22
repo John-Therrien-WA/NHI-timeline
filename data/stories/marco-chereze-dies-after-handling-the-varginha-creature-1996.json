@@ -70,6 +70,30 @@
         "place_text": "Varginha, Minas Gerais, Brazil",
         "story_kind": "encounter"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2361.0,
+      "to_s": 2369.0,
+      "teller": "jesse-michels",
+      "quote": "yeah, the nail of the ET penetrated the\nskin of Cherazi, and that's what ended\nup killing him.",
+      "kind": "host",
+      "cites": [
+        "marco-chereze",
+        "dr-janini",
+        "armando-fortunato"
+      ],
+      "documents": [
+        "autopsy-report"
+      ],
+      "difference": "States flatly that the being's nail penetrated Chereze's skin and killed him, and cites an autopsy report.",
+      "link_reason": "Both tell of Marco Chereze apprehending the Varginha being, being wounded by it and dying as a result.",
+      "as_told": {
+        "title": "Marco Chereze's death after apprehending the Varginha being",
+        "years": null,
+        "place_text": "Varginha, Brazil",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [
@@ -130,7 +154,7 @@
     }
   ],
   "tags": [],
-  "score": 0.2,
+  "score": 0.7,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -141,7 +165,7 @@
     "researcher": 0,
     "host": 1,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "host",
@@ -151,10 +175,11 @@
     "episodes": [
       "UkKwa4jU0fc",
       "bVhSPH2A5Vw",
+      "jMJDFndJAwc",
       "nqLnEVcZ8vE"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 0.35,
   "tier": "told-once",
   "plain": "A soldier named Marco Eli Chereze is said to have died after handling a strange being captured in the Brazilian town of Varginha in 1996, a creature that Michels says was covered in an oily, greasy substance. Michels tells it on several episodes. In one he credits Chereze's family, who still hold that the being caused his illness and say that near the end he kept worrying that holding it had made him sick. In another he says, crediting a man named Armando Fortunato, that Chereze died from a puncture wound the being gave him."
 }

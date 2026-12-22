@@ -1,0 +1,54 @@
+{
+  "id": "menzel-s-debunking-book-and-hynek-s-congratulations",
+  "title": "Menzel's debunking book and Hynek's congratulations",
+  "era": null,
+  "years": null,
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "document",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5075.0,
+      "to_s": 5086.0,
+      "teller": "jonathan-caplan",
+      "quote": "flying debunking flying saucers and Hynek wrote congratulating him that this should be the end of anybody associating flying saucers with any non-human intelligence.",
+      "kind": "researcher",
+      "cites": [
+        "donald-menzel",
+        "j-allen-hynek"
+      ],
+      "documents": [
+        "menzel-s-book-debunking-flying-saucers"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

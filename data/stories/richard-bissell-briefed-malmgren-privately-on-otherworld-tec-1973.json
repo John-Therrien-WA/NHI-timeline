@@ -217,6 +217,30 @@
         "place_text": "United States (CIA, Area 51)",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 2173.0,
+      "to_s": 2188.0,
+      "teller": "jesse-michels",
+      "quote": "The same Harold Malmgren who claimed to\nhold UFO pieces in his hands. And the\nsame Harold Malmgren whose closest\nmentor Richard Bissell founded Area 51\n[music] and briefed him on other world\ntechnologies.",
+      "kind": "secondhand",
+      "cites": [
+        "harold-malmgren",
+        "richard-bissell"
+      ],
+      "documents": [],
+      "difference": "Also says Malmgren claimed to have held UFO pieces, and calls Bissell his closest mentor and the founder of Area 51.",
+      "link_reason": "Both say Richard Bissell briefed Harold Malmgren on otherworld technologies.",
+      "as_told": {
+        "title": "Malmgren held UFO pieces and was briefed by Bissell on otherworld technologies",
+        "years": {
+          "from": 1960,
+          "to": 1969
+        },
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -252,6 +276,7 @@
       "Jpf0ZGY87c0",
       "LpLFWdsIU7M",
       "Sct30Qijfv8",
+      "U3bNSUiCvPg",
       "WBTqsbwJyqU",
       "u7g5Sn1DJF4"
     ]

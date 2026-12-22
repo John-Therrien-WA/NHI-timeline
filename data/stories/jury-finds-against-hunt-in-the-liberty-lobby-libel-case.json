@@ -1,0 +1,51 @@
+{
+  "id": "jury-finds-against-hunt-in-the-liberty-lobby-libel-case",
+  "title": "Jury finds against Hunt in the Liberty Lobby libel case",
+  "era": null,
+  "years": null,
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 3394.0,
+      "to_s": 3402.0,
+      "teller": "jonathan-caplan",
+      "quote": "who sat to hear a libel action which\nHunt brought against a newspaper called\nLiberty Lobby for saying he was involved\nfound against Hunt.",
+      "kind": "researcher",
+      "cites": [
+        "e-howard-hunt"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

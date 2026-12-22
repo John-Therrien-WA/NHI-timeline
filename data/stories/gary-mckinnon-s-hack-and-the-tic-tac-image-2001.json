@@ -120,6 +120,53 @@
         "place_text": "Space above Earth (NASA imagery)",
         "story_kind": "sighting"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 1362.0,
+      "to_s": 1378.0,
+      "teller": "gary-mckinnon",
+      "quote": "And then suddenly there's a big straight kind of silvery line that is coming down. Then that's I guess what they now call a Tic Tac, but it's what we used to call cigar-shaped object.",
+      "kind": "firsthand",
+      "cites": [
+        "donna-hare"
+      ],
+      "documents": [],
+      "difference": "McKinnon tells it himself, describing a silvery line coming down that he likens to what is now called a Tic Tac.",
+      "link_reason": "Both are Gary McKinnon's hack into Johnson Space Center's Building 8, prompted by Hare's claim, in which a cigar or Tic Tac shaped object appeared on his screen.",
+      "as_told": {
+        "title": "Gary McKinnon hacks NASA and sees a cigar-shaped object",
+        "years": {
+          "from": 2000,
+          "to": 2003
+        },
+        "place_text": "UK; Building 8, Johnson Space Center",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 2157.0,
+      "to_s": 2167.0,
+      "teller": "jesse-michels",
+      "quote": "a [0:35:58] whistleblower named Donna Hare whose job [0:36:00] it was to airbrush UFOs out of NASA [0:36:04] imagery",
+      "kind": "host",
+      "cites": [
+        "donna-hare",
+        "gary-mckinnon"
+      ],
+      "documents": [],
+      "difference": "Says it was Hare's own job to airbrush UFOs out of NASA imagery.",
+      "link_reason": "Tells of Donna Hare's airbrushing claim together with Gary McKinnon's early-2000s hack of Johnson Space Center, which the McKinnon story also presents as prompted by Hare.",
+      "as_told": {
+        "title": "Donna Hare's UFO airbrushing and Gary McKinnon's hack",
+        "years": {
+          "from": 2000,
+          "to": 2003
+        },
+        "place_text": "NASA Johnson Space Center; UK",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -145,6 +192,8 @@
     "episodes": [
       "2ttdlCa5ZCI",
       "8Rr_nE65KkI",
+      "NO-z5BaM61U",
+      "WRNngby7hk8",
       "mOWwdIuyaQA",
       "uVVqFg2v7ro"
     ]

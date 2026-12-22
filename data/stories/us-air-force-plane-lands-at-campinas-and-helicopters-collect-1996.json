@@ -25,6 +25,24 @@
       "documents": [
         "moment-of-contact"
       ]
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2234.0,
+      "to_s": 2243.0,
+      "teller": "jonathan-caplan",
+      "quote": "And an American plane landed at Campinas\n>> Mhm.\n>> and uh collected uh the craft uh and the\nalien.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [],
+      "difference": "States outright that a craft and a live alien from a crash were collected, and mentions no helicopters.",
+      "link_reason": "Both say an American plane landed at Campinas in Brazil to collect what was recovered at Varginha.",
+      "as_told": {
+        "title": "Varginha crash with a live alien and craft collected by an American plane",
+        "years": null,
+        "place_text": "Varginha and Campinas, Brazil",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [
@@ -110,15 +128,15 @@
     }
   ],
   "tags": [],
-  "score": 2.5,
+  "score": 3.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 0,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
@@ -126,13 +144,15 @@
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
+      "jonathan-caplan",
       "jose-fernandez"
     ],
     "episodes": [
-      "hBrfe4hFuM0"
+      "hBrfe4hFuM0",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 1.25,
-  "tier": "told-once",
+  "attestation": 1.5,
+  "tier": "well-attested",
   "plain": "In 1996, during the Varginha case, in which a craft is said to have crashed in the Brazilian town of Varginha and a living creature to have been captured, a US Air Force plane is said to have landed at Campinas while helicopters collected something from Varginha. Jose Fernandez, who tells Michels he witnessed the Varginha events, says only that \"the US Air Force made a landing in Campinas,\" and he brings in Luis Elizondo, a former Pentagon official who worked on UFO reports, and the film Moment of Contact. If true, it would mean the United States took part in recovering whatever was found."
 }

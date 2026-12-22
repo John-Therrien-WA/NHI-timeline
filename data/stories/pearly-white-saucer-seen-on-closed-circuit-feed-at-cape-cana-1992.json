@@ -21,6 +21,29 @@
       "kind": "firsthand",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 3990.0,
+      "to_s": 3992.0,
+      "teller": "greg-rogers",
+      "quote": "And I saw US Air Force on it.",
+      "kind": "firsthand",
+      "cites": [
+        "unnamed-air-force-major"
+      ],
+      "documents": [],
+      "difference": "Stresses that the craft was marked US Air Force and credits an unnamed Air Force major.",
+      "link_reason": "Both are Gregory Rogers's 1992 sighting of a saucer on a video feed at Cape Canaveral.",
+      "as_told": {
+        "title": "Dr. Gregory Rogers sees a US Air Force saucer on a video feed",
+        "years": {
+          "from": 1992,
+          "to": 1992
+        },
+        "place_text": "Cape Canaveral Air Force Station",
+        "story_kind": "reverse-engineering"
+      }
     }
   ],
   "related": [],
@@ -44,6 +67,7 @@
       "greg-rogers"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "TNtlzEnl8rA"
     ]
   },

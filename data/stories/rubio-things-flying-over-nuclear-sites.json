@@ -3,7 +3,7 @@
   "title": "Rubio: things flying over nuclear sites",
   "era": null,
   "years": null,
-  "place": null,
+  "place": "united-states",
   "place_text": "US nuclear sites",
   "coordinates": null,
   "kind": "testimony",
@@ -21,33 +21,52 @@
         "stephen-miller"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4629.0,
+      "to_s": 4635.0,
+      "teller": "marco-rubio",
+      "quote": "is there stuff flying over military installations and no one knows what it is and it isn't ours.",
+      "kind": "official",
+      "cites": [],
+      "documents": [],
+      "difference": "Speaks of military installations rather than nuclear sites, and adds that no one knows what the objects are and they are not ours.",
+      "link_reason": "Both relay Marco Rubio saying unidentified things that are not understood are flying over sensitive US defence sites.",
+      "as_told": {
+        "title": "Marco Rubio on unknown objects over military installations",
+        "years": null,
+        "place_text": "United States military installations",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 1.6,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
-    "official_records": 0,
+    "official_records": 1,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "official",
     "tellers": [
-      "jesse-michels"
+      "marco-rubio"
     ],
     "episodes": [
-      "1F7DHbSbgbQ"
+      "1F7DHbSbgbQ",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.8,
   "tier": "told-once",
   "plain": "Marco Rubio, the Secretary of State, all but admitted that unknown objects fly over American nuclear sites, according to Michels, who tells it himself. Michels says that when Rubio was asked which conspiracy he believes in most, he answered, \"There are things flying with impunity around our nuclear sites.\" Michels offers it as a senior official conceding the problem in public."
 }

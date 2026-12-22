@@ -67,6 +67,33 @@
         "place_text": "Nevada",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2474.0,
+      "to_s": 2486.0,
+      "teller": "bob-lazar",
+      "quote": "I made reference to that meeting when I sent him a resume after I had moved upon from Los Alamos and he remembered me. And that's who directed me to EG&G.",
+      "kind": "firsthand",
+      "cites": [
+        "edward-teller"
+      ],
+      "documents": [],
+      "difference": "Lazar says he mentioned the earlier meeting in the resume and that Teller remembered him, with no year given.",
+      "link_reason": "Both are Lazar sending Teller a resume that recalled their Los Alamos meeting and being directed to EG&G and S-4.",
+      "as_told": {
+        "title": "Bob Lazar meets Teller and is directed to EG&G and S4",
+        "years": {
+          "from": 1980,
+          "to": 1989
+        },
+        "place_text": "Los Alamos; S4",
+        "story_kind": "testimony"
+      },
+      "replay_of": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 1263.0
+      }
     }
   ],
   "related": [
@@ -111,6 +138,7 @@
       "bob-lazar"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "d9tdJ2SkBKQ",
       "uVVqFg2v7ro",
       "yGtVzBbUvx4"

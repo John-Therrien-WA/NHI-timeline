@@ -26,6 +26,32 @@
         "leo-gebauer"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4977.0,
+      "to_s": 4991.0,
+      "teller": "jesse-michels",
+      "quote": "directed energy having taken this thing out of the sky, high-powered radar, which is it seems like there's a lot to that with modern testimonies like Jake Barber, but even going back then like, you know, Frank Scully and and and and the Aztec crash.",
+      "kind": "host",
+      "cites": [
+        "jake-barber",
+        "frank-scully"
+      ],
+      "documents": [
+        "hottel-memo"
+      ],
+      "difference": "Does not name the lashup network; frames the radar as directed energy and cites Jake Barber, Frank Scully and the Hottel memo.",
+      "link_reason": "Both claim the Aztec, New Mexico saucer was brought down by high-powered radar.",
+      "as_told": {
+        "title": "Saucer brought down by radar-directed energy and the Aztec crash",
+        "years": {
+          "from": 1947,
+          "to": 1949
+        },
+        "place_text": "Aztec, New Mexico",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [
@@ -61,29 +87,31 @@
     }
   ],
   "tags": [],
-  "score": 0.5,
+  "score": 1.2,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 1,
-    "host": 0,
+    "host": 1,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
+      "jesse-michels",
       "uapgerb"
     ],
     "episodes": [
+      "jMJDFndJAwc",
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 0.25,
-  "tier": "told-once",
+  "attestation": 0.6,
+  "tier": "well-attested",
   "plain": "One leading theory holds that the craft said to have crashed near Aztec, New Mexico, in 1948 was brought down by the \"Lashup\" radar network, an early chain of radar stations built over New Mexico to guard against Soviet bombers. An online researcher who goes by UAPGerb lays out this theory for Michels without naming who holds it. If it were true, American military radar would have caused the crash of an unknown craft."
 }

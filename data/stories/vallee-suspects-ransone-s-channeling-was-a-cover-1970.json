@@ -1,0 +1,72 @@
+{
+  "id": "vallee-suspects-ransone-s-channeling-was-a-cover-1970",
+  "title": "Vallee suspects Ransone's channeling was a cover",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1970,
+    "to": 1983
+  },
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 530.0,
+      "to_s": 541.0,
+      "teller": "greg-malatzi",
+      "quote": "but he was skeptical that this kind of channeled stuff was maybe a cover for something else she was doing within these within these circles.",
+      "kind": "secondhand",
+      "cites": [
+        "jacques-vallee"
+      ],
+      "documents": [
+        "forbidden-science"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "story": "valerie-ransone-channels-et-technology-for-scientists-and-of-1970",
+      "relation": "variant",
+      "note": "It concerns the same Ransone channeling as telling 2, but claims Vallée suspected it was a cover for other work, where telling 2 presents it as channeled technology she passed on."
+    },
+    {
+      "story": "disappearance-of-sharon-the-space-kid-psychic-1970",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "phone-call-to-bobby-ray-inman-about-puharich-and-bob-beck-1970",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

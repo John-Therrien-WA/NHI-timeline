@@ -1,0 +1,70 @@
+{
+  "id": "waking-to-two-greys-with-his-dead-father",
+  "title": "Waking to two greys with his dead father",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "a room where he woke up",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 0.0,
+      "to_s": 15.0,
+      "teller": "steve-aspin",
+      "quote": "I woke up and in the room, two grey aliens, little greys, and between the two of them was my father, who had died three years prior to this. I heard my dad's voice he said to me, it's time to go Steve.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 7031.0,
+      "to_s": 7047.0,
+      "teller": "steve-aspin",
+      "quote": "And between the two of them was my father who had died in 2003 three years prior to this happening this event in this Sardinian hotel room.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Places it in a hotel room in Bosa, Sardinia, in 2006, with the father having died in 2003.",
+      "link_reason": "The same teller's experience of waking to two greys with his father, who had died three years earlier, between them.",
+      "as_told": {
+        "title": "Sardinia hotel: greys and an image of his dead father",
+        "years": {
+          "from": 2006,
+          "to": 2006
+        },
+        "place_text": "Bosa, Sardinia",
+        "story_kind": "encounter"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

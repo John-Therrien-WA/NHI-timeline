@@ -49,20 +49,70 @@
         "place_text": "the Moon (far side)",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 798.0,
+      "to_s": 807.0,
+      "teller": "jesse-michels",
+      "quote": "According to Swann's book, Penetration, in 1975, he was recruited by a mysterious man he calls [music] Mr. Axelrod.",
+      "kind": "host",
+      "cites": [
+        "ingo-swann",
+        "axelrod"
+      ],
+      "documents": [
+        "penetration"
+      ],
+      "difference": "Dates the recruitment to 1975 rather than 1972, cites the book Penetration and places the meeting in an underground facility.",
+      "link_reason": "Both tell of Ingo Swann, tasked by Axelrod, remote viewing alien bases and humanoids on the Moon.",
+      "as_told": {
+        "title": "Ingo Swann remote views bases and humanoids on the moon",
+        "years": {
+          "from": 1975,
+          "to": 1975
+        },
+        "place_text": "Underground facility; dark side of the moon",
+        "story_kind": "program"
+      }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 2625.0,
+      "to_s": 2635.0,
+      "teller": "jesse-michels",
+      "quote": "he gets taken down into an underground base and he's told to remote view the moon and he realizes that the dark side of the moon might have some alien bases.",
+      "kind": "secondhand",
+      "cites": [
+        "ingo-swann",
+        "hal-puthoff",
+        "axelrod"
+      ],
+      "documents": [
+        "penetration"
+      ],
+      "difference": "Says Swann was taken into an underground base to do the viewing, puts the bases on the Moon's dark side as a possibility, and credits Puthoff and the book Penetration.",
+      "link_reason": "Both tell of Ingo Swann, in the account involving Axelrod and an underground site, remote viewing alien bases on the Moon.",
+      "as_told": {
+        "title": "Ingo Swann remote views alien bases on the moon",
+        "years": null,
+        "place_text": "Underground base; the moon",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.7,
+  "score": 2.5,
   "profile": {
     "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 2,
     "researcher": 0,
-    "host": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
@@ -74,10 +124,12 @@
     ],
     "episodes": [
       "C4rSj5Aum7w",
-      "EzPmG_7WhXc"
+      "EzPmG_7WhXc",
+      "NO-z5BaM61U",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.85,
+  "attestation": 1.25,
   "tier": "well-attested",
   "plain": "The story is that Ingo Swann, a man known for remote viewing, which is trying to see distant places with the mind alone, used it to look at alien bases on the Moon. Michels mentions it himself in passing, crediting Swann's book Penetration: Swann would \"remote view alien bases on the moon and things like that.\" The philosopher Jason Jorjani gives far more detail, passing on Swann's account and crediting a figure named Axelrod. In his version Swann saw \"tall Nordic people, statuesque Nordic people\" on the Moon's far side, who gave him a look that said, \"You don't belong here. Get out of here and don't come back.\" Swann also saw these same beings \"lording over basically armies of slave laborers who he said were naked.\" Both tellers repeat Swann's account, and neither saw anything themselves. If true, it would mean someone already occupies the Moon and does not want us watching."
 }

@@ -1,0 +1,85 @@
+{
+  "id": "donald-keyhoe-s-microphone-cut-on-national-tv-1950",
+  "title": "Donald Keyhoe's microphone cut on national TV",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1950,
+    "to": 1959
+  },
+  "place": "united-states",
+  "place_text": "United States national television",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 9874.0,
+      "to_s": 9882.0,
+      "teller": "steve-aspin",
+      "quote": "Donald Keyhoe starting writing books and was you know, had his mic disconnected from on national TV and all that stuff.",
+      "kind": "researcher",
+      "cites": [
+        "donald-keyhoe"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [
+    {
+      "story": "brown-meets-teller-and-lemay-driven-by-sarbacher-1950",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "desmond-leslie-said-nazis-posed-as-venusians-for-adamski-1950",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "fluttering-leaf-reports-are-ours-1950",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "robert-sarbacher-and-ufo-secrecy-through-the-atomic-energy-a-1950",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "sarbacher-said-von-neumann-was-directly-involved-1950",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "truman-interview-ufos-discussed-at-every-military-conference-1950",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

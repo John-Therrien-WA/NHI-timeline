@@ -1,0 +1,59 @@
+{
+  "id": "obarski-s-hudson-park-ufo-landing-1970",
+  "title": "Obarski's Hudson Park UFO landing",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1970,
+    "to": 1979
+  },
+  "place": null,
+  "place_text": "Hudson Park, New Jersey",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 10035.0,
+      "to_s": 10054.0,
+      "teller": "steve-aspin",
+      "quote": "he'd seen a big flying object, big flying disc land in Hudson's Park in New Jersey and little grey bald-headed creatures get out of this object and they dug holes in the ground and they got back in the objects and flown off.",
+      "kind": "researcher",
+      "cites": [
+        "obarski",
+        "budd-hopkins",
+        "ted-bloecher"
+      ],
+      "documents": [
+        "village-voice-article-on-the-hudson-park-landing",
+        "cosmopolitan"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 2,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

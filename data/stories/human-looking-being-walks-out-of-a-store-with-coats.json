@@ -1,0 +1,51 @@
+{
+  "id": "human-looking-being-walks-out-of-a-store-with-coats",
+  "title": "Human-looking being walks out of a store with coats",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "A store",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 5172.0,
+      "to_s": 5192.0,
+      "teller": "steve-aspin",
+      "quote": "you know one abductee described to me like she was in a store with one of these creatures uh one of these beings that she befriended. She befriended her. And she just took things off the the coat rack and just walked out with them.",
+      "kind": "secondhand",
+      "cites": [
+        "an-unnamed-abductee"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

@@ -67,6 +67,28 @@
         "place_text": "Arizona, USA",
         "story_kind": "encounter"
       }
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 4870.0,
+      "to_s": 4877.0,
+      "teller": "jesse-michels",
+      "quote": "Well, he remembers being on an operating table with Greys I think and then being like dragged through a hallway and then he sees these Nordics.",
+      "kind": "host",
+      "cites": [
+        "travis-walton"
+      ],
+      "documents": [
+        "the-walton-experience"
+      ],
+      "difference": "Adds that he remembers being on an operating table with greys and being dragged through a hallway, and cites The Walton Experience.",
+      "link_reason": "Both say Walton went from the greys, through a hallway, to human-looking Nordics aboard the craft.",
+      "as_told": {
+        "title": "Travis Walton sees Greys and Nordic-looking beings",
+        "years": null,
+        "place_text": "Not stated",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [
@@ -106,6 +128,7 @@
       "travis-walton"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "CiQTBOQ1dTg",
       "EzPmG_7WhXc"
     ]

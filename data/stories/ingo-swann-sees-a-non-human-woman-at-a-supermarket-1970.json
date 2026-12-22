@@ -25,6 +25,50 @@
       "documents": [
         "penetration"
       ]
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 5462.0,
+      "to_s": 5469.0,
+      "teller": "jesse-michels",
+      "quote": "he has a story of being in a supermarket and knowing that the woman in the produce aisle next to him is somehow an alien.",
+      "kind": "host",
+      "cites": [
+        "ingo-swann"
+      ],
+      "documents": [
+        "penetration"
+      ],
+      "difference": "Places her in the produce aisle next to him and calls her an alien.",
+      "link_reason": "Both are Ingo Swann's account in Penetration of recognising a non-human woman in a supermarket.",
+      "as_told": {
+        "title": "Ingo Swann's alien woman in the supermarket",
+        "years": null,
+        "place_text": "A supermarket",
+        "story_kind": "encounter"
+      }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 2664.0,
+      "to_s": 2675.0,
+      "teller": "jesse-michels",
+      "quote": "he says this beautiful ravishing woman in the produce aisle and she's clearly an alien.",
+      "kind": "secondhand",
+      "cites": [
+        "ingo-swann"
+      ],
+      "documents": [
+        "penetration"
+      ],
+      "difference": "Adds that she was strikingly beautiful and was in the produce aisle.",
+      "link_reason": "Both tell of Swann seeing a non-human woman in a supermarket, as recounted in Penetration.",
+      "as_told": {
+        "title": "Ingo Swann spots an alien woman in a supermarket",
+        "years": null,
+        "place_text": "A supermarket",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [
@@ -35,29 +79,31 @@
     }
   ],
   "tags": [],
-  "score": 0.7,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
-    "host": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "secondhand",
     "tellers": [
       "jesse-michels"
     ],
     "episodes": [
-      "tS_64sTN5AU"
+      "4zd4LhS1WpM",
+      "tS_64sTN5AU",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.35,
+  "attestation": 0.75,
   "tier": "told-once",
   "plain": "The psychic Ingo Swann, a well-known \"remote viewer\" (someone who claims to see distant places with the mind alone) who was involved at the start of the government's psychic spying programme, wrote that he once saw a non-human woman at a supermarket. Michels recalls it from Swann's book Penetration. As he puts it, halfway through the book Swann suddenly says, \"and then I'm at the supermarket and I see one.\" If true, non-human beings would be walking around ordinary American life."
 }

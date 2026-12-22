@@ -60,11 +60,33 @@
         "place_text": "unspecified",
         "story_kind": "encounter"
       }
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 1950.0,
+      "to_s": 1961.0,
+      "teller": "jesse-michels",
+      "quote": "he said he was walking near his shed and this like raccoon this lit up or something, and it said uh uh good evening doctor.",
+      "kind": "host",
+      "cites": [
+        "kary-mullis"
+      ],
+      "documents": [
+        "dancing-in-the-in-the-mind-field"
+      ],
+      "difference": "Specifies a lit-up raccoon that said 'good evening doctor' and cites Mullis's book Dancing in the Mind Field.",
+      "link_reason": "Both tell of Kary Mullis's encounter with a being near his shed; Colbern's giant raccoons are a different witness's experience.",
+      "as_told": {
+        "title": "Kary Mullis and the lit-up raccoon",
+        "years": null,
+        "place_text": "Near Mullis's shed",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -75,7 +97,7 @@
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
@@ -83,11 +105,12 @@
       "jesse-michels"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "9PJJiut0Iuw",
       "q7Czo77qhHA"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.75,
   "tier": "told-once",
   "plain": "Kary Mullis, the man who invented PCR, short for polymerase chain reaction, a lab method for copying DNA, is said to have had an alien experience: in one telling he was abducted, waking up in a shed and speaking with some kind of being. Michels tells this himself on two episodes, as something he has heard, and admits he does not remember the exact details. He brings it up because it would mean even a famous, serious scientist had such an encounter."
 }

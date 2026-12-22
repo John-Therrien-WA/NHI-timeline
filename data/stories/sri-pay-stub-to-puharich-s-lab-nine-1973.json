@@ -25,6 +25,34 @@
       "documents": [
         "sri-pay-stub-in-puharich-s-archives"
       ]
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 5070.0,
+      "to_s": 5087.0,
+      "teller": "greg-malatzi",
+      "quote": "I found a um it's it's\nsort of like a tax form, payment form\nfrom Stanford Research Institute um to\nLab 9, Puharich's lab in Ossining, New\nYork, in uh '72,",
+      "kind": "researcher",
+      "cites": [
+        "andrija-puharich",
+        "uri-geller",
+        "russell-targ",
+        "hal-puthoff"
+      ],
+      "documents": [
+        "sri-pay-stub-in-puharich-s-archives"
+      ],
+      "difference": "Dates the payment form to 1972 and reads it as a sign of how Stargate began.",
+      "link_reason": "Both describe the payment document from SRI to Puharich's Lab Nine in Ossining found in the research on Puharich.",
+      "as_told": {
+        "title": "SRI payment form ties Puharich's Lab 9 to the start of Stargate",
+        "years": {
+          "from": 1972,
+          "to": 1973
+        },
+        "place_text": "Stanford Research Institute; Ossining, New York",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
@@ -48,10 +76,14 @@
       "greg-malatzi"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 0.5,
   "tier": "told-once",
-  "plain": "A 1973 pay stub from SRI, a California research institute where the physicist Hal Puthoff studied psychic abilities, to Lab Nine, the private lab of the researcher Andrija Puharich in Ossining, New York, is said to sit in Puharich's archives. The researcher Greg Malatzi tells Michels about it to push back on the claim that the link between the two simply \"disappeared\": \"Not true,\" he says. To him, the stub shows SRI was still paying Puharich's lab that year, though he quotes nothing more from it."
+  "plain": "A 1973 pay stub from SRI, a California research institute where the physicist Hal Puthoff studied psychic abilities, to Lab Nine, the private lab of the researcher Andrija Puharich in Ossining, New York, is said to sit in Puharich's archives. The researcher Greg Mallozzi tells Michels about it to push back on the claim that the link between the two simply \"disappeared\": \"Not true,\" he says. To him, the stub shows SRI was still paying Puharich's lab that year, though he quotes nothing more from it.",
+  "aliases": [
+    "sri-payment-form-ties-puharich-s-lab-9-to-the-start-of-starg-1972"
+  ]
 }

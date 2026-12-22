@@ -1,0 +1,49 @@
+{
+  "id": "cattle-and-animal-mutilations",
+  "title": "Cattle and animal mutilations",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5311.0,
+      "to_s": 5325.0,
+      "teller": "jonathan-caplan",
+      "quote": "these these cattle not just cattle, it's other animal animal species have been horribly mutilated. And they appear because they've got broken legs or some of them to have been dropped from a height.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

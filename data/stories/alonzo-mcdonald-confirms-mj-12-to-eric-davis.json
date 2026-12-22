@@ -1,0 +1,52 @@
+{
+  "id": "alonzo-mcdonald-confirms-mj-12-to-eric-davis",
+  "title": "Alonzo McDonald confirms MJ-12 to Eric Davis",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "not stated",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1999.0,
+      "to_s": 2006.0,
+      "teller": "jonathan-caplan",
+      "quote": "uh, I think it's Alonzo McDonald\nwho confirmed to Eric Davis recently,\nuh, yes, that MJ-12 existed.",
+      "kind": "secondhand",
+      "cites": [
+        "alonzo-mcdonald",
+        "eric-davis"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

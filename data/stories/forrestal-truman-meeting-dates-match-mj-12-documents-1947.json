@@ -54,35 +54,66 @@
         "place_text": "Washington DC",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1675.0,
+      "to_s": 1687.0,
+      "teller": "jonathan-caplan",
+      "quote": "the Truman Directive\nuh which uh initiated MJ-12\nwas um allegedly signed on the 24th of\nSeptember 1947.",
+      "kind": "researcher",
+      "cites": [
+        "harry-truman",
+        "james-forrestal",
+        "vannevar-bush"
+      ],
+      "documents": [
+        "truman-directive",
+        "truman-s-diary",
+        "forrestal-diaries"
+      ],
+      "difference": "Cites diary entries, including Truman's and Forrestal's, and calls the directive allegedly signed that day.",
+      "link_reason": "Both concern the Truman memo to Forrestal of 24 September 1947 creating MJ-12 and the recorded meetings that match its date.",
+      "as_told": {
+        "title": "Truman Directive and the matching diary entries for 24 September 1947",
+        "years": {
+          "from": 1947,
+          "to": 1947
+        },
+        "place_text": "Washington, D.C.",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.7,
+  "score": 3.7,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 3,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 1,
     "documents": 0,
-    "credited_documents": 2,
+    "credited_documents": 5,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
       "jesse-michels",
+      "jonathan-caplan",
       "uapgerb"
     ],
     "episodes": [
       "ScE9FaDy-mE",
+      "jMJDFndJAwc",
       "nTiFs8LudUo"
     ]
   },
-  "attestation": 0.85,
+  "attestation": 1.85,
   "tier": "well-attested",
   "plain": "The claim is that the MJ-12 papers, documents describing a secret group called Majestic 12 said to have been set up to handle crashed saucers, mention a date that matches a real meeting between President Truman and Defense Secretary James Forrestal, and that this points to the papers being genuine. A researcher who goes by UAPGerb tells Michels that \"dates are mentioned when those two met,\" and Michels repeats it himself, saying the papers include a memo from Truman to Forrestal dated 24 September 1947. Michels also brings in Stanton Friedman, a researcher who studied the papers, and the American scientist Vannevar Bush. By their own account, the papers came to light on a roll of film that a man named Jaime Shandera received anonymously at his home in Burbank in 1984, and they were made public in 1987. Who wrote them is disputed. The National Archives and the Truman and Eisenhower libraries say they found no copy. The FBI's copies are marked \"BOGUS\" by hand, and its file records an Air Force finding that \"the document was fabricated.\" Friedman called them \"almost certainly genuine,\" while the skeptic Philip Klass called the Truman memo a fraud. The memo opens \"As per our recent conversation on this matter,\" and the briefing paper says the group was set up by Truman's order \"on 24 September, 1947, upon recommendation by Dr. Vannevar Bush and Secretary James Forrestal.\" So the papers give a date and mention a recent conversation. The match with an actual meeting comes from the tellers checking the men's appointment records, which the papers themselves neither confirm nor rule out.",
   "discussion": [

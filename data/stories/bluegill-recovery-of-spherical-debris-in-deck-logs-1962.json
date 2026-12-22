@@ -37,7 +37,7 @@
       "cites": [
         "harold-malmgren",
         "lawrence-preston-gise",
-        "jfk"
+        "john-f-kennedy"
       ],
       "documents": [
         "bluegill-triple-prime-deck-logs"
@@ -342,7 +342,7 @@
       "episode": "KGD1nuM4MR8",
       "from_s": 4812.0,
       "to_s": 4831.0,
-      "teller": "jesse-michels",
+      "teller": "kirk-mcconnell",
       "quote": "what uh what uh\nMongrren reported\nthat he'd been told directly by Bissell\nis that we downed a UFO that was\nmonitoring closely monitoring that test\nand it tumbled into the ocean and that\nthe Navy picked it up.",
       "kind": "host",
       "cites": [
@@ -360,7 +360,8 @@
         },
         "place_text": "Near Johnston Atoll, Pacific Ocean",
         "story_kind": "crash-retrieval"
-      }
+      },
+      "teller_was": "jesse-michels"
     },
     {
       "episode": "KGD1nuM4MR8",
@@ -385,6 +386,86 @@
           "to": 1962
         },
         "place_text": "Near Johnston Atoll, Pacific Ocean",
+        "story_kind": "document"
+      }
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 2316.0,
+      "to_s": 2333.0,
+      "teller": "jesse-michels",
+      "quote": "There's actually\nfootage of that test that seems to show\na UFO coming out of the plume of the\nnuclear blast. And the Navy deck logs\nassociated with this Blue Gill Triple\nPrime test seem to indicate something\nanomalous being retrieved.",
+      "kind": "researcher",
+      "cites": [
+        "tim-gallaudet",
+        "harold-malmgren"
+      ],
+      "documents": [
+        "navy-deck-logs"
+      ],
+      "difference": "Pairs the deck logs with test footage that seems to show a UFO leaving the blast plume, and does not describe the recovered object as spherical debris.",
+      "link_reason": "Both claim that the Navy deck logs from the 1962 Bluegill Triple Prime test record something anomalous being recovered.",
+      "as_told": {
+        "title": "Blue Gill Triple Prime test footage and deck logs suggest an anomalous retrieval",
+        "years": {
+          "from": 1962,
+          "to": 1962
+        },
+        "place_text": "Blue Gill Triple Prime nuclear test",
+        "story_kind": "crash-retrieval"
+      }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2759.0,
+      "to_s": 2770.0,
+      "teller": "kirk-mcconnell",
+      "quote": "reported that he'd been told directly by Bissell is that we downed a UFO that was monitoring closely monitoring that test and [music] it tumbled into the ocean and that the Navy picked it up.",
+      "kind": "secondhand",
+      "cites": [
+        "harold-malmgren",
+        "richard-bissell"
+      ],
+      "documents": [],
+      "difference": "Says Bissell told Malmgren directly that it was a UFO closely monitoring the test, with no mention of spherical debris.",
+      "link_reason": "Both say an object brought down during Bluegill Triple Prime fell into the ocean and was recovered by the Navy, as Malmgren reported.",
+      "as_told": {
+        "title": "Bissell told Malmgren a UFO was downed and recovered by the Navy",
+        "years": {
+          "from": 1962,
+          "to": 1962
+        },
+        "place_text": "Pacific Ocean",
+        "story_kind": "crash-retrieval"
+      },
+      "replay_of": {
+        "episode": "KGD1nuM4MR8",
+        "from_s": 4816.0
+      },
+      "teller_was": "unnamed-clip-speaker"
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2780.0,
+      "to_s": 2791.0,
+      "teller": "jesse-michels",
+      "quote": "he personally looked at the Navy deck logs around the Blue Gill Triple Prime test and realized [music] something was up and something might have been recovered.",
+      "kind": "secondhand",
+      "cites": [
+        "tim-gallaudet"
+      ],
+      "documents": [
+        "navy-deck-logs"
+      ],
+      "difference": "Adds that Tim Gallaudet personally read the logs, and states only that something might have been recovered, with no sphere.",
+      "link_reason": "Both claim the Navy deck logs around Bluegill Triple Prime point to something being recovered. The Gallaudet report story concerns writing a report, not this recovery.",
+      "as_told": {
+        "title": "Gallaudet reads Navy deck logs around Blue Gill",
+        "years": {
+          "from": 1962,
+          "to": 1962
+        },
+        "place_text": "Pacific Ocean",
         "story_kind": "document"
       }
     }
@@ -420,6 +501,8 @@
       "09KP8XVf5nY",
       "9QMrhcpJq8I",
       "KGD1nuM4MR8",
+      "NO-z5BaM61U",
+      "U3bNSUiCvPg",
       "V00WcEiKRAY",
       "dnnpyNuPdXs",
       "fzvwBBSmWYA",

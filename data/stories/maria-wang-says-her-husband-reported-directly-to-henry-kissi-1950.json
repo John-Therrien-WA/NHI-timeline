@@ -22,10 +22,32 @@
       "cites": [
         "maria-wang",
         "william-steinman",
-        "eric-wang",
+        "eric-henry-wang",
         "henry-kissinger"
       ],
       "documents": []
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 2152.0,
+      "to_s": 2165.0,
+      "teller": "jesse-michels",
+      "quote": "In fact, the\nwidow of the former head of special\nprojects at Wright-Patterson Air Force\nBase, Dr. Eric Henry Wang,\nsaid that Kissinger was overseeing his\nwork.",
+      "kind": "secondhand",
+      "cites": [
+        "maria-wang",
+        "eric-henry-wang",
+        "henry-kissinger"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both relay the claim of Eric Henry Wang's widow that Kissinger was over her husband's work.",
+      "as_told": {
+        "title": "Eric Wang's widow says Kissinger oversaw his work",
+        "years": null,
+        "place_text": "Wright-Patterson Air Force Base",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
@@ -49,10 +71,14 @@
       "jesse-michels"
     ],
     "episodes": [
-      "Jpf0ZGY87c0"
+      "Jpf0ZGY87c0",
+      "U3bNSUiCvPg"
     ]
   },
   "attestation": 0.5,
   "tier": "told-once",
-  "plain": "A man named Eric Wang, who worked at Wright-Patterson Air Force Base in Ohio in the 1950s, reported directly to Henry Kissinger, according to his wife, Maria Wang. Michels relays her words in an episode asking whether Kissinger oversaw a programme to recover crashed UFOs, and he cites the researcher William Steinman alongside her. If true, it would put Kissinger in the chain of command for that work."
+  "plain": "A man named Eric Wang, who worked at Wright-Patterson Air Force Base in Ohio in the 1950s, reported directly to Henry Kissinger, according to his wife, Maria Wang. Michels relays her words in an episode asking whether Kissinger oversaw a programme to recover crashed UFOs, and he cites the researcher William Steinman alongside her. If true, it would put Kissinger in the chain of command for that work.",
+  "aliases": [
+    "eric-wang-s-widow-says-kissinger-oversaw-his-work"
+  ]
 }

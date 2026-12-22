@@ -1,0 +1,51 @@
+{
+  "id": "epstein-knew-about-eric-weinstein-s-work",
+  "title": "Epstein knew about Eric Weinstein's work",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "unspecified",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6129.0,
+      "to_s": 6137.0,
+      "teller": "eric-weinstein",
+      "quote": "Jeffrey Epstein knew a tremendous amount about my work when nobody knew anything about my work. And he had a pipeline into me that I didn't understand",
+      "kind": "firsthand",
+      "cites": [
+        "jeffrey-epstein"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "eric-weinstein"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

@@ -68,19 +68,42 @@
         "place_text": "United States / Soviet Union",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 3500.0,
+      "to_s": 3514.0,
+      "teller": "jonathan-caplan",
+      "quote": "in 1971 surprisingly\nwe there was we we know that there was\nan agreement between Russia and the\nUnited States\nabout this subject.",
+      "kind": "researcher",
+      "cites": [
+        "john-f-kennedy"
+      ],
+      "documents": [],
+      "difference": "States only that there was a 1971 agreement about the subject, with no mention of early warning systems.",
+      "link_reason": "Both are the 1971 agreement between the United States and the Soviet Union concerning UFOs, which the story tells as a duty to notify each other.",
+      "as_told": {
+        "title": "1971 US-Soviet agreement on reporting UAPs",
+        "years": {
+          "from": 1971,
+          "to": 1971
+        },
+        "place_text": "United States and Soviet Union",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 4.7,
+  "score": 5.2,
   "profile": {
-    "independent_tellers": 3,
+    "independent_tellers": 4,
     "firsthand": 0,
     "official_records": 2,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 0,
     "documents": 0,
     "credited_documents": 2,
@@ -89,16 +112,18 @@
     "strongest_kind": "official",
     "tellers": [
       "bob-maguire",
+      "jonathan-caplan",
       "karl-nell",
       "matthew-brown"
     ],
     "episodes": [
       "2Xxmguz0GEQ",
       "aa9Xx5wI8Rw",
+      "jMJDFndJAwc",
       "yGtVzBbUvx4"
     ]
   },
-  "attestation": 2.35,
+  "attestation": 2.6,
   "tier": "well-attested",
   "plain": "The claim is that the United States and the Soviet Union signed a pact to reduce the risk of nuclear war that obliges each side to tell the other if UFOs interfere with its missile early-warning systems. A retired Army colonel named Karl Nell tells Michels the agreement is \"still in force\" and contains that stipulation. A Pentagon whistleblower named Matthew Brown remembers it as a 1970-something outer space treaty in which the two powers agreed to notify each other if they detected UFOs, and does not mention early warning. A CIA contractor named Bob Maguire dates it to 1971 under President Nixon and goes further, saying the red phone, the emergency hotline between Washington and Moscow, \"was invented to stop UFOs from starting thermonuclear war\". The tellers point to the Agreement on Measures to Reduce the Risk of Outbreak of Nuclear War, signed by the US and the USSR in 1971. If they are right, both superpowers took unexplained objects seriously enough to write them into nuclear safety rules."
 }

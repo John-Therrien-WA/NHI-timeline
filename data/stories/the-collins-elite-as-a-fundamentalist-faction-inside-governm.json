@@ -3,7 +3,7 @@
   "title": "The Collins Elite as a fundamentalist faction inside government",
   "era": null,
   "years": null,
-  "place": null,
+  "place": "united-states",
   "place_text": "US government",
   "coordinates": null,
   "kind": "theory",
@@ -21,33 +21,60 @@
         "to-the-stars-academy"
       ],
       "documents": []
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 9654.0,
+      "to_s": 9669.0,
+      "teller": "steve-aspin",
+      "quote": "There's a huge caucus of people maintains in the US government, especially in the US military, who believe in Final Events and they believe that the all alien interaction all all the UFO phenomenon is effectively demonic.",
+      "kind": "researcher",
+      "cites": [
+        "nick-redfern"
+      ],
+      "documents": [
+        "final-events"
+      ],
+      "difference": "Told as a large body of believers in the government and military, without the name Collins Elite.",
+      "link_reason": "Both describe a faction within the US government and military that holds the UFO phenomenon to be demonic, the Collins Elite of Final Events.",
+      "as_told": {
+        "title": "US government and military faction holding that UFOs are demonic",
+        "years": null,
+        "place_text": "United States government and military",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 2.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 1,
-    "researcher": 0,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
-      "jesse-michels"
+      "jesse-michels",
+      "steve-aspin"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "A2-y_HasHEw"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-once",
-  "plain": "The Collins Elite is said to be a faction of deeply fundamentalist Christians embedded in the US government who see UFOs as demonic and do not want them studied scientifically. Michels relays this from Luis Elizondo, a former Pentagon intelligence official, and from To The Stars Academy, a private company set up to research UFOs. If true, it would mean that religious belief, not only secrecy, has kept the subject from serious study inside government."
+  "attestation": 1.0,
+  "tier": "well-attested",
+  "plain": "The Collins Elite is said to be a faction of deeply fundamentalist Christians embedded in the US government who see UFOs as demonic and do not want them studied scientifically. Michels relays this from Luis Elizondo, a former Pentagon intelligence official, and from To The Stars Academy, a private company set up to research UFOs. If true, it would mean that religious belief, not only secrecy, has kept the subject from serious study inside government.",
+  "aliases": [
+    "us-government-and-military-faction-holding-that-ufos-are-dem"
+  ]
 }

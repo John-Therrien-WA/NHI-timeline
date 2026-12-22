@@ -20,7 +20,7 @@
       "quote": "He went up to the craft. He said there was like a green liquid dripping out of it.",
       "kind": "secondhand",
       "cites": [
-        "jonathan-wagant",
+        "jonathan-weygandt",
         "steven-greer"
       ],
       "documents": []
@@ -33,7 +33,7 @@
       "quote": "they encounter a a clearing. There's an enormous egg-shaped, teardrop-shaped craft embedded in the cliff face,",
       "kind": "secondhand",
       "cites": [
-        "jonathan-wagant"
+        "jonathan-weygandt"
       ],
       "documents": [],
       "difference": "Describes the craft as egg- or teardrop-shaped and embedded in a cliff face in a clearing, but gives no place or date.",
@@ -78,7 +78,7 @@
       "quote": "a lance corporal in the Marines who claimed in 1997 while stationed in Peru under Operation Laser Strike that he encountered a crashed UAP.",
       "kind": "researcher",
       "cites": [
-        "jonathan-wagant",
+        "jonathan-weygandt",
         "sergeant-allen",
         "steven-greer",
         "dan-willis"
@@ -163,37 +163,57 @@
         "place_text": "Peru",
         "story_kind": "crash-retrieval"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2425.0,
+      "to_s": 2437.0,
+      "teller": "jonathan-caplan",
+      "quote": "and was sent to the scene of what they\nunderstood to be a downed aircraft, and\nof course it was discovered a\nteardrop-shaped object and felt the\npresence of the occupants.",
+      "kind": "researcher",
+      "cites": [
+        "jonathan-weygandt"
+      ],
+      "documents": [],
+      "difference": "Told by Jonathan Caplan, who adds that the presence of occupants was felt.",
+      "link_reason": "Both tell of Jonathan Weygandt being sent to a downed aircraft in Peru and finding a teardrop-shaped craft.",
+      "as_told": {
+        "title": "Jonathan Weygandt and the teardrop-shaped craft in Peru",
+        "years": null,
+        "place_text": "Peru",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 3.0,
+  "score": 2.0,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 1,
     "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 2,
+    "repetitions": 4,
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
-      "james-fox",
       "jonathan-weygandt"
     ],
     "episodes": [
       "HxQN2tkQHs8",
       "hBrfe4hFuM0",
+      "jMJDFndJAwc",
       "nTiFs8LudUo",
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 1.5,
-  "tier": "well-attested",
+  "attestation": 1.0,
+  "tier": "told-once",
   "plain": "The story is that a young US Marine found a crashed alien craft in the Peruvian jungle and was then held and questioned for days. The Marine is Jonathan Weygandt, a lance corporal, who tells it himself on the show. He uses his own rough drawing of the jungle and the craft, which was \"embedded\" in the rock. A UFO researcher who goes by UAPGerb tells it in more detail. He says Weygandt was in Peru for Operation Laser Strike, a counter-narcotics mission, and that his patrol came to a clearing where an enormous egg- or teardrop-shaped craft was stuck in a cliff face. A man named James Fox adds that Weygandt went up to it and saw a green liquid dripping out. In UAPGerb's account, men in Department of Energy rain jackets took Weygandt and flew him by CH-47 transport helicopter to an obscure military base. There he was interrogated for days, and Chinese and Germans were present alongside Americans. Michels repeats the story, crediting UAPGerb, and calls Weygandt part of a crash retrieval team. The tellers place it in 1997, while the story's own dating is the early 1990s. If true, it would mean crashed craft are recovered in secret, with several countries involved."
 }

@@ -1,6 +1,6 @@
 {
   "id": "elvis-starr-s-memoir-tape-about-meeting-ransone-in-the-white-1970",
-  "title": "Elvis Starr's memoir tape about meeting Ransone in the White House",
+  "title": "Elvis Stahr's memoir tape about meeting Ransone in the White House",
   "era": "cold-war-late",
   "years": {
     "from": 1970,
@@ -20,39 +20,88 @@
       "quote": "'70s. Like there's a tape of him saying like I met Valerie Ransone in the White House.",
       "kind": "researcher",
       "cites": [
-        "elvis-starr",
+        "elvis-stahr",
         "valerie-ransone"
       ],
       "documents": [
         "elvis-starr-memoir-dictation-tape"
       ]
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 2049.0,
+      "to_s": 2058.0,
+      "teller": "elvis-stahr",
+      "quote": "Got to know her very well. She she was quite sure she was in touch with people in outer space. And maybe she was.",
+      "kind": "firsthand",
+      "cites": [
+        "valerie-ransone"
+      ],
+      "documents": [
+        "elvis-starr-memoir-dictation-tape"
+      ],
+      "difference": "Quotes Stahr directly, saying he got to know her very well and that she was sure she was in touch with people in outer space.",
+      "link_reason": "Both are Elvis Stahr's taped recollection of having met and known Valerie Ransone in the White House in the 1970s.",
+      "as_told": {
+        "title": "Elvis Stahr's taped recollection of Ransone",
+        "years": {
+          "from": 1970,
+          "to": 1979
+        },
+        "place_text": "White House, Washington",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 7633.0,
+      "to_s": 7641.0,
+      "teller": "greg-malatzi",
+      "quote": "this guy Elvis Starr, who I told you\nabout, the secretary there, I mean he\nand who talks openly about meeting her\nin the White House",
+      "kind": "secondhand",
+      "cites": [
+        "elvis-stahr"
+      ],
+      "documents": [],
+      "difference": "Calls Stahr 'the secretary there' and does not mention a memoir tape.",
+      "link_reason": "Both say Elvis Stahr openly spoke of meeting Valerie Ransone in the White House.",
+      "as_told": {
+        "title": "Elvis Stahr on meeting Valerie in the White House",
+        "years": {
+          "from": 1970,
+          "to": 1979
+        },
+        "place_text": "White House",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 2.5,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 0,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
-    "repetitions": 0,
+    "repetitions": 2,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "firsthand",
     "tellers": [
-      "unnamed-guest"
+      "elvis-stahr"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 1.25,
   "tier": "told-once",
-  "plain": "A man named Elvis Starr is said to have recorded a tape in the 1970s, dictating his memoir, in which he says he met a woman named Valerie Ransone in the White House. An unnamed researcher brings it up on the show without saying where the tape is, describing it as \"a tape of him saying, like, I met Valerie Ransone in the White House.\" If the tape says that, it would put Ransone inside the White House in that decade, though the researcher's summary does not say why she was there or what came of the meeting."
+  "plain": "A man named Elvis Stahr is said to have recorded a tape in the 1970s, dictating his memoir, in which he says he met a woman named Valerie Ransone in the White House. An unnamed researcher brings it up on the show without saying where the tape is, describing it as \"a tape of him saying, like, I met Valerie Ransone in the White House.\" If the tape says that, it would put Ransone inside the White House in that decade, though the researcher's summary does not say why she was there or what came of the meeting."
 }

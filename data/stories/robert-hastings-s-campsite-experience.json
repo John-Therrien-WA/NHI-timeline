@@ -1,0 +1,53 @@
+{
+  "id": "robert-hastings-s-campsite-experience",
+  "title": "Robert Hastings's campsite experience",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "A campsite",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 3344.0,
+      "to_s": 3350.0,
+      "teller": "steve-aspin",
+      "quote": "one thing he recounts in his book is as an instance on a campsite many many years ago.",
+      "kind": "secondhand",
+      "cites": [
+        "robert-hastings"
+      ],
+      "documents": [
+        "confessions"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

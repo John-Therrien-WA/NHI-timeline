@@ -1,0 +1,51 @@
+{
+  "id": "three-craft-on-the-moon-when-the-astronauts-landed",
+  "title": "Three craft on the moon when the astronauts landed",
+  "era": null,
+  "years": null,
+  "place": "moon",
+  "place_text": "The moon",
+  "coordinates": null,
+  "kind": "sighting",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 1390.0,
+      "to_s": 1400.0,
+      "teller": "donna-hare",
+      "quote": "He said that a lot of them talked about their experience in seeing these craft follow them. I believe there was three on the moon when they landed.",
+      "kind": "secondhand",
+      "cites": [
+        "unnamed-man-from-the-astronaut-quarantin"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "donna-hare"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

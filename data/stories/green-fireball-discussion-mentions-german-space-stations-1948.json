@@ -1,0 +1,86 @@
+{
+  "id": "green-fireball-discussion-mentions-german-space-stations-1948",
+  "title": "Green fireball discussion mentions German space stations",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1948,
+    "to": 1948
+  },
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "document",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 8.0,
+      "to_s": 12.0,
+      "teller": "jason-simosa",
+      "quote": "Someone asks, could this be anything to [0:00:10] do with German technology?",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [
+        "document-on-a-green-fireball-conversation-pursue-drops"
+      ]
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6790.0,
+      "to_s": 6802.0,
+      "teller": "jason-simosa",
+      "quote": "someone asks, could this be anything to do with German technology? To which one of the figures responds, well, they do have their so-called space stations, right?",
+      "kind": "researcher",
+      "cites": [
+        "lincoln-lapaz",
+        "edward-teller"
+      ],
+      "documents": [
+        "document-on-a-green-fireball-conversation-pursue-drops"
+      ],
+      "difference": "Identifies the source as a document from the PURSUE drops and credits LaPaz and Teller.",
+      "link_reason": "Both are the 1948 green fireball conversation in which German technology is raised and someone mentions their 'so-called space stations'.",
+      "as_told": {
+        "title": "Green fireball meeting mentions German space stations",
+        "years": {
+          "from": 1948,
+          "to": 1948
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
+    }
+  ],
+  "related": [
+    {
+      "story": "project-sign-1948-report-on-common-shapes",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

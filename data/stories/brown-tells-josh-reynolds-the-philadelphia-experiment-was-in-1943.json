@@ -23,6 +23,31 @@
         "josh-reynolds"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 5493.0,
+      "to_s": 5498.0,
+      "teller": "jesse-michels",
+      "quote": "In fact, he told him\nabout cuz Brown was involved in the\nPhiladelphia experiment, you know,",
+      "kind": "host",
+      "cites": [
+        "thomas-townsend-brown",
+        "josh-reynolds",
+        "agnew-bahnson"
+      ],
+      "documents": [],
+      "difference": "The quoted passage says Brown was involved and told Reynolds about it, without stating that the accounts were inflated, and also credits Bahnson.",
+      "link_reason": "Both tell of Townsend Brown telling his friend Josh Reynolds about the Philadelphia Experiment.",
+      "as_told": {
+        "title": "Townsend Brown tells Reynolds about the Philadelphia Experiment",
+        "years": {
+          "from": 1940,
+          "to": 1949
+        },
+        "place_text": "North Carolina",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -46,7 +71,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "RTEWLSTyUic"
+      "RTEWLSTyUic",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 0.5,

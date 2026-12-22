@@ -69,9 +69,10 @@
   "members": [
    "dulles-diary-declassified-2022",
    "2022-jfk-files-dulles-diary",
-   "duell-s-diary"
+   "duell-s-diary",
+   "dulles-s-diary"
   ],
-  "reason": "Allen Dulles's appointment diary released with the 2022 JFK files, cited against the dates in the MJ-12 papers; \"Duell's diary\" is the captions' spelling of Dulles's diary in the same story (\"doulest diary entries\")."
+  "reason": "Allen Dulles's appointment diary released with the 2022 JFK files, cited against the dates in the MJ-12 papers; \"Duell's diary\" is the captions' spelling of Dulles's diary in the same story (\"doulest diary entries\"). \"Dulles also his diary came out, you know, only a few years ago\" is the diary released with the JFK files."
  },
  {
   "canonical": "immaculate-constellation-capabilities-briefing",
@@ -332,9 +333,10 @@
   "canonical": "forbidden-science",
   "title": "Forbidden Science (Jacques Vallee's journals)",
   "members": [
-   "forbidden-science-diaries"
+   "forbidden-science-diaries",
+   "jacques-vallee-s-journals"
   ],
-  "reason": "Vallee publishes his diaries as the Forbidden Science volumes; both ids name them."
+  "reason": "Vallee publishes his diaries as the Forbidden Science volumes; both ids name them. Vallée's published journals are the series Forbidden Science."
  },
  {
   "canonical": "grusch-icig-complaint",
@@ -539,9 +541,10 @@
   "members": [
    "dorrit-hoffleit-s-memoirs",
    "dorrit-hoffleit-s-book",
-   "dorrit-hoffleit-biography"
+   "dorrit-hoffleit-biography",
+   "doreen-hoffleit-s-autobiography"
   ],
-  "reason": "Her one memoir, credited four ways in the one story about Menzel destroying plates."
+  "reason": "Her one memoir, credited four ways in the one story about Menzel destroying plates. Caplan's \"autobiography by a woman called Doreen Hoffleit\" is the same memoir."
  },
  {
   "canonical": "the-man-who-mastered-gravity",
@@ -590,18 +593,20 @@
   "canonical": "gordon-cooper-s-book",
   "title": "Leap of Faith (Gordon Cooper)",
   "members": [
-   "gordon-cooper-s-book-title-not-given"
+   "gordon-cooper-s-book-title-not-given",
+   "gordon-cooper-s-autobiography"
   ],
-  "reason": "Cooper's one memoir, named without its title in both."
+  "reason": "Cooper's one memoir, named without its title in both. Cooper's autobiography is Leap of Faith."
  },
  {
   "canonical": "haim-eshed-s-biography",
   "title": "Haim Eshed's book",
   "members": [
    "haim-eshed-biography",
-   "haim-eshed-autobiography"
+   "haim-eshed-autobiography",
+   "his-official-autobiography-in-hebrew"
   ],
-  "reason": "One book in which Eshed speaks of the galactic federation, called his biography or autobiography in the tellings."
+  "reason": "One book in which Eshed speaks of the galactic federation, called his biography or autobiography in the tellings. Samosa names Eshed's own book in Hebrew."
  },
  {
   "canonical": "roger-leir-s-book-on-varginha",
@@ -648,9 +653,12 @@
   "canonical": "free-edgar-mitchell-study",
   "title": "The FREE Edgar Mitchell experiencer study",
   "members": [
-   "free-edgar-mitchell-studies"
+   "free-edgar-mitchell-studies",
+   "edgar-mitchell-abduction-database",
+   "edgar-mitchell-database-on-abductions",
+   "edgar-mitchell-database"
   ],
-  "reason": "One study, credited twice in one story."
+  "reason": "One study, credited twice in one story. Michels calls the experiencer survey of the foundation named for Edgar Mitchell its database."
  },
  {
   "canonical": "the-history-of-satan",
@@ -856,5 +864,143 @@
    "shellenberger-testimony-november-2024-hearing"
   ],
   "reason": "Michael Shellenberger's testimony at the November 2024 hearing is part of the record of that hearing, the joint House Oversight subcommittee hearing of 13 November 2024 (Serial No. 118-135), whose transcript prints his statement and his answers."
+ },
+ {
+  "canonical": "forrestal-diaries",
+  "title": "The Forrestal Diaries",
+  "members": [
+   "forrestal-s-diary",
+   "forestal-s-diary"
+  ],
+  "reason": "The published diaries of the Defense Secretary James Forrestal."
+ },
+ {
+  "canonical": "reagan-diaries",
+  "title": "The Reagan Diaries",
+  "members": [
+   "reagan-s-journal"
+  ],
+  "reason": "The president's published diary, called his journal by Samosa."
+ },
+ {
+  "canonical": "salt-i-treaty",
+  "title": "SALT I treaty",
+  "members": [
+   "salt-one-treaty"
+  ],
+  "reason": "One treaty, the numeral spelled out."
+ },
+ {
+  "canonical": "hottel-memo",
+  "title": "Hottel memo",
+  "members": [
+   "guy-hottel-memo-to-hoover"
+  ],
+  "reason": "Guy Hottel's memo to J. Edgar Hoover on recovered saucers."
+ },
+ {
+  "canonical": "burned-memo",
+  "title": "Burned memo",
+  "members": [
+   "burnt-memo"
+  ],
+  "reason": "The MJ-12 paper on Lancer said to have been saved from a fire."
+ },
+ {
+  "canonical": "puharich-journals",
+  "title": "Puharich journals",
+  "members": [
+   "puharich-s-journals"
+  ],
+  "reason": "Andrija Puharich's journals in his archives."
+ },
+ {
+  "canonical": "puharich-legal-pad-notes",
+  "title": "Puharich legal pad notes",
+  "members": [
+   "puharich-s-legal-pad-journals"
+  ],
+  "reason": "The legal pads in Puharich's archives."
+ },
+ {
+  "canonical": "elvis-starr-memoir-dictation-tape",
+  "title": "Elvis Stahr's memoir tapes",
+  "members": [
+   "elvis-stahr-s-autobiography-audio-tapes"
+  ],
+  "reason": "The tapes Stahr dictated for his memoir, on which he recalls Valerie Ransone."
+ },
+ {
+  "canonical": "sri-pay-stub-in-puharich-s-archives",
+  "title": "SRI payment slip to Lab Nine in Puharich's archives",
+  "members": [
+   "sri-payment-form-to-lab-9-1972"
+  ],
+  "reason": "The same guest describes the same find in Puharich's archives, once dated 1973 and once 1972."
+ },
+ {
+  "canonical": "tape-recorded-phone-call-between-willard-and-valerie-1978",
+  "title": "Tape-recorded phone call between Willard Van De Bogart and Valerie Ransone (1978)",
+  "members": [
+   "cassette-recording-of-willard-valerie-phone-call"
+  ],
+  "reason": "One cassette, named twice in one episode."
+ },
+ {
+  "canonical": "cnn-special-report-1985",
+  "title": "CNN special report on electronic radio-frequency weapons (1985)",
+  "members": [
+   "cnn-special-report-on-electronic-radio-frequency-weapons-198"
+  ],
+  "reason": "One broadcast, named twice in one episode."
+ },
+ {
+  "canonical": "sol-foundation-white-paper-on-uaps-and-financial-stability-r",
+  "title": "Sol Foundation white paper on UAPs and financial stability risk",
+  "members": [
+   "paper-on-the-implications-of-disclosure-for-the-modern-econo"
+  ],
+  "reason": "Helen McCaw's paper on what disclosure would do to the economy."
+ },
+ {
+  "canonical": "joe-rogan-interview-with-david-grusch",
+  "title": "Joe Rogan interview with David Grusch",
+  "members": [
+   "joe-rogan-podcast-with-david-grusch"
+  ],
+  "reason": "One interview."
+ },
+ {
+  "canonical": "the-interrupted-journey",
+  "title": "The Interrupted Journey",
+  "members": [
+   "john-fuller-s-book-about-the-hill-case"
+  ],
+  "reason": "John Fuller's book on Betty and Barney Hill."
+ },
+ {
+  "canonical": "der-spiegel-60-minutes-report",
+  "title": "Der Spiegel / 60 Minutes report",
+  "members": [
+   "der-spiegel-60-minutes-piece"
+  ],
+  "reason": "The joint report on Havana Syndrome."
+ },
+ {
+  "canonical": "pursue-files",
+  "title": "PURSUE files",
+  "members": [
+   "pursue-drops",
+   "pursue-releases"
+  ],
+  "reason": "The Pentagon's 2026 UFO releases under the name PURSUE, called files, drops and releases."
+ },
+ {
+  "canonical": "document-on-a-green-fireball-conversation-pursue-drops",
+  "title": "Document on a green fireball conversation (PURSUE files)",
+  "members": [
+   "unnamed-document-describing-a-conversation-about-the-green-f"
+  ],
+  "reason": "One document Samosa reads twice in M6tnYsvAD8g, in the opening and in the talk."
  }
 ]

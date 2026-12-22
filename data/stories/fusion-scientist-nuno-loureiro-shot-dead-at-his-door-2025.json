@@ -70,6 +70,29 @@
         "place_text": "Brooklyn, New York",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 7229.0,
+      "to_s": 7239.0,
+      "teller": "jesse-michels",
+      "quote": "then you have Nuno\nLoirero, who is at MIT, who is uh, you\nknow, uh closer than anyone to nuclear\nfusion stuff",
+      "kind": "host",
+      "cites": [
+        "nuno-loureiro"
+      ],
+      "documents": [],
+      "difference": "Stresses his closeness to nuclear fusion work and places him among the missing-scientist cases, without recounting the shooting.",
+      "link_reason": "Both concern the case of MIT fusion scientist Nuno Loureiro, whose death is counted among the suspicious scientist cases.",
+      "as_told": {
+        "title": "Fusion scientist Nuno Loureiro among the missing-scientist cases",
+        "years": {
+          "from": 2020,
+          "to": 2029
+        },
+        "place_text": "MIT",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -170,6 +193,7 @@
     ],
     "episodes": [
       "8Rr_nE65KkI",
+      "wE_hmeP-Q30",
       "wlsQIbpEKSM"
     ]
   },

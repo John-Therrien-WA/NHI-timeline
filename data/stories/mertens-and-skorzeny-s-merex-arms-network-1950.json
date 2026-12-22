@@ -1,0 +1,80 @@
+{
+  "id": "mertens-and-skorzeny-s-merex-arms-network-1950",
+  "title": "Mertens and Skorzeny's Merex arms network",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1950,
+    "to": 1969
+  },
+  "place": "egypt",
+  "place_text": "Egypt, West Germany, Pakistan, Saudi Arabia",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4656.0,
+      "to_s": 4667.0,
+      "teller": "jason-simosa",
+      "quote": "Merex an arms trafficking network which actually was involved in selling a lot of aerospace technology from West Germany to Pakistan, for example, or Saudi Arabia.",
+      "kind": "researcher",
+      "cites": [
+        "gerhard-mertens",
+        "otto-skorzeny"
+      ],
+      "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7894.0,
+      "to_s": 7906.0,
+      "teller": "jason-simosa",
+      "quote": "this Gerhard Mertens guy who worked with Scott Zany, and they were an arms trafficking network that were enabling Pakistan, Saudi Arabia to get their hands on advanced aerospace equipment.",
+      "kind": "researcher",
+      "cites": [
+        "gerhard-mertens",
+        "otto-skorzeny",
+        "tom-delonge"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both describe Gerhard Mertens's Merex arms network supplying advanced aerospace equipment to Pakistan and Saudi Arabia.",
+      "as_told": {
+        "title": "Marex arms network as a possible key to a secret space program",
+        "years": null,
+        "place_text": "Pakistan and Saudi Arabia; unspecified remote locations",
+        "story_kind": "theory"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "aliases": [
+    "marex-arms-network-as-a-possible-key-to-a-secret-space-progr"
+  ],
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "the-asteroid-belt-as-a-planet-destroyed-by-our-ancestors",
+  "title": "The asteroid belt as a planet destroyed by our ancestors",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Asteroid belt between Mars and Jupiter",
+  "coordinates": null,
+  "kind": "cosmology",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 5022.0,
+      "to_s": 5033.0,
+      "teller": "takano-josen",
+      "quote": "例えば 火星 と 木星 の 間 に 小 惑星 群 って ある でしょ。 あれ は かつて です ね、 惑星 を 壊し た 残念 な ん です。",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [
+    {
+      "story": "rahab-an-exploded-planet-that-became-the-asteroid-belt",
+      "relation": "variant",
+      "note": "It shares the subject of the Rahab story, that the asteroid belt is the remains of a planet between Mars and Jupiter, but claims the planet was destroyed by our ancestors rather than simply having exploded."
+    }
+  ],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "takano-josen"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

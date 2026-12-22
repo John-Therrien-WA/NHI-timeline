@@ -71,6 +71,50 @@
         "place_text": "Lockheed Martin / Bigelow Aerospace",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2646.0,
+      "to_s": 2651.0,
+      "teller": "jonathan-caplan",
+      "quote": "that Lockheed wanted to transfer a craft\nto Bigelow Aerospace.",
+      "kind": "researcher",
+      "cites": [
+        "david-grusch"
+      ],
+      "documents": [],
+      "difference": "Caplan sets the transfer among special access programmes at several contractors, not at Lockheed alone.",
+      "link_reason": "Both claim that Lockheed wanted to transfer a recovered craft or UFO material to Bigelow Aerospace, with Grusch credited.",
+      "as_told": {
+        "title": "Special access crash programs at defense contractors and a planned Lockheed transfer to Bigelow",
+        "years": null,
+        "place_text": "United States",
+        "story_kind": "reverse-engineering"
+      }
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7495.0,
+      "to_s": 7507.0,
+      "teller": "jesse-michels",
+      "quote": "we've had multiple people come and say that uh Lockheed Martin, you know, Jim Rider, this VP of space systems there, was trying to transfer UFO material to Robert Bigelow and his company.",
+      "kind": "host",
+      "cites": [
+        "jim-ryder",
+        "robert-bigelow",
+        "jay-stratton"
+      ],
+      "documents": [
+        "out-of-the-shadows"
+      ],
+      "difference": "Names Lockheed's vice president Jim Ryder as the man trying to make the transfer.",
+      "link_reason": "Both tell of Lockheed Martin, through VP Jim Ryder, moving to transfer UFO material to Robert Bigelow's company.",
+      "as_told": {
+        "title": "Lockheed's attempted UFO material transfer to Bigelow",
+        "years": null,
+        "place_text": "United States",
+        "story_kind": "reverse-engineering"
+      }
     }
   ],
   "related": [
@@ -86,31 +130,38 @@
     }
   ],
   "tags": [],
-  "score": 0.2,
+  "score": 1.2,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 0,
+    "researcher": 1,
     "host": 1,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "researcher",
     "tellers": [
-      "jesse-michels"
+      "jesse-michels",
+      "jonathan-caplan"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "Y7PLeu5rTv4",
+      "jMJDFndJAwc",
       "kccrkCGGzX4",
       "xnxasfyHtfo"
     ]
   },
-  "attestation": 0.1,
-  "tier": "told-once",
-  "plain": "In the 2000s, material from crashed UFOs is said to have been moved from the arms maker Lockheed Martin to Bigelow Aerospace, a private space company in Las Vegas owned by Bob Bigelow, through a special access program, meaning a tightly restricted secret program. Michels raises it on three episodes without naming a source, once reading out that a Pentagon UFO study called OSAP was meant to visit Bigelow's facilities because of a plan to hand off the material, proposed by James Ryder, then a Lockheed Martin vice president and now dead. Another time he places it next to Kona Blue, which he calls a real UFO program, as proof that such programs exist."
+  "attestation": 0.6,
+  "tier": "well-attested",
+  "plain": "In the 2000s, material from crashed UFOs is said to have been moved from the arms maker Lockheed Martin to Bigelow Aerospace, a private space company in Las Vegas owned by Bob Bigelow, through a special access program, meaning a tightly restricted secret program. Michels raises it on three episodes without naming a source, once reading out that a Pentagon UFO study called OSAP was meant to visit Bigelow's facilities because of a plan to hand off the material, proposed by James Ryder, then a Lockheed Martin vice president and now dead. Another time he places it next to Kona Blue, which he calls a real UFO program, as proof that such programs exist.",
+  "aliases": [
+    "special-access-crash-programs-at-defense-contractors-and-a-p",
+    "lockheed-s-attempted-ufo-material-transfer-to-bigelow"
+  ]
 }

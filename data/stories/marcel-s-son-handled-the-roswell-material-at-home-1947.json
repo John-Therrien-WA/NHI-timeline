@@ -71,6 +71,32 @@
         "place_text": "Roswell, New Mexico",
         "story_kind": "crash-retrieval"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 3237.0,
+      "to_s": 3248.0,
+      "teller": "jesse-michels",
+      "quote": "In later interviews, Jesse Marcel Jr. said that his dad not only showed him the Roswell material, he showed him metallic looking beams marked [music] with strange symbols.",
+      "kind": "host",
+      "cites": [
+        "jesse-marcel-jr",
+        "colonel-tracewski"
+      ],
+      "documents": [
+        "air-force-official-roswell-report"
+      ],
+      "difference": "Adds that there were metallic-looking beams marked with strange symbols, told in later interviews, and sets this against the Air Force's Project Mogul explanation.",
+      "link_reason": "Both rest on Jesse Marcel Jr.'s account that his father showed him the Roswell debris when he was a boy.",
+      "as_told": {
+        "title": "Jesse Marcel Jr.'s symbols and the Project Mogul explanation",
+        "years": {
+          "from": 1947,
+          "to": 1947
+        },
+        "place_text": "Roswell, New Mexico",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [
@@ -111,7 +137,7 @@
     }
   ],
   "tags": [],
-  "score": 1.0,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -122,7 +148,7 @@
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
@@ -131,11 +157,12 @@
     ],
     "episodes": [
       "8Rr_nE65KkI",
+      "NO-z5BaM61U",
       "ScE9FaDy-mE",
       "d9tdJ2SkBKQ"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.75,
   "tier": "told-once",
   "plain": "In 1947, after something crashed near Roswell, New Mexico, in what some believe was an alien craft, an Army intelligence officer named Jesse Marcel is said to have brought some of the wreckage home, where his son, Jesse Marcel Jr., later an Air Force flight surgeon, handled it and played with it. Michels tells this more than once, relaying what the son said. In one telling he calls the material a kind of \"memory metal\" that matches the father's own account, and in another he puts the weight on Marcel holding the wreckage in his own hands and showing it to his son, as firsthand evidence that the debris was real and strange."
 }

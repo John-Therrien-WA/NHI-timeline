@@ -62,7 +62,7 @@
       "quote": "in the letter the president is asking the CIA director John mcon for all data on unknowns so the Americans could coordinate better with the Soviets on Dayton",
       "kind": "host",
       "cites": [
-        "jfk",
+        "john-f-kennedy",
         "john-mccone",
         "john-greenewald"
       ],
@@ -89,7 +89,7 @@
       "quote": "you have this letter of kind of controversial provenence, but we should really look into this and figure out if this is real, where he's writing to John McCone, who is the new CIA director.",
       "kind": "host",
       "cites": [
-        "jfk",
+        "john-f-kennedy",
         "john-mccone"
       ],
       "documents": [
@@ -238,6 +238,32 @@
         "place_text": "Washington, D.C.",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 3590.0,
+      "to_s": 3598.0,
+      "teller": "jesse-michels",
+      "quote": "I believe there's also a letter but of\nkind of unknown provenance between JFK\nand John McCone",
+      "kind": "host",
+      "cites": [
+        "john-f-kennedy",
+        "john-mccone"
+      ],
+      "documents": [
+        "jfk-memo-to-john-mccone-november-12-1963"
+      ],
+      "difference": "Calls the letter's provenance somewhat unknown.",
+      "link_reason": "Both are the JFK letter to CIA director John McCone about unknowns and Soviet coordination, dated shortly before the assassination.",
+      "as_told": {
+        "title": "JFK letter to McCone on coordinating unknowns with the Soviets, ten days before the assassination",
+        "years": {
+          "from": 1963,
+          "to": 1963
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [
@@ -275,6 +301,7 @@
       "areO7Mej44E",
       "dnnpyNuPdXs",
       "fzvwBBSmWYA",
+      "jMJDFndJAwc",
       "kRO5jOa06Qw",
       "lbGE3EC6StE"
     ]

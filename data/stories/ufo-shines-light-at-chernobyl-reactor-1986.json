@@ -64,6 +64,24 @@
         "place_text": "Chernobyl, Ukraine",
         "story_kind": "sighting"
       }
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 5971.0,
+      "to_s": 5976.0,
+      "teller": "jesse-michels",
+      "quote": "You know, there are stories of like UFOs showing up at Chernobyl too.",
+      "kind": "host",
+      "cites": [],
+      "documents": [],
+      "difference": "Only a passing mention of UFOs showing up, with no light on the reactor or source given.",
+      "link_reason": "Both refer to accounts of UFOs appearing at Chernobyl at the time of the disaster; that story already holds a similarly brief mention.",
+      "as_told": {
+        "title": "UFOs reported at Chernobyl",
+        "years": null,
+        "place_text": "Chernobyl",
+        "story_kind": "sighting"
+      }
     }
   ],
   "related": [],
@@ -88,6 +106,7 @@
     ],
     "episodes": [
       "8Rr_nE65KkI",
+      "PKAzN4fgrMs",
       "fzvwBBSmWYA",
       "iPxbILOMQ08"
     ]

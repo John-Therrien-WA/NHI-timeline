@@ -1,0 +1,57 @@
+{
+  "id": "caplan-s-trip-to-israel-to-reach-eshed-who-had-gone-to-groun-2020",
+  "title": "Caplan's trip to Israel to reach Eshed, who had gone to ground",
+  "era": "disclosure",
+  "years": {
+    "from": 2020,
+    "to": 2020
+  },
+  "place": null,
+  "place_text": "Israel",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1264.0,
+      "to_s": 1275.0,
+      "teller": "jonathan-caplan",
+      "quote": "And extraordinarily\nhe went completely to ground.\nHe wasn't answering the phone, he wasn't\nanswering emails.",
+      "kind": "firsthand",
+      "cites": [
+        "haim-eshed",
+        "hagar-yanai"
+      ],
+      "documents": [
+        "beyond-the-horizon"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 1.25,
+  "tier": "told-once"
+}

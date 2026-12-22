@@ -6,7 +6,7 @@
     "from": 1946,
     "to": 1947
   },
-  "place": null,
+  "place": "baltic-sea",
   "place_text": "Sweden",
   "coordinates": null,
   "kind": "sighting",
@@ -24,6 +24,27 @@
         "james-doolittle"
       ],
       "documents": []
+    },
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 4380.0,
+      "to_s": 4389.0,
+      "teller": "jesse-michels",
+      "quote": "there were 1,400 [1:13:02] documented military cases of UFOs that [1:13:07] looked like modified V-2 rockets.",
+      "kind": "host",
+      "cites": [],
+      "documents": [],
+      "difference": "Gives 1,400 documented military cases, extends the area to Norway and the Baltic, and does not rest the account on Doolittle's investigation.",
+      "link_reason": "Both are the 1946-47 wave of Swedish ghost rockets that looked like modified V-2s, numbering over a thousand.",
+      "as_told": {
+        "title": "Swedish ghost rockets",
+        "years": {
+          "from": 1946,
+          "to": 1947
+        },
+        "place_text": "Sweden, Norway and the Baltic Sea",
+        "story_kind": "sighting"
+      }
     }
   ],
   "related": [],
@@ -47,7 +68,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "KGD1nuM4MR8"
+      "KGD1nuM4MR8",
+      "WRNngby7hk8"
     ]
   },
   "attestation": 0.1,

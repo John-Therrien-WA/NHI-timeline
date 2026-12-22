@@ -1,0 +1,58 @@
+{
+  "id": "dna-analysis-of-khoury-s-alien-hair-2005",
+  "title": "DNA analysis of Khoury's alien hair",
+  "era": "aatip",
+  "years": {
+    "from": 2005,
+    "to": 2005
+  },
+  "place": null,
+  "place_text": "Australia",
+  "coordinates": null,
+  "kind": "document",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 1879.0,
+      "to_s": 1891.0,
+      "teller": "steve-aspin",
+      "quote": "this particular hair had two separate and completely different types of mitochondrial DNA that were from different parts of the world, different parts of the human genome.",
+      "kind": "secondhand",
+      "cites": [
+        "bill-chalker",
+        "peter-khoury",
+        "anomalous-phenomenon-evidence-group"
+      ],
+      "documents": [
+        "hair-of-the-alien"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

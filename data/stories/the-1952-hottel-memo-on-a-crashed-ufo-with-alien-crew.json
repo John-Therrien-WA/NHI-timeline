@@ -75,6 +75,32 @@
         "place_text": "New Mexico",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4929.0,
+      "to_s": 4941.0,
+      "teller": "unnamed-clip-narrator",
+      "quote": "Agent Guy Hottel, then head of the FBI's Washington field office, writes that an Air Force investigator stated that three so-called flying saucers had been recovered in New Mexico.",
+      "kind": "journalist",
+      "cites": [
+        "guy-hottel",
+        "an-unnamed-air-force-investigator"
+      ],
+      "documents": [
+        "hottel-memo"
+      ],
+      "difference": "Specifies three saucers recovered in New Mexico, reported to Hoover by Hottel as head of the Washington field office.",
+      "link_reason": "Both are the Guy Hottel memo to the FBI reporting an Air Force investigator's account of crashed saucers with bodies.",
+      "as_told": {
+        "title": "Guy Hottel memo on recovered saucers and bodies in New Mexico",
+        "years": {
+          "from": 1947,
+          "to": 1959
+        },
+        "place_text": "New Mexico",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [
@@ -95,13 +121,13 @@
     }
   ],
   "tags": [],
-  "score": 0.7,
+  "score": 1.9,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
-    "journalist": 0,
+    "journalist": 1,
     "secondhand": 0,
     "researcher": 0,
     "host": 1,
@@ -109,17 +135,19 @@
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "journalist",
     "tellers": [
-      "jesse-michels"
+      "jesse-michels",
+      "unnamed-clip-narrator"
     ],
     "episodes": [
       "OZ_oCpKYQJ0",
       "TH10mD9hQas",
-      "bVhSPH2A5Vw"
+      "bVhSPH2A5Vw",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.35,
-  "tier": "told-once",
+  "attestation": 0.95,
+  "tier": "well-attested",
   "plain": "An FBI memo addressed to an official named Guy Hottel reports an Air Force officer describing a crashed UFO with an alien crew inside, and Michels says it is the most read document on the FBI's website. Michels brings it up in three episodes. In one he dates it 1952. In the other two he dates it 1950, calls the source an Air Force technical officer who came upon a crashed craft, and ties it to a book of that year by the writer Frank Scully. If the memo means what Michels takes it to mean, the FBI was being told about a recovered craft and its crew very early on."
 }

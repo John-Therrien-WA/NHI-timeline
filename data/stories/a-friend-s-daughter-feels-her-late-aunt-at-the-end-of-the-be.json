@@ -1,0 +1,51 @@
+{
+  "id": "a-friend-s-daughter-feels-her-late-aunt-at-the-end-of-the-be",
+  "title": "A friend's daughter feels her late aunt at the end of the bed",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 1642.0,
+      "to_s": 1650.0,
+      "teller": "tara-swart",
+      "quote": "him and his wife said, oh well our daughter felt her aunt, the sister of the mom, her presence on the end of her bed after she passed away.",
+      "kind": "secondhand",
+      "cites": [
+        "robin-s-friend-and-his-wife"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

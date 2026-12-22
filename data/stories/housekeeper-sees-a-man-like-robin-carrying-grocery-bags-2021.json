@@ -1,0 +1,54 @@
+{
+  "id": "housekeeper-sees-a-man-like-robin-carrying-grocery-bags-2021",
+  "title": "Housekeeper sees a man like Robin carrying grocery bags",
+  "era": "disclosure",
+  "years": {
+    "from": 2021,
+    "to": 2021
+  },
+  "place": null,
+  "place_text": "On a bus up the road to Swart's house",
+  "coordinates": null,
+  "kind": "sighting",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 2092.0,
+      "to_s": 2103.0,
+      "teller": "tara-swart",
+      "quote": "I was on the bus coming up the road and I saw a man that looked exactly like Robin, dressed like Robin, carrying grocery bags.",
+      "kind": "secondhand",
+      "cites": [
+        "swart-s-housekeeper"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

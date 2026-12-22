@@ -1,0 +1,49 @@
+{
+  "id": "five-eyes-caucus-group-meeting-at-the-pentagon",
+  "title": "Five Eyes caucus group meeting at the Pentagon",
+  "era": null,
+  "years": null,
+  "place": "pentagon",
+  "place_text": "The Pentagon",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5734.0,
+      "to_s": 5738.0,
+      "teller": "jonathan-caplan",
+      "quote": "there's a Five Eyes caucus group as we know that's met at the Pentagon.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

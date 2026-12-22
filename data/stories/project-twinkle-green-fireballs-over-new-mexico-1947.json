@@ -73,6 +73,32 @@
         "place_text": "Los Alamos; Holloman Air Force Base",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2128.0,
+      "to_s": 2139.0,
+      "teller": "jesse-michels",
+      "quote": "In a follow-up memo from that May, meteorite expert Dr. Lincoln La Paz recommended [music] trying to collect physical material specimens from the objects.",
+      "kind": "host",
+      "cites": [
+        "lincoln-lapaz",
+        "edward-teller"
+      ],
+      "documents": [
+        "may-1949-follow-up-memo"
+      ],
+      "difference": "Adds a May 1949 follow-up memo in which LaPaz recommended trying to collect physical specimens from the objects.",
+      "link_reason": "Both are Project Twinkle, the investigation of the New Mexico green fireballs involving Lincoln LaPaz.",
+      "as_told": {
+        "title": "Project Twinkle and La Paz's call to collect specimens",
+        "years": {
+          "from": 1949,
+          "to": 1949
+        },
+        "place_text": "New Mexico",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [
@@ -83,7 +109,7 @@
     }
   ],
   "tags": [],
-  "score": 1.7,
+  "score": 2.2,
   "profile": {
     "independent_tellers": 2,
     "firsthand": 0,
@@ -94,7 +120,7 @@
     "researcher": 1,
     "host": 1,
     "documents": 0,
-    "credited_documents": 2,
+    "credited_documents": 3,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
@@ -105,10 +131,11 @@
     "episodes": [
       "1zRWi_r3HRM",
       "A2-y_HasHEw",
+      "NO-z5BaM61U",
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 0.85,
+  "attestation": 1.1,
   "tier": "well-attested",
   "plain": "From the late 1940s, bright green fireballs were seen streaking over New Mexico, and an official investigation called Project Twinkle was set up to study them. A researcher who goes by the name UAPGerb describes it on the show as an investigation run by the 'Z division' of Sandia, a government laboratory in New Mexico, and points to the project's own records. Michels tells it himself on two other episodes. He calls it 'an Air Force investigation' and says it was headed by Lincoln LaPaz, a meteor expert at the University of New Mexico, who began tracking the fireballs. In one telling Michels says the fireballs were 'showing up across American nuclear sites', naming Los Alamos and Holloman Air Force Base. In another he cites FBI documents on the fireballs. So the tellers differ on whose project it was, Sandia's or the Air Force's, but they agree on LaPaz and the green lights. They tell it because, if true, something unexplained kept turning up over the country's most sensitive nuclear sites."
 }

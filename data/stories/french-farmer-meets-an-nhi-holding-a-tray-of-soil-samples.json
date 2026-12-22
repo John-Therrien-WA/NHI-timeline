@@ -20,19 +20,40 @@
         "jacques-vallee"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5468.0,
+      "to_s": 5487.0,
+      "teller": "jonathan-caplan",
+      "quote": "the French farmer Maurice Mass, who found a sphere in his fields, and they were picking his lavender shoots. And he had an encounter with those beings.",
+      "kind": "researcher",
+      "cites": [
+        "maurice-masse",
+        "jacques-vallee"
+      ],
+      "documents": [],
+      "difference": "Names Maurice Masse and Valensole, describes a sphere and beings picking his lavender shoots rather than one holding a tray of soil samples, and calls the encounter telepathic.",
+      "link_reason": "Both tell of a French farmer, credited through Vallée, who came upon a landed craft in his field with a being there gathering samples, which is the Valensole case of Maurice Masse.",
+      "as_told": {
+        "title": "Valensole landing and Maurice Masse's telepathic encounter",
+        "years": null,
+        "place_text": "Valensole, France",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.2,
+  "score": 1.7,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 1,
     "secondhand": 0,
-    "researcher": 0,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
@@ -40,13 +61,15 @@
     "contradicted": false,
     "strongest_kind": "journalist",
     "tellers": [
+      "jonathan-caplan",
       "michael-shellenberger"
     ],
     "episodes": [
-      "DPmO-2E7Ayg"
+      "DPmO-2E7Ayg",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.6,
-  "tier": "told-once",
+  "attestation": 0.85,
+  "tier": "told-by-several",
   "plain": "In France, a trusted and respected farmer is said to have found a spaceship on his land, walked up to it, and met an NHI, short for non-human intelligence, a being that is not human, holding a tray full of soil samples. The journalist Michael Shellenberger tells Michels this as a case from the UFO researcher Jacques Vallée, and says the being was there only \"supposedly\". If true, it would suggest the visitors were out here collecting samples of the Earth."
 }

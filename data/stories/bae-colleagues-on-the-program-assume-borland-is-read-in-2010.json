@@ -21,6 +21,26 @@
       "kind": "firsthand",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5547.0,
+      "to_s": 5560.0,
+      "teller": "jesse-michels",
+      "quote": "Dylan Borland, for example, worked at BAE and he said that I don't know if it was like water cooler or hallway conversation, but he bumped into a bunch of colleagues who were working directly on UFO reverse engineering.",
+      "kind": "host",
+      "cites": [
+        "dylan-borland"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both are Dylan Borland's account of encountering BAE colleagues who were working directly on the UFO reverse-engineering program.",
+      "as_told": {
+        "title": "Dylan Borland hears of UFO reverse engineering at BAE",
+        "years": null,
+        "place_text": "BAE",
+        "story_kind": "reverse-engineering"
+      }
     }
   ],
   "related": [
@@ -63,17 +83,21 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
       "dylan-borland"
     ],
     "episodes": [
-      "K4gYHs84BIc"
+      "K4gYHs84BIc",
+      "M6tnYsvAD8g"
     ]
   },
   "attestation": 1.0,
   "tier": "told-once",
-  "plain": "A man named Dylan Borland says that sometime in the 2010s, colleagues at the defense company BAE Systems heard him talking about \"the triangle\" and assumed he had been \"read in\", meaning formally given access to a secret programme, because they were in it themselves. Borland tells Michels this from his own experience and says it is how \"this whole thing\" began for him."
+  "plain": "A man named Dylan Borland says that sometime in the 2010s, colleagues at the defense company BAE Systems heard him talking about \"the triangle\" and assumed he had been \"read in\", meaning formally given access to a secret programme, because they were in it themselves. Borland tells Michels this from his own experience and says it is how \"this whole thing\" began for him.",
+  "aliases": [
+    "dylan-borland-hears-of-ufo-reverse-engineering-at-bae"
+  ]
 }

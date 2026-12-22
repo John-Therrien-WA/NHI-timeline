@@ -82,6 +82,29 @@
       "kind": "researcher",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 1227.0,
+      "to_s": 1237.0,
+      "teller": "jesse-michels",
+      "quote": "he claimed that it was his like contact with non-human intelligence and these protocols he engages with daily that allowed him to download",
+      "kind": "secondhand",
+      "cites": [
+        "tim-taylor",
+        "chris-bledsoe",
+        "whitley-strieber",
+        "charles-hall"
+      ],
+      "documents": [],
+      "difference": "Specifies biotech IP and says the protocols are practised daily.",
+      "link_reason": "Both say Timothy Taylor attributes his inventions and business ideas to downloads from non-human intelligence, obtained through his protocols.",
+      "as_told": {
+        "title": "Tim Taylor's downloaded biotech IP",
+        "years": null,
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -108,6 +131,7 @@
     "episodes": [
       "QgxjtDS2sIQ",
       "nTiFs8LudUo",
+      "wE_hmeP-Q30",
       "zjpvfDFc4fg"
     ]
   },

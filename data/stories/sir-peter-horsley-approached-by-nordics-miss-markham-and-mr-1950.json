@@ -25,33 +25,58 @@
       "documents": [
         "closer-encounters"
       ]
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 500.0,
+      "to_s": 513.0,
+      "teller": "jonathan-caplan",
+      "quote": "And when he got there, he found\na man in a rather dimly lit room\nwho was introduced as Mr. Janus,\nwho then proceeded to ask him about\nPrince Philip,",
+      "kind": "secondhand",
+      "cites": [
+        "sir-peter-horsley",
+        "mrs-markham"
+      ],
+      "documents": [
+        "sounds-from-another-room"
+      ],
+      "difference": "Places the meeting in a dimly lit room in Chelsea, says Janus asked about Prince Philip and read minds, cites Sounds from Another Room, and does not call them Nordics.",
+      "link_reason": "Both tell of Sir Peter Horsley's meeting with the mysterious Mr. Janus, arranged through Mrs. or Miss Markham.",
+      "as_told": {
+        "title": "Sir Peter Horsley meets the mind-reading Mr. Janus",
+        "years": null,
+        "place_text": "Chelsea, London",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 2.5,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 1,
     "host": 0,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "secondhand",
     "tellers": [
-      "jason-jorjani"
+      "jason-jorjani",
+      "jonathan-caplan"
     ],
     "episodes": [
-      "EzPmG_7WhXc"
+      "EzPmG_7WhXc",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-once",
+  "attestation": 1.25,
+  "tier": "well-attested",
   "plain": "In the 1950s the British officer Sir Peter Horsley was approached by Nordics, human-looking beings with fair features described in UFO stories, and invited to a \"fireside chat\" with a Miss Markham and a Mr. Janus. The philosopher Jason Jorjani tells Michels this as something he has read, crediting a book called Closer Encounters. If true, it would mean a senior British figure believed he had met visitors posing as ordinary people."
 }

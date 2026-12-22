@@ -1,0 +1,51 @@
+{
+  "id": "seeing-444-everywhere-the-day-before-the-interview",
+  "title": "Seeing 444 everywhere the day before the interview",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Unstated",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 5652.0,
+      "to_s": 5659.0,
+      "teller": "tara-swart",
+      "quote": "you were just saying that you had got back from a mini vacation and you'd been seeing the numbers 444 everywhere.",
+      "kind": "secondhand",
+      "cites": [
+        "jesse-michels"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

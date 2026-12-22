@@ -1,0 +1,54 @@
+{
+  "id": "einstein-s-praise-in-oliver-reiser-s-obituary",
+  "title": "Einstein's praise in Oliver Reiser's obituary",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "unspecified",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 5171.0,
+      "to_s": 5179.0,
+      "teller": "greg-malatzi",
+      "quote": "in Reiser's obituary,\nthere's like a quote from Einstein that\nsays like he was ahead of his time or\nsomething like that.",
+      "kind": "researcher",
+      "cites": [
+        "albert-einstein",
+        "oliver-reiser"
+      ],
+      "documents": [
+        "oliver-reiser-s-obituary"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

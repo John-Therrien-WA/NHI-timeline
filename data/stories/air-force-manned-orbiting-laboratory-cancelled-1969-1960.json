@@ -21,6 +21,48 @@
       "kind": "host",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6714.0,
+      "to_s": 6726.0,
+      "teller": "jesse-michels",
+      "quote": "there was something called the Manned Orbital Lab program at Vandenberg, which was side by side with the Apollo program, where the Air Force was literally it was a secret space program.",
+      "kind": "host",
+      "cites": [],
+      "documents": [],
+      "difference": "Calls it outright a secret space program and does not mention the 1969 cancellation in the quote.",
+      "link_reason": "Both are the Air Force Manned Orbiting Laboratory at Vandenberg as a military space program alongside Apollo.",
+      "as_told": {
+        "title": "Manned Orbiting Laboratory secret space program",
+        "years": {
+          "from": 1960,
+          "to": 1969
+        },
+        "place_text": "Vandenberg",
+        "story_kind": "program"
+      }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 1362.0,
+      "to_s": 1374.0,
+      "teller": "jesse-michels",
+      "quote": "it was called the Manned Orbiting Lab, MOL, which was a parallel space program to the Apollo mission, and it was out of Vandenberg.",
+      "kind": "host",
+      "cites": [],
+      "documents": [],
+      "difference": "Presents it as an NRO program and calls it a parallel space program.",
+      "link_reason": "Both describe the Manned Orbiting Laboratory, a military space program running alongside Apollo and tied to Vandenberg.",
+      "as_told": {
+        "title": "NRO's Manned Orbiting Lab",
+        "years": {
+          "from": 1967,
+          "to": 1969
+        },
+        "place_text": "Vandenberg",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
@@ -44,7 +86,9 @@
       "jesse-michels"
     ],
     "episodes": [
-      "2ttdlCa5ZCI"
+      "2ttdlCa5ZCI",
+      "M6tnYsvAD8g",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 0.1,

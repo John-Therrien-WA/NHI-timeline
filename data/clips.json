@@ -588,10 +588,28 @@
           "words": 33
         },
         {
+          "episode": "-XdvIrexF08",
+          "from_s": 238.0,
+          "to_s": 245.0,
+          "words": 16
+        },
+        {
           "episode": "OZ_oCpKYQJ0",
           "from_s": 1283.0,
           "to_s": 1378.0,
           "words": 256
+        },
+        {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 1556.0,
+          "to_s": 1651.0,
+          "words": 256
+        },
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 1761.0,
+          "to_s": 1853.0,
+          "words": 253
         },
         {
           "episode": "lcaY-rd9Dhc",
@@ -623,7 +641,38 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "This is the host's Dose sponsor read. The wording differs between episodes ('makes you healthier' vs 'helps you feel your best'), and occurrences 1–5 are overlapping windows of the same ad in one episode. It is an ad read, not a clip of anyone.",
+      "reason": "Every occurrence is the host's sponsor read for Dose, inserted as an ad break ('one of today's sponsors', 'back to today's episode') with varying wording between episodes.",
+      "model": "opus"
+    },
+    {
+      "id": "-XdvIrexF08-2563",
+      "text": "deal when you use code jesse at irestore com that's jesse j e s s e at irestore com please support our show and tell them we sent you because",
+      "occurrences": [
+        {
+          "episode": "-XdvIrexF08",
+          "from_s": 2563.0,
+          "to_s": 2579.0,
+          "words": 30
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 3177.0,
+          "to_s": 3192.0,
+          "words": 30
+        },
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 3297.0,
+          "to_s": 3308.0,
+          "words": 25
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "Every occurrence is the end of the host's iRestore face mask sponsor read, inserted between two halves of an unrelated conversation.",
       "model": "opus"
     },
     {
@@ -659,6 +708,12 @@
           "from_s": 3456.0,
           "to_s": 3526.0,
           "words": 162
+        },
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 1706.0,
+          "to_s": 1762.0,
+          "words": 138
         }
       ],
       "verdict": "not-a-clip",
@@ -666,7 +721,7 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "This is the host's Quo sponsor read. Several versions appear: some mention Thomas Townsend Brown, others the G2 reviews. Each one is placed as an ad break in its own episode.",
+      "reason": "Every occurrence is the host's sponsor read for Quo ('today's episode is brought to you by Quo'), an ad break unrelated to the conversation around it.",
       "model": "opus"
     },
     {
@@ -826,6 +881,34 @@
       "model": "opus"
     },
     {
+      "id": "09KP8XVf5nY-12553",
+      "text": "personal secretary she will expect it she will tell them to give her the envelope if it comes you deliver it yourself they let you in the door you hand over the envelope that's it that's it",
+      "occurrences": [
+        {
+          "episode": "09KP8XVf5nY",
+          "from_s": 12553.0,
+          "to_s": 12569.0,
+          "words": 37
+        },
+        {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 2238.0,
+          "to_s": 2252.0,
+          "words": 38
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "harold-malmgren",
+      "speaker_name": "Harold Malmgren",
+      "also_heard": [],
+      "origin": {
+        "episode": "09KP8XVf5nY",
+        "from_s": 12553.0
+      },
+      "reason": "In occurrence 1 Malmgren tells the envelope story in a running account that leads into the passage and continues after it; in occurrence 2 the host narrates Malmgren's secret mission to Tokyo, a >> opens the passage and a >> returns to the narration.",
+      "model": "opus"
+    },
+    {
       "id": "09KP8XVf5nY-13263",
       "text": "the first friday i came to the office so i said why am i here i asked for it and i said well who had a record i said the day that you met the president of mit that day your name went in all the important books of talent keeps that that that who keeps cia wow they not only",
       "occurrences": [
@@ -940,6 +1023,36 @@
       "also_heard": [],
       "origin": null,
       "reason": "This continues the same scripted narration as group 2, read separately in each episode, and the two continue differently afterwards (the Atlas test vs Ruppelt's 63 incidents).",
+      "model": "opus"
+    },
+    {
+      "id": "09KP8XVf5nY-382",
+      "text": "do you think that ufos played any sort of part in jfk's death do i think so yes i think it was probably the number one issue",
+      "occurrences": [
+        {
+          "episode": "09KP8XVf5nY",
+          "from_s": 382.0,
+          "to_s": 397.0,
+          "words": 27
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 1974.0,
+          "to_s": 1986.0,
+          "words": 27
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "harold-malmgren",
+      "speaker_name": "Harold Malmgren",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "09KP8XVf5nY",
+        "from_s": 382.0
+      },
+      "reason": "Occurrence 2 introduces the exchange with the host saying Malmgren thinks UFOs were the number one issue around JFK's assassination, then returns to a different conversation; occurrence 1 is the Malmgren interview episode itself, where the exchange is previewed in the introduction.",
       "model": "opus"
     },
     {
@@ -1070,6 +1183,12 @@
           "words": 38
         },
         {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2719.0,
+          "to_s": 2740.0,
+          "words": 37
+        },
+        {
           "episode": "TNtlzEnl8rA",
           "from_s": 1586.0,
           "to_s": 1614.0,
@@ -1110,7 +1229,7 @@
         "episode": "09KP8XVf5nY",
         "from_s": 4392.0
       },
-      "reason": "In the Malmgren interview (#1), this is Malmgren's own story about Geist's desk, with Jesse asking follow-up questions. In the other episodes it comes right after the host summarises the Malmgren story ('He said...'), often with >> marks, so it is being replayed.",
+      "reason": "In occurrence 1 the passage follows Malmgren's account of meeting Lawrence Geese and the host goes on asking what the material felt like; in the other occurrences the host introduces Malmgren's story of holding UFO pieces and the exchange is cut in before another conversation or narration resumes.",
       "model": "opus"
     },
     {
@@ -1128,19 +1247,23 @@
           "from_s": 4816.0,
           "to_s": 4831.0,
           "words": 35
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2759.0,
+          "to_s": 2770.0,
+          "words": 34
         }
       ],
       "verdict": "clip",
       "speaker": "kirk-mcconnell",
       "speaker_name": "Kurt McConnell",
-      "also_heard": [
-        "jesse-michels"
-      ],
+      "also_heard": [],
       "origin": {
         "episode": "KGD1nuM4MR8",
         "from_s": 4816.0
       },
-      "reason": "In the McConnell interview (#2), McConnell says this while discussing the test video, and the conversation carries on. In the Malmgren episode (#1), Jesse's narration introduces it: 'He also told this to Senate intelligence staffer Kirk McConnell, who I interviewed.'",
+      "reason": "In occurrence 2 McConnell is discussing the Bluegill test video with the host and carries on after the passage about the declassified video and ship logs. In occurrence 1 the host introduces it with 'Kirk McConnell, who I interviewed', and in occurrence 3 it is set between >> marks inside the host's narration.",
       "model": "opus"
     },
     {
@@ -1314,6 +1437,12 @@
           "words": 50
         },
         {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 5058.0,
+          "to_s": 5075.0,
+          "words": 49
+        },
+        {
           "episode": "RTEWLSTyUic",
           "from_s": 3415.0,
           "to_s": 3433.0,
@@ -1331,7 +1460,7 @@
       "speaker_name": "John Warner IV",
       "also_heard": [],
       "origin": "outside",
-      "reason": "Every occurrence introduces it as John Warner IV's story ('this is what he told his grandson'), with a >> mark in the Jorjani episode. The recording is his own telling, from outside these episodes.",
+      "reason": "In every occurrence the host or guest is retelling John Warner IV's story about Paul Mellon when a first-person voice says 'my grandfather said', often introduced ('this is what he told his grandson') or set off by >>, and the conversation then resumes without him. None of the episodes is an interview with Warner, so the recording comes from elsewhere.",
       "model": "opus"
     },
     {
@@ -1959,6 +2088,33 @@
       "model": "opus"
     },
     {
+      "id": "1F7DHbSbgbQ-2458",
+      "text": "what supposedly happened to those living reptilians from the crash uh uh deceased they were killed they were killed so we killed them yeah",
+      "occurrences": [
+        {
+          "episode": "1F7DHbSbgbQ",
+          "from_s": 2458.0,
+          "to_s": 2469.0,
+          "words": 24
+        },
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 6550.0,
+          "to_s": 6561.0,
+          "words": 23
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "david-grusch",
+      "speaker_name": "David Grusch",
+      "also_heard": [
+        "joe-rogan"
+      ],
+      "origin": "outside",
+      "reason": "Occurrence 2 introduces it as David Grusch's appearance on Joe Rogan's podcast, where he talked about reptilians being shot, and the exchange follows directly. In occurrence 1 it interrupts Herrington's talk about Grusch, which resumes afterwards, so both replay the Rogan interview.",
+      "model": "opus"
+    },
+    {
       "id": "1F7DHbSbgbQ-2963",
       "text": "we talk about the mind like it's separate from the body but it's not your body is this insanely intricate system of interconnected processes and your ability to think clearly is downstream of that system that biological system your god given body actually working one of the most overlooked inputs of your body's ability to create energy is creatine it shows up naturally in meat and fish our bodies ",
       "occurrences": [
@@ -1987,10 +2143,16 @@
           "words": 176
         },
         {
+          "episode": "jMJDFndJAwc",
+          "from_s": 3153.0,
+          "to_s": 3248.0,
+          "words": 247
+        },
+        {
           "episode": "kccrkCGGzX4",
           "from_s": 3411.0,
-          "to_s": 3516.0,
-          "words": 286
+          "to_s": 3519.0,
+          "words": 293
         },
         {
           "episode": "yGtVzBbUvx4",
@@ -2010,7 +2172,7 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "This is a Qualia sponsor read by the host. The wording changes between episodes (some have the 'deeply thoughtful company' lines and some don't, and the URL changes), so it is the same script read again, not one recording of a conversation replayed.",
+      "reason": "The passage is the host's sponsor read for Qualia products (Creatine Plus or Stem Cell), inserted as an advertisement in each episode and not a clip of someone's account.",
       "model": "opus"
     },
     {
@@ -2080,10 +2242,16 @@
           "words": 20
         },
         {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2491.0,
+          "to_s": 2499.0,
+          "words": 24
+        },
+        {
           "episode": "d9tdJ2SkBKQ",
           "from_s": 1285.0,
           "to_s": 1293.0,
-          "words": 20
+          "words": 24
         }
       ],
       "verdict": "clip",
@@ -2094,7 +2262,7 @@
         "episode": "d9tdJ2SkBKQ",
         "from_s": 1285.0
       },
-      "reason": "The question is put to Bob Lazar ('his relationship with you'), and in occurrence 2 Lazar answers 'Yeah, yeah. Of course'. In occurrence 1 a '>>' opens it in the middle of the Herrington interview, where 'with you' makes no sense, so it was cut in from the Lazar conversation.",
+      "reason": "The host puts this question to Bob Lazar ('your relationship with you'), and in occurrence 3 it sits in their running conversation about Teller, with Lazar answering and the talk continuing. In occurrence 1 'you' does not fit Herrington and >> marks set it off, and in occurrence 2 it is part of a Lazar excerpt inside the narration.",
       "model": "opus"
     },
     {
@@ -2108,20 +2276,32 @@
           "words": 18
         },
         {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 2279.0,
+          "to_s": 2286.0,
+          "words": 20
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2513.0,
+          "to_s": 2521.0,
+          "words": 21
+        },
+        {
           "episode": "d9tdJ2SkBKQ",
           "from_s": 1322.0,
           "to_s": 1332.0,
-          "words": 18
+          "words": 21
         }
       ],
       "verdict": "clip",
       "speaker": "edward-teller",
       "speaker_name": "Edward Teller",
       "also_heard": [
-        "unidentified-clip-speaker"
+        "unnamed-interviewer"
       ],
       "origin": "outside",
-      "reason": "This is archival footage of Edward Teller being questioned by an interviewer (Lazar later describes him as one of Teller's students). The Lazar episode plays it as a video, and the Herrington episode replays it, so neither episode is where it was recorded.",
+      "reason": "This is the archival video of Edward Teller being questioned on camera about Bob Lazar and answering 'I will sit silently'. The host describes that video just before it in occurrences 1, 3 and 4, and in occurrence 2 it is cut in between >> marks after a mention of Teller and Lazar, so every occurrence replays outside footage.",
       "model": "opus"
     },
     {
@@ -2259,15 +2439,21 @@
         },
         {
           "episode": "1zRWi_r3HRM",
-          "from_s": 782.0,
+          "from_s": 779.0,
           "to_s": 810.0,
-          "words": 64
+          "words": 70
         },
         {
           "episode": "8Rr_nE65KkI",
           "from_s": 3780.0,
           "to_s": 3792.0,
           "words": 27
+        },
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 2900.0,
+          "to_s": 2912.0,
+          "words": 28
         },
         {
           "episode": "mOWwdIuyaQA",
@@ -2284,9 +2470,9 @@
       ],
       "origin": {
         "episode": "1zRWi_r3HRM",
-        "from_s": 782.0
+        "from_s": 779.0
       },
-      "reason": "In 1zRWi_r3HRM at 13:02 Villarroel is mid-explanation of solar reflections and carries on about plate defects afterwards. Occurrence 2 is that episode's cold open, and the other episodes play it after the host describes her work.",
+      "reason": "In occurrence 3 the passage sits inside the running interview about the Earth's shadow deficit, with Villarroel explaining the flashes, Michels reacting ('Wow', 'Like mirrors') and both carrying on afterwards. Occurrence 2 is the cold-open teaser of the same episode, and in 1, 4, 5 and 6 the passage is cut in with >> marks after someone describes her work to a different guest.",
       "model": "opus"
     },
     {
@@ -2875,41 +3061,13 @@
     },
     {
       "id": "1f16VvXaSSE-4324",
-      "text": "from my point of view when i got involved the cia came to my office",
+      "text": "from my point of view when i got involved the cia came to my office and then they showed me mris of some of these people and most of those people had interactions with ufos and these were department of defense and intelligence people so supposedly and reasonably credible individuals so in looking at the mris of some of these people we noticed a area of the brain that seemed to be disturbed let's s",
       "occurrences": [
         {
           "episode": "1f16VvXaSSE",
           "from_s": 4324.0,
-          "to_s": 4330.0,
-          "words": 15
-        },
-        {
-          "episode": "dzTZbSNsKV8",
-          "from_s": 309.0,
-          "to_s": 315.0,
-          "words": 15
-        }
-      ],
-      "verdict": "clip",
-      "speaker": "gary-nolan",
-      "speaker_name": "Garry Nolan",
-      "also_heard": [],
-      "origin": {
-        "episode": "dzTZbSNsKV8",
-        "from_s": 309.0
-      },
-      "reason": "In the Nolan interview the line answers Jesse's 'why aren't we there yet' and Nolan goes on about the CIA visit and the invisible college. In the Elizondo documentary it breaks into the John Mack discussion and is followed by narration about Nolan.",
-      "model": "opus"
-    },
-    {
-      "id": "1f16VvXaSSE-4327",
-      "text": "and then they showed me mris of some of these people and most of those people had interactions with ufos and these were department of defense and intelligence people so supposedly and reasonably credible individuals so in looking at the mris of some of these people we noticed a area of the brain that seemed to be disturbed let's say or different in many of these individuals",
-      "occurrences": [
-        {
-          "episode": "1f16VvXaSSE",
-          "from_s": 4327.0,
           "to_s": 4355.0,
-          "words": 67
+          "words": 82
         },
         {
           "episode": "7W7iOt57fOo",
@@ -2931,9 +3089,21 @@
         },
         {
           "episode": "dzTZbSNsKV8",
+          "from_s": 309.0,
+          "to_s": 315.0,
+          "words": 15
+        },
+        {
+          "episode": "dzTZbSNsKV8",
           "from_s": 342.0,
           "to_s": 376.0,
           "words": 97
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 1644.0,
+          "to_s": 1656.0,
+          "words": 31
         }
       ],
       "verdict": "clip",
@@ -2944,7 +3114,7 @@
         "episode": "dzTZbSNsKV8",
         "from_s": 342.0
       },
-      "reason": "In occurrence 5 Nolan tells the story in his own interview, and Jesse follows up with a question about it. Occurrence 3 introduces Nolan in narration ('I give you Gary Nolan'), and occurrences 1, 2 and 4 drop his words into other conversations in the middle of a discussion.",
+      "reason": "In occurrences 5 and 6 (the same Nolan episode) Nolan tells the CIA/MRI story continuously and goes on to intuition and family members, with Michels asking follow-ups. In the other episodes the words are dropped in after the host or guest mentions Nolan or the caudate and putamen, and the surrounding conversation then resumes with other people.",
       "model": "opus"
     },
     {
@@ -3410,19 +3580,19 @@
     },
     {
       "id": "1sxmSMzqnmA-2140",
-      "text": "take a moment to thank one of today's sponsors ziotics i've been using their pre alcohol product for years and when the opportunity came up to work with them i jumped at it because it's one of the few things i actually drink before a night out with friends when it's time to celebrate a special event and that little decision i make before i go out changes everything ziotics pre alcohol probiotic dr",
+      "text": "moment to thank one of today's sponsors ziotics i've been using their pre alcohol product for years and when the opportunity came up to work with them i jumped at it because it's one of the few things i actually drink before a night out with friends when it's time to celebrate a special event and that little decision i make before i go out changes everything ziotics pre alcohol probiotic drink is ",
       "occurrences": [
         {
           "episode": "1sxmSMzqnmA",
           "from_s": 2140.0,
           "to_s": 2178.0,
-          "words": 96
+          "words": 94
         },
         {
           "episode": "2-GeTxXi670",
-          "from_s": 818.0,
+          "from_s": 819.0,
           "to_s": 842.0,
-          "words": 69
+          "words": 59
         },
         {
           "episode": "2-GeTxXi670",
@@ -3434,25 +3604,25 @@
           "episode": "BSXdnsyCqxw",
           "from_s": 4989.0,
           "to_s": 5007.0,
-          "words": 37
+          "words": 35
         },
         {
           "episode": "K4gYHs84BIc",
           "from_s": 5450.0,
           "to_s": 5488.0,
-          "words": 96
+          "words": 94
         },
         {
           "episode": "uVVqFg2v7ro",
           "from_s": 5547.0,
           "to_s": 5566.0,
-          "words": 37
+          "words": 35
         },
         {
           "episode": "yJUBSuPh1pM",
           "from_s": 3698.0,
           "to_s": 3717.0,
-          "words": 37
+          "words": 35
         }
       ],
       "verdict": "not-a-clip",
@@ -3460,7 +3630,7 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "This is the host's ZBiotics sponsor read, dropped into the middle of the interviews; afterwards the host repeats the question he had asked. It is a stock ad read.",
+      "reason": "This is the host's ZBiotics sponsor read ('I want to take a moment to thank one of today's sponsors'), inserted as an ad break in each episode, not a clip of another person's account.",
       "model": "opus"
     },
     {
@@ -3481,27 +3651,39 @@
         },
         {
           "episode": "2-GeTxXi670",
-          "from_s": 893.0,
+          "from_s": 887.0,
           "to_s": 919.0,
-          "words": 57
+          "words": 63
+        },
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 2037.0,
+          "to_s": 2067.0,
+          "words": 77
         },
         {
           "episode": "BSXdnsyCqxw",
           "from_s": 5012.0,
-          "to_s": 5067.0,
-          "words": 127
+          "to_s": 5058.0,
+          "words": 107
         },
         {
           "episode": "K4gYHs84BIc",
           "from_s": 5493.0,
-          "to_s": 5552.0,
-          "words": 145
+          "to_s": 5543.0,
+          "words": 125
         },
         {
-          "episode": "Qe8br8yYEDM",
-          "from_s": 2613.0,
-          "to_s": 2623.0,
-          "words": 17
+          "episode": "M6tnYsvAD8g",
+          "from_s": 1729.0,
+          "to_s": 1737.0,
+          "words": 16
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 1747.0,
+          "to_s": 1774.0,
+          "words": 62
         },
         {
           "episode": "QkuDvTFN7ms",
@@ -3528,6 +3710,12 @@
           "words": 186
         },
         {
+          "episode": "WRNngby7hk8",
+          "from_s": 1892.0,
+          "to_s": 1919.0,
+          "words": 60
+        },
+        {
           "episode": "uVVqFg2v7ro",
           "from_s": 5571.0,
           "to_s": 5706.0,
@@ -3536,8 +3724,14 @@
         {
           "episode": "yJUBSuPh1pM",
           "from_s": 3722.0,
+          "to_s": 3753.0,
+          "words": 77
+        },
+        {
+          "episode": "yJUBSuPh1pM",
+          "from_s": 3753.0,
           "to_s": 3858.0,
-          "words": 313
+          "words": 229
         }
       ],
       "verdict": "not-a-clip",
@@ -3545,7 +3739,7 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "These are the host's ZBiotics and Perfect Jean sponsor reads, cut into each episode, with the conversation picking up again afterwards. They are sponsor reads, not clips of another speaker.",
+      "reason": "These are the host's sponsor reads for ZBiotics and The Perfect Jean, with discount codes, inserted as ad breaks between parts of unrelated conversations.",
       "model": "opus"
     },
     {
@@ -3706,12 +3900,6 @@
           "words": 269
         },
         {
-          "episode": "K4gYHs84BIc",
-          "from_s": 5590.0,
-          "to_s": 5597.0,
-          "words": 15
-        },
-        {
           "episode": "NvQXmtcwHA8",
           "from_s": 2737.0,
           "to_s": 2817.0,
@@ -3726,8 +3914,8 @@
         {
           "episode": "QkuDvTFN7ms",
           "from_s": 2320.0,
-          "to_s": 2343.0,
-          "words": 51
+          "to_s": 2332.0,
+          "words": 30
         },
         {
           "episode": "UkKwa4jU0fc",
@@ -3738,8 +3926,8 @@
         {
           "episode": "h6zMVkncTsE",
           "from_s": 7548.0,
-          "to_s": 7563.0,
-          "words": 36
+          "to_s": 7560.0,
+          "words": 30
         },
         {
           "episode": "kccrkCGGzX4",
@@ -3765,7 +3953,7 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "These are the host's sponsor reads (Chubbies, iRestore, AG1), inserted into many episodes. They are ads, not a clip of anyone's account.",
+      "reason": "These are the host's sponsor reads for Chubbies, AG1 and iRestore, with promo codes, inserted as ad breaks in each episode.",
       "model": "opus"
     },
     {
@@ -4452,38 +4640,50 @@
         {
           "episode": "2-GeTxXi670",
           "from_s": 3440.0,
-          "to_s": 3559.0,
-          "words": 312
+          "to_s": 3538.0,
+          "words": 255
         },
         {
           "episode": "6bqaHVSlVeU",
           "from_s": 1813.0,
-          "to_s": 1930.0,
-          "words": 314
+          "to_s": 1912.0,
+          "words": 257
         },
         {
-          "episode": "ATJwqp5twAg",
-          "from_s": 3874.0,
-          "to_s": 3945.0,
-          "words": 183
+          "episode": "NO-z5BaM61U",
+          "from_s": 2290.0,
+          "to_s": 2388.0,
+          "words": 251
         },
         {
-          "episode": "bM18PJY6_Zc",
-          "from_s": 931.0,
-          "to_s": 1001.0,
-          "words": 183
+          "episode": "OOr98r51Sj0",
+          "from_s": 1989.0,
+          "to_s": 2003.0,
+          "words": 30
+        },
+        {
+          "episode": "ScE9FaDy-mE",
+          "from_s": 1710.0,
+          "to_s": 1746.0,
+          "words": 92
         },
         {
           "episode": "lcaY-rd9Dhc",
           "from_s": 7467.0,
-          "to_s": 7586.0,
-          "words": 314
+          "to_s": 7566.0,
+          "words": 257
         },
         {
           "episode": "uYyXpx7ADJQ",
-          "from_s": 5845.0,
-          "to_s": 5966.0,
-          "words": 314
+          "from_s": 5801.0,
+          "to_s": 5946.0,
+          "words": 373
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 3213.0,
+          "to_s": 3309.0,
+          "words": 247
         }
       ],
       "verdict": "not-a-clip",
@@ -4491,7 +4691,56 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "This is the host's Superpower sponsor read, inserted into several episodes in mid-conversation. It is ad copy, not a clip of an interview.",
+      "reason": "These are the host's sponsor reads for Superpower and Plaud, with promo codes, inserted as ad breaks in each episode.",
+      "model": "opus"
+    },
+    {
+      "id": "2-GeTxXi670-3551",
+      "text": "ask you how you heard about them so please make sure to mention american alchemy to support the show",
+      "occurrences": [
+        {
+          "episode": "2-GeTxXi670",
+          "from_s": 3551.0,
+          "to_s": 3559.0,
+          "words": 19
+        },
+        {
+          "episode": "6bqaHVSlVeU",
+          "from_s": 1924.0,
+          "to_s": 1930.0,
+          "words": 19
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2405.0,
+          "to_s": 2412.0,
+          "words": 19
+        },
+        {
+          "episode": "lcaY-rd9Dhc",
+          "from_s": 7579.0,
+          "to_s": 7586.0,
+          "words": 19
+        },
+        {
+          "episode": "uYyXpx7ADJQ",
+          "from_s": 5959.0,
+          "to_s": 5966.0,
+          "words": 19
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 3326.0,
+          "to_s": 3333.0,
+          "words": 19
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "In all six occurrences the words close the same Superpower sponsor read by the host, unrelated to the conversation around it; it is a sponsor read, not a clip of another person.",
       "model": "opus"
     },
     {
@@ -5516,19 +5765,19 @@
       "model": "opus"
     },
     {
-      "id": "2ttdlCa5ZCI-1614",
-      "text": "i said is this a ufo and he's smiling at me and he says i can't tell you that",
+      "id": "2ttdlCa5ZCI-1587",
+      "text": "and then he's grinning and he says uh dots on the emulsion don't leave round shadows on the ground",
       "occurrences": [
         {
           "episode": "2ttdlCa5ZCI",
-          "from_s": 1614.0,
-          "to_s": 1623.0,
+          "from_s": 1587.0,
+          "to_s": 1595.0,
           "words": 19
         },
         {
-          "episode": "8Rr_nE65KkI",
-          "from_s": 6425.0,
-          "to_s": 6432.0,
+          "episode": "NO-z5BaM61U",
+          "from_s": 1291.0,
+          "to_s": 1299.0,
           "words": 19
         }
       ],
@@ -5537,18 +5786,67 @@
       "speaker_name": "Donna Hare",
       "also_heard": [],
       "origin": "outside",
-      "reason": "In both episodes this is a first-person account from the NASA employee who saw the photo. In occurrence 2 the host introduces Donna Hare and a >> opens the passage. In occurrence 1 it breaks into McKinnon retelling her story, and he picks up again afterwards ('Because they sell on the imagery'). Neither episode is her own interview.",
+      "reason": "In occurrence 1 a >> cuts from McKinnon's third-person retelling to a first-person account by the woman herself ('I looked at him and I was pretty startled'), and in occurrence 2 the host introduces Donna Hare before the same account plays. Both replay a Donna Hare recording from outside these episodes.",
       "model": "opus"
     },
     {
-      "id": "2ttdlCa5ZCI-1896",
-      "text": "the hemisphere comes into view and it's very blocky but it's kind of blue and white so i'm thinking it must be earth and then suddenly there's a big straight kind of silvery line and then it's coming down then that's i guess what they now call a tic tac but what we used to call cigar shaped object and this",
+      "id": "2ttdlCa5ZCI-1614",
+      "text": "i said is this a ufo and he's smiling at me and he says i can't tell you that so i said 'what are you going to do with this information and he said 'well we always have to airbrush them out before we sell them to the public",
       "occurrences": [
         {
           "episode": "2ttdlCa5ZCI",
-          "from_s": 1896.0,
+          "from_s": 1614.0,
+          "to_s": 1629.0,
+          "words": 49
+        },
+        {
+          "episode": "8Rr_nE65KkI",
+          "from_s": 6425.0,
+          "to_s": 6432.0,
+          "words": 19
+        },
+        {
+          "episode": "8Rr_nE65KkI",
+          "from_s": 6430.0,
+          "to_s": 6438.0,
+          "words": 19
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 1296.0,
+          "to_s": 1313.0,
+          "words": 50
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "donna-hare",
+      "speaker_name": "Donna Hare",
+      "also_heard": [],
+      "origin": "outside",
+      "reason": "Donna Hare's first-person account is inserted between >> marks in McKinnon's retelling (occurrence 1), after the host's description of her in the Shermer debate (occurrences 2 and 3), and after the narration naming her (occurrence 4). None of these is a conversation with her.",
+      "model": "opus"
+    },
+    {
+      "id": "2ttdlCa5ZCI-1877",
+      "text": "but it came on the screen like you know almost line by line i think a few lines at a time so it's coming in blocks and i'm looking and there's like blackness then there's like slowly a hemisphere started appearing i'm thinking that's a planet what the hell this could be what she said then the hemisphere comes into view and it's very blocky but it's kind of blue and white so i'm thinking it must be",
+      "occurrences": [
+        {
+          "episode": "2ttdlCa5ZCI",
+          "from_s": 1877.0,
           "to_s": 1917.0,
-          "words": 61
+          "words": 117
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 1337.0,
+          "to_s": 1356.0,
+          "words": 56
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 1356.0,
+          "to_s": 1378.0,
+          "words": 53
         },
         {
           "episode": "mOWwdIuyaQA",
@@ -5563,9 +5861,9 @@
       "also_heard": [],
       "origin": {
         "episode": "2ttdlCa5ZCI",
-        "from_s": 1896.0
+        "from_s": 1877.0
       },
-      "reason": "In occurrence 1, McKinnon tells the story without a break: the slow download and the hemisphere come before the passage, and the smooth hull and radar domes come after. In occurrence 2 the host sets up the McKinnon story, the passage opens with >>, and then the host carries on summarising.",
+      "reason": "In occurrence 1 McKinnon is describing his slow dialup connection and the low-colour image, and carries on after the passage about the smooth object and the mouse moving. In the other occurrences the host's narration about McKinnon leads into the passage at a >> and resumes at another >> after it.",
       "model": "opus"
     },
     {
@@ -5831,6 +6129,229 @@
         "from_s": 630.0
       },
       "reason": "In occurrence 1 McKinnon is telling his own story without a break, from his schooling to the Perl script. In occurrence 2 Jesse introduces 'do you know who Gary McKinnon is' to Shermer, a cut of McKinnon is played, and Jesse carries on narrating.",
+      "model": "opus"
+    },
+    {
+      "id": "4zd4LhS1WpM-1982",
+      "text": "moment to thank one of today's sponsors zbiotics zbiotics pre alcohol probiotic drink is the world's first genetically engineered probiotic it was genetically engineered by phd microbiologists to break down acetaldehyde what is that you may ask it's an unwanted substance that builds up in your body after you drink alcohol",
+      "occurrences": [
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 1982.0,
+          "to_s": 2006.0,
+          "words": 51
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 1687.0,
+          "to_s": 1708.0,
+          "words": 40
+        },
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 1853.0,
+          "to_s": 1877.0,
+          "words": 51
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "All three occurrences are the host's Zbiotics sponsor read, with wording that varies between episodes ('unwanted substance' versus 'unwanted byproduct of alcohol metabolism').",
+      "model": "opus"
+    },
+    {
+      "id": "4zd4LhS1WpM-2008",
+      "text": "on the special occasion that i have a drink i always make sure i have zbiotics the night before zbiotics metabolizes the acetaldehyde so your body doesn't have to so start your evening off with the smartest decision you can make have some pre alcohol with zbiotics",
+      "occurrences": [
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 2008.0,
+          "to_s": 2029.0,
+          "words": 47
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 1708.0,
+          "to_s": 1724.0,
+          "words": 41
+        },
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 1877.0,
+          "to_s": 1896.0,
+          "words": 47
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "All three occurrences are the continuation of the host's Zbiotics sponsor read, with small differences in the script from episode to episode.",
+      "model": "opus"
+    },
+    {
+      "id": "4zd4LhS1WpM-4508",
+      "text": "there were three things that look like seats we call them seats other humps large rectangular smooth objects in there there were three of those we know those to be the amplifiers",
+      "occurrences": [
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 4508.0,
+          "to_s": 4521.0,
+          "words": 32
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 3419.0,
+          "to_s": 3435.0,
+          "words": 33
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "bob-lazar",
+      "speaker_name": "Bob Lazar",
+      "also_heard": [],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 3419.0
+      },
+      "reason": "In occurrence 1 Aspin says 'three seats in this craft that Bob described' and a >> opens the passage, with another >> returning to Aspin after it. In occurrence 2 the passage sits inside Lazar's running description of the craft's interior, and he goes on about the amplifiers and why they called them seats.",
+      "model": "opus"
+    },
+    {
+      "id": "4zd4LhS1WpM-4610",
+      "text": "as you guys know i'm often doing shows that run three or four sometimes even five hours people see the finished conversation but what comes before it is weeks of reading and research sometimes i've flown halfway around the world for a single sit down and i want to show up at my best for my guests for me coffee just doesn't do the job too much caffeine and i'm buzzing through the first hour and cra",
+      "occurrences": [
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 4610.0,
+          "to_s": 4691.0,
+          "words": 226
+        },
+        {
+          "episode": "BSXdnsyCqxw",
+          "from_s": 2383.0,
+          "to_s": 2497.0,
+          "words": 333
+        },
+        {
+          "episode": "h6zMVkncTsE",
+          "from_s": 5684.0,
+          "to_s": 5790.0,
+          "words": 313
+        },
+        {
+          "episode": "h6zMVkncTsE",
+          "from_s": 5792.0,
+          "to_s": 5802.0,
+          "words": 18
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 3134.0,
+          "to_s": 3216.0,
+          "words": 227
+        },
+        {
+          "episode": "yGtVzBbUvx4",
+          "from_s": 2796.0,
+          "to_s": 2915.0,
+          "words": 340
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "This is the host's sponsor read for Neuro gum, inserted as an advertisement in each episode and in differing versions; it is not a clip of a person's account.",
+      "model": "opus"
+    },
+    {
+      "id": "4zd4LhS1WpM-5372",
+      "text": "among us yeah they could be among us you know whether they're hybrids or they're some other kind of of of really",
+      "occurrences": [
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 5372.0,
+          "to_s": 5386.0,
+          "words": 22
+        },
+        {
+          "episode": "rjUdn6FklAU",
+          "from_s": 5515.0,
+          "to_s": 5529.0,
+          "words": 22
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "robert-bigelow",
+      "speaker_name": "Robert Bigelow",
+      "also_heard": [],
+      "origin": "outside",
+      "reason": "In both episodes Michels has just said that Robert Bigelow is quoted in interviews saying aliens walk among us, then a >> opens the identical words with the same stumbles ('of of of'), and a >> follows as the studio conversation resumes ('So, I think you're in good company'). This points to the same outside Bigelow interview clip being inserted in both.",
+      "model": "opus"
+    },
+    {
+      "id": "4zd4LhS1WpM-8986",
+      "text": "i i just couldn't even fathom what she said and they were right over a church",
+      "occurrences": [
+        {
+          "episode": "4zd4LhS1WpM",
+          "from_s": 8986.0,
+          "to_s": 8992.0,
+          "words": 16
+        },
+        {
+          "episode": "73YBwFvcmF8",
+          "from_s": 8176.0,
+          "to_s": 8188.0,
+          "words": 34
+        },
+        {
+          "episode": "rjUdn6FklAU",
+          "from_s": 8770.0,
+          "to_s": 8783.0,
+          "words": 34
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "mario-woods",
+      "speaker_name": "Mario Woods",
+      "also_heard": [],
+      "origin": {
+        "episode": "73YBwFvcmF8",
+        "from_s": 8176.0
+      },
+      "reason": "In occurrence 2 Woods answers the host's question about what he saw in 1961 and carries on with the story of the three craft over the church. Occurrence 1 drops the lines in after Michels mentions Woods's childhood experience, and occurrence 3 splices the same wording into another person's talk about their mother before moving to a fresh retelling.",
+      "model": "opus"
+    },
+    {
+      "id": "51N8OxqZIWY-254",
+      "text": "i desperately want to know why jeffrey epstein knew so much about my work and i want to know why he was connected to my graduate program",
+      "occurrences": [
+        {
+          "episode": "51N8OxqZIWY",
+          "from_s": 254.0,
+          "to_s": 264.0,
+          "words": 27
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 6140.0,
+          "to_s": 6150.0,
+          "words": 27
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "eric-weinstein",
+      "speaker_name": "Eric Weinstein",
+      "also_heard": [],
+      "origin": "outside",
+      "reason": "In occurrence 2 the guest says Eric Weinstein has mentioned Epstein knowing about his research, and a >> opens Weinstein's words, after which the hosts discuss him in the third person. In occurrence 1 the same words are cut into the host's narrated introduction, with an unrelated interviewer's follow-up, so both replay an outside interview.",
       "model": "opus"
     },
     {
@@ -6446,6 +6967,34 @@
       "also_heard": [],
       "origin": null,
       "reason": "This is Jesse's Factor sponsor read, and it is inserted in the same form into many episodes. It is an ad, not a clip of another person's conversation.",
+      "model": "opus"
+    },
+    {
+      "id": "6bqaHVSlVeU-993",
+      "text": "this model does predict that embodiment is a special case that the normal case for consciousness in this framework is not to be embodied so",
+      "occurrences": [
+        {
+          "episode": "6bqaHVSlVeU",
+          "from_s": 993.0,
+          "to_s": 1006.0,
+          "words": 25
+        },
+        {
+          "episode": "PKAzN4fgrMs",
+          "from_s": 3974.0,
+          "to_s": 3985.0,
+          "words": 25
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "donald-hoffman",
+      "speaker_name": "Donald Hoffman",
+      "also_heard": [],
+      "origin": {
+        "episode": "6bqaHVSlVeU",
+        "from_s": 993.0
+      },
+      "reason": "In occurrence 1 Hoffman is explaining his recursive trace logic model and continues on embodiment being probability zero after the passage. In occurrence 2 the host says 'Donald Hoffman talks about this as well', a >> opens the passage, and a >> returns to the studio conversation.",
       "model": "opus"
     },
     {
@@ -7743,34 +8292,6 @@
       "model": "opus"
     },
     {
-      "id": "73YBwFvcmF8-8176",
-      "text": "i i just couldn't even fathom what she said and and they were right over a church just maybe 25 to 50 ft in the air there were three of them they were beautiful",
-      "occurrences": [
-        {
-          "episode": "73YBwFvcmF8",
-          "from_s": 8176.0,
-          "to_s": 8188.0,
-          "words": 34
-        },
-        {
-          "episode": "rjUdn6FklAU",
-          "from_s": 8770.0,
-          "to_s": 8783.0,
-          "words": 34
-        }
-      ],
-      "verdict": "clip",
-      "speaker": "mario-woods",
-      "speaker_name": "Mario Woods",
-      "also_heard": [],
-      "origin": {
-        "episode": "73YBwFvcmF8",
-        "from_s": 8176.0
-      },
-      "reason": "In occurrence 1 the passage answers Jesse's question 'what did you see in 1961' and the same speaker carries on with the playground story. In occurrence 2 the passage is set into the guest's talk about his mother as a replayed retelling and is followed by a separate later reflection. The captions name the child 'Anthony'; crediting it to Mario Woods is inferred from the second episode, not stated.",
-      "model": "opus"
-    },
-    {
       "id": "7W7iOt57fOo-1013",
       "text": "no one has the whole puzzle or an image of the whole puzzle but they have pieces they have corners",
       "occurrences": [
@@ -7994,10 +8515,16 @@
           "words": 35
         },
         {
+          "episode": "jMJDFndJAwc",
+          "from_s": 2265.0,
+          "to_s": 2273.0,
+          "words": 17
+        },
+        {
           "episode": "nqLnEVcZ8vE",
-          "from_s": 4276.0,
+          "from_s": 4272.0,
           "to_s": 4289.0,
-          "words": 21
+          "words": 29
         }
       ],
       "verdict": "clip",
@@ -8008,9 +8535,9 @@
       ],
       "origin": {
         "episode": "nqLnEVcZ8vE",
-        "from_s": 4276.0
+        "from_s": 4272.0
       },
-      "reason": "In occurrence 3 Jesse asks Rebello about Venturelli's testimony and Rebello answers and keeps talking about the three girls; in occurrences 1 and 2 Jesse introduces it ('I just interviewed... Aldo Rebello') and plays a cut joining the question to the answer.",
+      "reason": "In occurrences 1-3 Michels introduces it by saying he interviewed the Brazilian defense minister Aldo Rebelo, and the cut-in words follow, set off by >> marks in 1 and 3. In occurrence 4 the passage answers Michels's question about Venturelli and the same speaker carries on about the three girls, the doctor and the officers.",
       "model": "opus"
     },
     {
@@ -9593,20 +10120,26 @@
       "model": "opus"
     },
     {
-      "id": "ABw7EsWh2Us-2794",
-      "text": "come to conclude that it was probably a one of several sites that the germans the ss in particular were using to look into",
+      "id": "ABw7EsWh2Us-2791",
+      "text": "over time i have come to conclude that it was probably a one of several sites that the germans the ss in particular were using to look into uh nuclear weapons nuclear technology",
       "occurrences": [
         {
           "episode": "ABw7EsWh2Us",
-          "from_s": 2794.0,
-          "to_s": 2806.0,
-          "words": 24
+          "from_s": 2791.0,
+          "to_s": 2808.0,
+          "words": 33
         },
         {
           "episode": "G7Ns4Aq1tVc",
           "from_s": 1439.0,
-          "to_s": 1452.0,
-          "words": 24
+          "to_s": 1461.0,
+          "words": 45
+        },
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 5204.0,
+          "to_s": 5225.0,
+          "words": 51
         }
       ],
       "verdict": "clip",
@@ -9617,7 +10150,7 @@
         "episode": "G7Ns4Aq1tVc",
         "from_s": 1439.0
       },
-      "reason": "In the Jorjani episode, Jesse is talking about what Nick Cook told him ('he'll say I think it was a black world nuclear project'), and then Cook's own words are played, with Jorjani reacting afterwards. In the Nick Cook episode the same words sit inside Cook's running account of his visit with Witkowski, and Jesse's follow-up question comes right after.",
+      "reason": "In occurrences 1 and 3 Michels paraphrases Nick Cook's view of a black world nuclear project and the first-person passage is then cut in, with a >> before and after it in 3. In occurrence 2 Cook says it while recounting his own visit to the site with Witkowski, and the interview continues on the same topic.",
       "model": "opus"
     },
     {
@@ -9818,6 +10351,81 @@
       "model": "opus"
     },
     {
+      "id": "ATJwqp5twAg-3874",
+      "text": "100 biomarkers way more than a standard physical you get real data on things like hormones metabolism heart health vitamin and mineral levels even environmental toxins toxins that can accumulate and cause very bad things to happen in your body what i like is that superpower doesn't stop at the numbers they turn those results into a clear personalized action plan what to focus on with nutrition wha",
+      "occurrences": [
+        {
+          "episode": "ATJwqp5twAg",
+          "from_s": 3874.0,
+          "to_s": 3919.0,
+          "words": 120
+        },
+        {
+          "episode": "bM18PJY6_Zc",
+          "from_s": 931.0,
+          "to_s": 976.0,
+          "words": 120
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "Both occurrences are the Superpower sponsor read ('This episode is sponsored by Superpower') inserted into each episode, not a clip of another person.",
+      "model": "opus"
+    },
+    {
+      "id": "ATJwqp5twAg-3923",
+      "text": "an additional 20 off with code alchemy again that's 20 off with code alchemy head to",
+      "occurrences": [
+        {
+          "episode": "ATJwqp5twAg",
+          "from_s": 3923.0,
+          "to_s": 3932.0,
+          "words": 16
+        },
+        {
+          "episode": "bM18PJY6_Zc",
+          "from_s": 980.0,
+          "to_s": 989.0,
+          "words": 16
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "The words are the discount-code part of the Superpower sponsor read in both episodes.",
+      "model": "opus"
+    },
+    {
+      "id": "ATJwqp5twAg-3937",
+      "text": "ask you how you heard about them please make sure to mention this podcast to support the show",
+      "occurrences": [
+        {
+          "episode": "ATJwqp5twAg",
+          "from_s": 3937.0,
+          "to_s": 3945.0,
+          "words": 18
+        },
+        {
+          "episode": "bM18PJY6_Zc",
+          "from_s": 994.0,
+          "to_s": 1001.0,
+          "words": 18
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "The words are the closing lines of the same Superpower sponsor read in both episodes, after which each episode's own conversation resumes.",
+      "model": "opus"
+    },
+    {
       "id": "BSXdnsyCqxw-223",
       "text": "and then and then you need to do that for the thing that's going viral that everybody cares about",
       "occurrences": [
@@ -9846,32 +10454,20 @@
       "model": "opus"
     },
     {
-      "id": "BSXdnsyCqxw-2383",
-      "text": "as you guys know i'm often doing shows that run three or four sometimes even 5 hours people see the finished conversation but the real work is what comes before it weeks of reading and research and then have got to actually sustain that level of attention and detail in the room live for hours sometimes i'm kind of groggy and i've flown halfway around the world for a single sitdown obviously i thin",
+      "id": "BSXdnsyCqxw-5058",
+      "text": "remember to head to zbiotics com jesse and use the code jesse at checkout for 15 off",
       "occurrences": [
         {
           "episode": "BSXdnsyCqxw",
-          "from_s": 2383.0,
-          "to_s": 2497.0,
-          "words": 333
+          "from_s": 5058.0,
+          "to_s": 5067.0,
+          "words": 17
         },
         {
-          "episode": "h6zMVkncTsE",
-          "from_s": 5684.0,
-          "to_s": 5790.0,
-          "words": 313
-        },
-        {
-          "episode": "h6zMVkncTsE",
-          "from_s": 5792.0,
-          "to_s": 5802.0,
-          "words": 18
-        },
-        {
-          "episode": "yGtVzBbUvx4",
-          "from_s": 2796.0,
-          "to_s": 2915.0,
-          "words": 340
+          "episode": "Qe8br8yYEDM",
+          "from_s": 2613.0,
+          "to_s": 2623.0,
+          "words": 17
         }
       ],
       "verdict": "not-a-clip",
@@ -9879,7 +10475,7 @@
       "speaker_name": null,
       "also_heard": [],
       "origin": null,
-      "reason": "This is the host's Neuro gum sponsor read, dropped into the middle of each conversation. Afterwards the host repeats his own question to the guest, so the conversation picks up again. A sponsor read is not a clip from another conversation.",
+      "reason": "Both occurrences are the stock closing line of a ZBiotics sponsor read, with differently worded ad copy around it in each episode.",
       "model": "opus"
     },
     {
@@ -11472,6 +12068,34 @@
       "model": "opus"
     },
     {
+      "id": "GQlWf54K_7Y-4237",
+      "text": "couple of big tough navy guys or big tough young guys grabb him and throw him the hell out the window",
+      "occurrences": [
+        {
+          "episode": "GQlWf54K_7Y",
+          "from_s": 4237.0,
+          "to_s": 4244.0,
+          "words": 21
+        },
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 2143.0,
+          "to_s": 2150.0,
+          "words": 21
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "richard-dolan",
+      "speaker_name": "Richard Dolan",
+      "also_heard": [],
+      "origin": {
+        "episode": "GQlWf54K_7Y",
+        "from_s": 4237.0
+      },
+      "reason": "In occurrence 1 the passage continues Dolan's running account of Forrestal's death ('let's look a little more realistically here') and he carries on after it. In occurrence 2 a >> cuts in with 'The official story the cord slipped off the radiator', the same words as Dolan's, and another >> then moves to an unrelated question about the CIA office.",
+      "model": "opus"
+    },
+    {
       "id": "GQlWf54K_7Y-4425",
       "text": "we choose to go to the moon in this decade and do the other things not because they are easy but because they are hard",
       "occurrences": [
@@ -12720,6 +13344,573 @@
       "model": "opus"
     },
     {
+      "id": "M6tnYsvAD8g-3128",
+      "text": "new starship of course we have a healthcare center on board ask what my new",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 3128.0,
+          "to_s": 3134.0,
+          "words": 15
+        },
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 3248.0,
+          "to_s": 3254.0,
+          "words": 15
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "This is the host's iRestore sponsor read, inserted in both episodes as an ad break that interrupts the conversation, not a clip of another person's account.",
+      "model": "opus"
+    },
+    {
+      "id": "M6tnYsvAD8g-3134",
+      "text": "face mask this mask is like a med bed for your face it's lightweight super convenient",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 3134.0,
+          "to_s": 3143.0,
+          "words": 16
+        },
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 3254.0,
+          "to_s": 3263.0,
+          "words": 16
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "This is the same iRestore face mask sponsor read by the host, placed as an ad break in both episodes and ending with a discount code.",
+      "model": "opus"
+    },
+    {
+      "id": "M6tnYsvAD8g-3398",
+      "text": "were models there yeah everyone knew that as the victoria secret ranch really so you would drive by epstein's ranch and they would call it the",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 3398.0,
+          "to_s": 3406.0,
+          "words": 26
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 9392.0,
+          "to_s": 9399.0,
+          "words": 25
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "bob-lazar",
+      "speaker_name": "Bob Lazar",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 9392.0
+      },
+      "reason": "In occurrence 1 the host introduces it with 'when I interviewed Bob Lazar, he was like...' and a >> opens the replay. In occurrence 2 it follows from Lazar saying he used to drive by the ranch when he lived in New Mexico, and he goes on about driving up to Los Alamos; the host asks the 'so you would drive by' question.",
+      "model": "opus"
+    },
+    {
+      "id": "M6tnYsvAD8g-3407",
+      "text": "i mean not right by it but as you drive it on the road you can see it",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 3407.0,
+          "to_s": 3411.0,
+          "words": 18
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 9400.0,
+          "to_s": 9403.0,
+          "words": 18
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "bob-lazar",
+      "speaker_name": "Bob Lazar",
+      "also_heard": [],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 9400.0
+      },
+      "reason": "In occurrence 1 this is the continuation of the Lazar clip introduced by 'when I interviewed Bob Lazar', after which the host and guest discuss what Lazar knew. In occurrence 2 it answers the host's question about driving by the ranch, and Lazar continues with his trips to Los Alamos.",
+      "model": "opus"
+    },
+    {
+      "id": "M6tnYsvAD8g-4829",
+      "text": "in our recent episode with dr jeffrey kripal we talked about what it might mean to see time from the outside here's an animation that gives us a way to picture it normally a video plays one frame at a time here the whole film strip is compressed into a block smearing each pedestrian into a weird ghostly trail now imagine doing that with your entire life what would the whole thing look like we used",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 4829.0,
+          "to_s": 4910.0,
+          "words": 229
+        },
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 3538.0,
+          "to_s": 3619.0,
+          "words": 230
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 5784.0,
+          "to_s": 5865.0,
+          "words": 230
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "This is the host's sponsor read for Venice ('a sponsor of this show'), inserted as an ad break in all three episodes, with the interrupted conversation repeating its last lines afterwards.",
+      "model": "opus"
+    },
+    {
+      "id": "M6tnYsvAD8g-7967",
+      "text": "the way to the end of today's episode as you know every episode starts months before we ever sit down and record with a guest we have to track down the right guests spend weeks on research and travel wherever we need to make the interview happen then our production team and our incredible editors turn it into the episode you just watched we want to keep making these interviews with the quality and",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 7967.0,
+          "to_s": 8018.0,
+          "words": 159
+        },
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 5009.0,
+          "to_s": 5061.0,
+          "words": 159
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "In both occurrences this is the host's standard end-of-episode Patreon appeal, placed after the goodbye and music. It is a show outro in the host's own voice, not a clip of another person.",
+      "model": "opus"
+    },
+    {
+      "id": "M6tnYsvAD8g-902",
+      "text": "there's a whole section where we examine deck logs of ships that we think were involved in some partial recovery of either that object or something related to it",
+      "occurrences": [
+        {
+          "episode": "M6tnYsvAD8g",
+          "from_s": 902.0,
+          "to_s": 912.0,
+          "words": 29
+        },
+        {
+          "episode": "nRKNVFQBi38",
+          "from_s": 5027.0,
+          "to_s": 5038.0,
+          "words": 29
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "tim-gallaudet",
+      "speaker_name": "Tim Gallaudet",
+      "also_heard": [],
+      "origin": {
+        "episode": "nRKNVFQBi38",
+        "from_s": 5027.0
+      },
+      "reason": "In occurrence 2 Gallaudet says he and his wife helped write the Bluegill report and goes on to 'we examine deck logs', and the host reacts 'This is amazing'. In occurrence 1 the host introduces it with 'that's Tim Gallaudet, of course, saying that', and the 'we' who examined the logs does not fit the host or his guest.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-1170",
+      "text": "on kalshi our sponsor for today's episode people buy and sell yes or no contracts on real world events",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 1170.0,
+          "to_s": 1177.0,
+          "words": 19
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 1485.0,
+          "to_s": 1495.0,
+          "words": 19
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "Both occurrences are the host's Kalshi sponsor reads, with different copy around the same stock sentence.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-2226",
+      "text": "if you're not being proactive about protecting your online information it could easily fall into the wrong hands that's what got me using incogni",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2226.0,
+          "to_s": 2238.0,
+          "words": 24
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2262.0,
+          "to_s": 2269.0,
+          "words": 17
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2271.0,
+          "to_s": 2278.0,
+          "words": 15
+        },
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2278.0,
+          "to_s": 2290.0,
+          "words": 15
+        },
+        {
+          "episode": "OOr98r51Sj0",
+          "from_s": 687.0,
+          "to_s": 694.0,
+          "words": 15
+        },
+        {
+          "episode": "OOr98r51Sj0",
+          "from_s": 704.0,
+          "to_s": 721.0,
+          "words": 41
+        },
+        {
+          "episode": "OOr98r51Sj0",
+          "from_s": 721.0,
+          "to_s": 741.0,
+          "words": 43
+        },
+        {
+          "episode": "PiFbeWfA3LM",
+          "from_s": 3935.0,
+          "to_s": 3983.0,
+          "words": 123
+        },
+        {
+          "episode": "fpUa3xJN64Q",
+          "from_s": 150.0,
+          "to_s": 261.0,
+          "words": 304
+        },
+        {
+          "episode": "kccrkCGGzX4",
+          "from_s": 172.0,
+          "to_s": 229.0,
+          "words": 142
+        },
+        {
+          "episode": "nRKNVFQBi38",
+          "from_s": 1004.0,
+          "to_s": 1116.0,
+          "words": 304
+        },
+        {
+          "episode": "wlsQIbpEKSM",
+          "from_s": 1865.0,
+          "to_s": 1873.0,
+          "words": 17
+        },
+        {
+          "episode": "wlsQIbpEKSM",
+          "from_s": 1887.0,
+          "to_s": 1900.0,
+          "words": 20
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "Every occurrence is part of an Incogni sponsor read by the host, with wording that varies from episode to episode around stock advertising phrases.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-2451",
+      "text": "reading the front page of the paper because or else i really didn't know how to go and say anything but i went oh it's the perfect segue he's already reading about me so i was like i ed i'm the guy you're reading about there",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2451.0,
+          "to_s": 2466.0,
+          "words": 46
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 1199.0,
+          "to_s": 1213.0,
+          "words": 47
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "bob-lazar",
+      "speaker_name": "Bob Lazar",
+      "also_heard": [],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 1199.0
+      },
+      "reason": "In occurrence 1 the host's narration introduces 'Bob' Lazar and a >> opens the passage inside an episode about Takano. In occurrence 2 it sits in the running interview with Lazar about meeting Teller, following his account of arriving early and leading into further questions about Teller.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-2470",
+      "text": "but as time went on i made reference to that meeting when i sent him a resume after i had moved upon from los alamos and he remembered me and that's who directed me to eg g",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2470.0,
+          "to_s": 2486.0,
+          "words": 37
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 1263.0,
+          "to_s": 1280.0,
+          "words": 37
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "bob-lazar",
+      "speaker_name": "Bob Lazar",
+      "also_heard": [],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 1263.0
+      },
+      "reason": "In occurrence 2 Lazar continues his Teller story in the running interview, after the door opens and Teller is brought in. Occurrence 1 replays a shortened cut of it after the host's narration introduces Lazar, then returns to narration about Takano.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-2503",
+      "text": "he's being questioned on nuclear propulsion and he like doesn't want to get into it it's very clear",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2503.0,
+          "to_s": 2507.0,
+          "words": 18
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 1296.0,
+          "to_s": 1301.0,
+          "words": 18
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "jesse-michels",
+      "speaker_name": "Jesse Michels",
+      "also_heard": [],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 1296.0
+      },
+      "reason": "In occurrence 2 the line continues Michels's own question to Lazar about the Teller video and the talk runs on; in occurrence 1 it is a re-edited excerpt, intercut with Teller's footage, inside a narrated episode about Takano.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-2521",
+      "text": "it would be awesome to see how fast he denies me yeah you know and he did immediately",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 2521.0,
+          "to_s": 2529.0,
+          "words": 18
+        },
+        {
+          "episode": "d9tdJ2SkBKQ",
+          "from_s": 1343.0,
+          "to_s": 1353.0,
+          "words": 18
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "bob-lazar",
+      "speaker_name": "Bob Lazar",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "d9tdJ2SkBKQ",
+        "from_s": 1343.0
+      },
+      "reason": "In occurrence 2 Lazar is telling of the man who interviewed Teller and the conversation carries on after it; in occurrence 1 the excerpt is followed by Michels's narration ('Just saying Lazar's name could make Teller clam up') returning to Takano.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-3950",
+      "text": "and i sat down in his chair and when i sat down in his chair i looked at his screen and i was totally shocked",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 3950.0,
+          "to_s": 3960.0,
+          "words": 25
+        },
+        {
+          "episode": "TNtlzEnl8rA",
+          "from_s": 2306.0,
+          "to_s": 2320.0,
+          "words": 25
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "greg-rogers",
+      "speaker_name": "Greg Rogers",
+      "also_heard": [],
+      "origin": {
+        "episode": "TNtlzEnl8rA",
+        "from_s": 2306.0
+      },
+      "reason": "In occurrence 1 the narrator introduces it with 'When I had Dr. Rogers on the show, he described a visit' and a >> opens the passage; in occurrence 2 it sits inside Rogers's running account of the major's office.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-3957",
+      "text": "well over to the right there were three guys and um they had um tyvek suits i would call them now and uh they were standing they're talking and right in between them there's a saucer i i would say it's a flying saucer but it wasn't flying yet",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 3957.0,
+          "to_s": 3980.0,
+          "words": 49
+        },
+        {
+          "episode": "TNtlzEnl8rA",
+          "from_s": 2385.0,
+          "to_s": 2408.0,
+          "words": 49
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "greg-rogers",
+      "speaker_name": "Greg Rogers",
+      "also_heard": [],
+      "origin": {
+        "episode": "TNtlzEnl8rA",
+        "from_s": 2385.0
+      },
+      "reason": "In occurrence 2 Rogers is describing the screen in answer to Michels's questions and goes on to describe the craft; in occurrence 1 it is spliced directly after 'I was totally shocked' and followed by narration, 'Then he said he watched the craft rise'.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-4003",
+      "text": "that's one of the reasons that i immediately thought that um it was a contractor model because you can't fly in in air or space with umbilicals tied to your craft",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 4003.0,
+          "to_s": 4025.0,
+          "words": 31
+        },
+        {
+          "episode": "TNtlzEnl8rA",
+          "from_s": 2993.0,
+          "to_s": 3014.0,
+          "words": 32
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "greg-rogers",
+      "speaker_name": "Greg Rogers",
+      "also_heard": [],
+      "origin": {
+        "episode": "TNtlzEnl8rA",
+        "from_s": 2993.0
+      },
+      "reason": "In occurrence 2 Rogers has just described the umbilicals and goes on explaining what they indicated; in occurrence 1 the passage follows narration summarising Dr. Rogers, opens with >> and ends in music before the topic returns to Takano.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-5333",
+      "text": "i think the grays own the moon by the way and they they told us not to come back without permission anyway and that's you think they said don't come back without permission well armstrong armstrong armstrong was overheard at a party saying that really",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 5333.0,
+          "to_s": 5346.0,
+          "words": 45
+        },
+        {
+          "episode": "iPxbILOMQ08",
+          "from_s": 2836.0,
+          "to_s": 2855.0,
+          "words": 65
+        },
+        {
+          "episode": "uVVqFg2v7ro",
+          "from_s": 2239.0,
+          "to_s": 2253.0,
+          "words": 40
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "steve-coburn",
+      "speaker_name": "Steve Colbern",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "iPxbILOMQ08",
+        "from_s": 2836.0
+      },
+      "reason": "In occurrence 2 the passage grows out of a running exchange about the moon with the implant scientist (Steve Colbern), and Michels follows up with more questions; in occurrences 1 and 3 it is inserted after remarks on apocryphal Armstrong stories and the talk then moves on without the speaker.",
+      "model": "opus"
+    },
+    {
+      "id": "NO-z5BaM61U-5585",
+      "text": "covering one of my favorite pieces of japanese ufo lore it's actually maybe the first widespread ufo story in japan and it goes back to 1803 fishermen off the coast of the hitachi province spotted a strange egg shaped object out at sea they towed it back to shore it had a strange transparent top a metal plated underside and unrecognizable symbols on it inside things got even stranger a young woman",
+      "occurrences": [
+        {
+          "episode": "NO-z5BaM61U",
+          "from_s": 5585.0,
+          "to_s": 5638.0,
+          "words": 133
+        },
+        {
+          "episode": "PKAzN4fgrMs",
+          "from_s": 6563.0,
+          "to_s": 6614.0,
+          "words": 133
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "Both occurrences are the host's own merchandise promotion for a shirt, placed at the end of the episode next to other promotional reads ('Hey, we've got a new shirt', 'available for pre-order'); it is a promo read by the host, not a clip of another person.",
+      "model": "opus"
+    },
+    {
       "id": "NvQXmtcwHA8-336",
       "text": "that are descending underneath and they are connecting the top so the base of the pyramid to something that is located at the bottom so",
       "occurrences": [
@@ -12751,37 +13942,6 @@
         "from_s": 322.0
       },
       "reason": "In occurrence 3 the passage answers Jesse's question 'what do the structures look like?' and Biondi keeps going about the chambers at the bottom. In occurrence 1 it is a teaser cut into the narrated intro, and in occurrence 2 it is a spliced fragment played after 'I've had them on'.",
-      "model": "opus"
-    },
-    {
-      "id": "OOr98r51Sj0-1989",
-      "text": "to plaud ai alchemy to learn more that's p l a u d ai alchemy and use code alchemy10 at checkout thanks so much to plaud for sponsoring today's episode",
-      "occurrences": [
-        {
-          "episode": "OOr98r51Sj0",
-          "from_s": 1989.0,
-          "to_s": 2003.0,
-          "words": 30
-        },
-        {
-          "episode": "ScE9FaDy-mE",
-          "from_s": 1710.0,
-          "to_s": 1746.0,
-          "words": 92
-        },
-        {
-          "episode": "uYyXpx7ADJQ",
-          "from_s": 5801.0,
-          "to_s": 5848.0,
-          "words": 116
-        }
-      ],
-      "verdict": "not-a-clip",
-      "speaker": null,
-      "speaker_name": null,
-      "also_heard": [],
-      "origin": null,
-      "reason": "This is the host's Plaud sponsor read. Each episode has its own lead-in naming different examples, so these are separate reads of the same ad copy, not one replayed recording.",
       "model": "opus"
     },
     {
@@ -13332,73 +14492,6 @@
         "from_s": 10705.0
       },
       "reason": "In OOr98r51Sj0 Jesse introduces it ('as he predicted when I interviewed him') and >> marks bracket the passage before his narration resumes; in dnnpyNuPdXs Barber's sentence runs on from 'within the first half of 2025, we hope' and continues 'if we can do it legally'.",
-      "model": "opus"
-    },
-    {
-      "id": "OOr98r51Sj0-687",
-      "text": "phone numbers home addresses relatives' names all sitting on sites you've never even heard of",
-      "occurrences": [
-        {
-          "episode": "OOr98r51Sj0",
-          "from_s": 687.0,
-          "to_s": 694.0,
-          "words": 15
-        },
-        {
-          "episode": "OOr98r51Sj0",
-          "from_s": 704.0,
-          "to_s": 721.0,
-          "words": 41
-        },
-        {
-          "episode": "OOr98r51Sj0",
-          "from_s": 721.0,
-          "to_s": 741.0,
-          "words": 42
-        },
-        {
-          "episode": "PiFbeWfA3LM",
-          "from_s": 3935.0,
-          "to_s": 3986.0,
-          "words": 127
-        },
-        {
-          "episode": "fpUa3xJN64Q",
-          "from_s": 150.0,
-          "to_s": 261.0,
-          "words": 304
-        },
-        {
-          "episode": "kccrkCGGzX4",
-          "from_s": 172.0,
-          "to_s": 229.0,
-          "words": 142
-        },
-        {
-          "episode": "nRKNVFQBi38",
-          "from_s": 1004.0,
-          "to_s": 1116.0,
-          "words": 304
-        },
-        {
-          "episode": "wlsQIbpEKSM",
-          "from_s": 1865.0,
-          "to_s": 1873.0,
-          "words": 17
-        },
-        {
-          "episode": "wlsQIbpEKSM",
-          "from_s": 1887.0,
-          "to_s": 1903.0,
-          "words": 24
-        }
-      ],
-      "verdict": "not-a-clip",
-      "speaker": null,
-      "speaker_name": null,
-      "also_heard": [],
-      "origin": null,
-      "reason": "This is Jesse Michels's Incogni sponsor read. Each episode has its own version with different wording (\"personal phone numbers, addresses, family members names\" versus \"phone numbers, home addresses, relatives' names\"), so the host reads it again for each episode rather than replaying one recording of another person.",
       "model": "opus"
     },
     {
@@ -14904,6 +15997,36 @@
       "model": "opus"
     },
     {
+      "id": "Rjr3Yq-dMUE-2430",
+      "text": "it looks like a box with sharp edges and big windows and a brim like a like a hat wow",
+      "occurrences": [
+        {
+          "episode": "Rjr3Yq-dMUE",
+          "from_s": 2430.0,
+          "to_s": 2440.0,
+          "words": 20
+        },
+        {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 1486.0,
+          "to_s": 1496.0,
+          "words": 20
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "clas-svahn",
+      "speaker_name": "Clas Svahn",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "Rjr3Yq-dMUE",
+        "from_s": 2430.0
+      },
+      "reason": "In occurrence 2 the narration introduces it ('Swedish UFO researcher Clas Svahn has also documented floating box-like objects') and a >> opens the clip; in occurrence 1 it sits inside Svahn's running account of the woman who drew the object, and the host follows up with 'And you believed her?'.",
+      "model": "opus"
+    },
+    {
       "id": "Rjr3Yq-dMUE-2972",
       "text": "is it something that they're using and they need that ratio to accomplish something or is it a byproduct of an of an effect that where they take the natural things and then they're doing something and this ends up being the outcome and then when they're done with it they go",
       "occurrences": [
@@ -15846,10 +16969,16 @@
           "words": 31
         },
         {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 1503.0,
+          "to_s": 1516.0,
+          "words": 28
+        },
+        {
           "episode": "fyX8V1XXmQM",
-          "from_s": 1273.0,
+          "from_s": 1271.0,
           "to_s": 1289.0,
-          "words": 37
+          "words": 38
         },
         {
           "episode": "kRO5jOa06Qw",
@@ -15863,7 +16992,7 @@
       "speaker_name": "Carl Sagan",
       "also_heard": [],
       "origin": "outside",
-      "reason": "In occurrence 2 Jesse introduces it as 'this clip from the great Carl Sagan' (Cosmos). Occurrences 1 and 3 insert the same Sagan line into their own narration or conversation.",
+      "reason": "In occurrence 3 the host introduces it as 'this clip from the great Carl Sagan', and the demonstration carries on after it; in the other occurrences the same words are dropped into narration or conversation, so all replay an outside recording.",
       "model": "opus"
     },
     {
@@ -16419,6 +17548,89 @@
       "also_heard": [],
       "origin": null,
       "reason": "This is the host's HexClad sponsor read. It is dropped into each episode, breaking off mid-sentence, and does not belong to any conversation. It is a stock ad, not a clip of a conversation.",
+      "model": "opus"
+    },
+    {
+      "id": "U3bNSUiCvPg-1533",
+      "text": "say this is you know you have a 2d universe and this is a 3d object if it intersects you're just going to see a a sliver of it so you'll just see a disk",
+      "occurrences": [
+        {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 1533.0,
+          "to_s": 1541.0,
+          "words": 35
+        },
+        {
+          "episode": "fyX8V1XXmQM",
+          "from_s": 1190.0,
+          "to_s": 1200.0,
+          "words": 31
+        },
+        {
+          "episode": "kRO5jOa06Qw",
+          "from_s": 4967.0,
+          "to_s": 4978.0,
+          "words": 34
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "jesse-michels",
+      "speaker_name": "Jesse Michels",
+      "also_heard": [],
+      "origin": {
+        "episode": "fyX8V1XXmQM",
+        "from_s": 1190.0
+      },
+      "reason": "In occurrence 2 the remark answers Vallee's question of why the inside is bigger than the outside, in the conversation with him; occurrence 3, published later, replays it with the same lead-in ('Like if it exists outside of 4D time space or whatever') straight after the Sagan clip, and occurrence 1 inserts it into narration about tesseracts. The voice appears to be the host's, responding to Vallee.",
+      "model": "opus"
+    },
+    {
+      "id": "U3bNSUiCvPg-1649",
+      "text": "hey guys today's episode is brought to you in partnership with ridge one of the early og supporters of the show i adore their stuff i love the wallet it's super sleek and thin yet rugged if you're still lugging around some big fat wallet in your pocket putting your back out sitting on that thing what are you even thinking get with the program this is the wallet of the future they do great power ba",
+      "occurrences": [
+        {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 1649.0,
+          "to_s": 1745.0,
+          "words": 289
+        },
+        {
+          "episode": "U3bNSUiCvPg",
+          "from_s": 1747.0,
+          "to_s": 1765.0,
+          "words": 45
+        },
+        {
+          "episode": "fpUa3xJN64Q",
+          "from_s": 5199.0,
+          "to_s": 5314.0,
+          "words": 344
+        },
+        {
+          "episode": "lcaY-rd9Dhc",
+          "from_s": 4588.0,
+          "to_s": 4637.0,
+          "words": 156
+        },
+        {
+          "episode": "lcaY-rd9Dhc",
+          "from_s": 4661.0,
+          "to_s": 4683.0,
+          "words": 52
+        },
+        {
+          "episode": "lcaY-rd9Dhc",
+          "from_s": 4714.0,
+          "to_s": 4762.0,
+          "words": 136
+        }
+      ],
+      "verdict": "not-a-clip",
+      "speaker": null,
+      "speaker_name": null,
+      "also_heard": [],
+      "origin": null,
+      "reason": "Every occurrence is the host's Ridge sponsor read, inserted as an ad break between parts of the interview.",
       "model": "opus"
     },
     {
@@ -17058,6 +18270,120 @@
         "from_s": 1156.0
       },
       "reason": "In occurrence 3 the passage follows Grusch's own DOPSR explanation and he carries on after it ('enough to put the flag out there... like I mentioned during the hearing'). In occurrences 1 and 2 the words break into the Bishop and Hastings conversations right after the host brings up Grusch.",
+      "model": "opus"
+    },
+    {
+      "id": "WRNngby7hk8-2840",
+      "text": "we have been out there a couple of times and every time we have been out there we have problems with our equipment what what just happened to the boat",
+      "occurrences": [
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 2840.0,
+          "to_s": 2852.0,
+          "words": 30
+        },
+        {
+          "episode": "aGqFOxuYRT0",
+          "from_s": 1077.0,
+          "to_s": 1090.0,
+          "words": 30
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "dennis-asberg",
+      "speaker_name": "Dennis Asberg",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "aGqFOxuYRT0",
+        "from_s": 1077.0
+      },
+      "reason": "In occurrence 1 the host is explaining Dennis Asberg and the Baltic Sea anomaly to another guest when a >> opens the passage in Asberg's voice; in occurrence 2 it continues Asberg's own description of the object ('not only that, it looks odd and strange') and the talk of equipment failures goes on after it. The question about the boat appears to be the host's.",
+      "model": "opus"
+    },
+    {
+      "id": "WRNngby7hk8-2897",
+      "text": "every drilling expert and i'm talking every one of them that we brought out has had dramatic equipment malfunction",
+      "occurrences": [
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 2897.0,
+          "to_s": 2905.0,
+          "words": 19
+        },
+        {
+          "episode": "uYyXpx7ADJQ",
+          "from_s": 6054.0,
+          "to_s": 6065.0,
+          "words": 19
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "brandon-fugal",
+      "speaker_name": "Brandon Fugal",
+      "also_heard": [],
+      "origin": {
+        "episode": "uYyXpx7ADJQ",
+        "from_s": 6054.0
+      },
+      "reason": "In occurrence 1 a >> opens the passage right after Michels says bad things happen when you dig at Skinwalker Ranch, and he resumes about the ranch in the third person; in occurrence 2 it sits inside the ranch owner's running account of the radar study and drilling, and he goes on about the drill bits.",
+      "model": "opus"
+    },
+    {
+      "id": "WRNngby7hk8-2907",
+      "text": "our caretaker ends up being brought to his knees has to be run to the",
+      "occurrences": [
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 2907.0,
+          "to_s": 2913.0,
+          "words": 15
+        },
+        {
+          "episode": "uYyXpx7ADJQ",
+          "from_s": 3483.0,
+          "to_s": 3487.0,
+          "words": 15
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "brandon-fugal",
+      "speaker_name": "Brandon Fugal",
+      "also_heard": [],
+      "origin": {
+        "episode": "uYyXpx7ADJQ",
+        "from_s": 3483.0
+      },
+      "reason": "In occurrence 2 the passage answers Michels's question about Tom Lewis and the ranch owner carries on about the hospital; in occurrence 1 it is spliced directly onto the drilling-expert clip between >> marks, in a conversation with Mart Sander.",
+      "model": "opus"
+    },
+    {
+      "id": "WRNngby7hk8-598",
+      "text": "and then this thing popping up on the screen this huge thing i mean we talking about 60 m in diameter and it's round",
+      "occurrences": [
+        {
+          "episode": "WRNngby7hk8",
+          "from_s": 598.0,
+          "to_s": 609.0,
+          "words": 24
+        },
+        {
+          "episode": "aGqFOxuYRT0",
+          "from_s": 693.0,
+          "to_s": 704.0,
+          "words": 24
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "dennis-asberg",
+      "speaker_name": "Dennis Asberg",
+      "also_heard": [],
+      "origin": {
+        "episode": "aGqFOxuYRT0",
+        "from_s": 693.0
+      },
+      "reason": "In occurrence 2 Asberg is telling the story of the night search with the side scan sonar and continues with Peter's reaction; in occurrence 1 the passage is cut in after Michels mentions the Baltic Sea anomaly, and Sander then resumes on his own research.",
       "model": "opus"
     },
     {
@@ -18698,81 +20024,6 @@
       "model": "opus"
     },
     {
-      "id": "fpUa3xJN64Q-5199",
-      "text": "hey guys today's episode is brought to you in partnership with ridge one of the early og supporters of the show i adore their stuff i love the wallet it's super sleek and thin yet rugged if you're still lugging around some big fat wallet in your pocket putting your back out sitting on that thing what are you even thinking get with the program this is the wallet of the future they do great power ba",
-      "occurrences": [
-        {
-          "episode": "fpUa3xJN64Q",
-          "from_s": 5199.0,
-          "to_s": 5248.0,
-          "words": 156
-        },
-        {
-          "episode": "lcaY-rd9Dhc",
-          "from_s": 4588.0,
-          "to_s": 4637.0,
-          "words": 156
-        }
-      ],
-      "verdict": "not-a-clip",
-      "speaker": null,
-      "speaker_name": null,
-      "also_heard": [],
-      "origin": null,
-      "reason": "This is a Ridge sponsor read by the host, inserted into both episodes. It is an ad, not a clip of either conversation.",
-      "model": "opus"
-    },
-    {
-      "id": "fpUa3xJN64Q-5246",
-      "text": "two lucky winners will get their pick of a lamborghini huracan stado an off road supercar one of the only 1500 ever made or a hennessy modified ford raptor or a custom bronco or 100 000 cash i'm not going to lie i'd be pretty fired up about any of those things",
-      "occurrences": [
-        {
-          "episode": "fpUa3xJN64Q",
-          "from_s": 5246.0,
-          "to_s": 5268.0,
-          "words": 52
-        },
-        {
-          "episode": "lcaY-rd9Dhc",
-          "from_s": 4661.0,
-          "to_s": 4683.0,
-          "words": 52
-        }
-      ],
-      "verdict": "not-a-clip",
-      "speaker": null,
-      "speaker_name": null,
-      "also_heard": [],
-      "origin": null,
-      "reason": "This is the same Ridge sponsor read by the host in both episodes. It is advertising, not part of either conversation.",
-      "model": "opus"
-    },
-    {
-      "id": "fpUa3xJN64Q-5266",
-      "text": "what would you guys pick new car or a stack of cash well enter the competition for free at ridge com and if you grab any gear during the sweep stakes you can get extra entries into the draw you should totally do that because their wallets are awesome ready to upgrade your wallet and maybe your ride for a limited time head to ridge com and use code cosmic at checkout for 10 off your order and a cha",
-      "occurrences": [
-        {
-          "episode": "fpUa3xJN64Q",
-          "from_s": 5266.0,
-          "to_s": 5314.0,
-          "words": 136
-        },
-        {
-          "episode": "lcaY-rd9Dhc",
-          "from_s": 4714.0,
-          "to_s": 4762.0,
-          "words": 136
-        }
-      ],
-      "verdict": "not-a-clip",
-      "speaker": null,
-      "speaker_name": null,
-      "also_heard": [],
-      "origin": null,
-      "reason": "This is the closing part of the host's Ridge sponsor read; the wording differs slightly ('because' vs 'cuz'). It is a sponsor read, not a clip.",
-      "model": "opus"
-    },
-    {
       "id": "fyX8V1XXmQM-1142",
       "text": "good old san jose a woman had seen something over her house it was a big",
       "occurrences": [
@@ -18798,34 +20049,6 @@
         "from_s": 1142.0
       },
       "reason": "In the Vallee episode the passage sits inside Vallee's own first-person story. In the Grusch episode Michels introduces it with 'Jacques Vallee describes a woman in San Jose...' and then the clip is played.",
-      "model": "opus"
-    },
-    {
-      "id": "fyX8V1XXmQM-1190",
-      "text": "say this is you know you have a 2d universe and this is a 3d object if it intersects you're just going to see a sliver of it so you'll just",
-      "occurrences": [
-        {
-          "episode": "fyX8V1XXmQM",
-          "from_s": 1190.0,
-          "to_s": 1200.0,
-          "words": 31
-        },
-        {
-          "episode": "kRO5jOa06Qw",
-          "from_s": 4967.0,
-          "to_s": 4978.0,
-          "words": 31
-        }
-      ],
-      "verdict": "clip",
-      "speaker": "jesse-michels",
-      "speaker_name": "Jesse Michels",
-      "also_heard": [],
-      "origin": {
-        "episode": "fyX8V1XXmQM",
-        "from_s": 1190.0
-      },
-      "reason": "In the Vallee episode this informal remark, which sounds like Jesse, reacts directly to Vallee's 'why is the inside bigger than the outside'. In the Grusch episode it sits in a montage, between a Carl Sagan clip and the Vallee clip.",
       "model": "opus"
     },
     {
@@ -19469,36 +20692,6 @@
       "model": "opus"
     },
     {
-      "id": "iPxbILOMQ08-2843",
-      "text": "you think they said don't come back without permission well armstrong arm armstrong was overheard at a party saying that really what party uh some party in washington dc with big wigs and several people said that that he said that",
-      "occurrences": [
-        {
-          "episode": "iPxbILOMQ08",
-          "from_s": 2843.0,
-          "to_s": 2855.0,
-          "words": 41
-        },
-        {
-          "episode": "uVVqFg2v7ro",
-          "from_s": 2239.0,
-          "to_s": 2253.0,
-          "words": 40
-        }
-      ],
-      "verdict": "clip",
-      "speaker": "steve-coburn",
-      "speaker_name": "Steve Coburn",
-      "also_heard": [
-        "jesse-michels"
-      ],
-      "origin": {
-        "episode": "iPxbILOMQ08",
-        "from_s": 2843.0
-      },
-      "reason": "In occurrence 1 this is a live exchange with '>>' turns: Coburn's claim about the grays, the host's questions, and Coburn carrying on ('that's hearsay'). In occurrence 2 the host's narration about apocryphal Armstrong stories leads into it, and his narration picks up again afterwards ('And then you have Edgar Mitchell').",
-      "model": "opus"
-    },
-    {
       "id": "iQOibpIDx-4-0",
       "text": "were there actually updates in physics maybe mid century that were not disclosed to the public",
       "occurrences": [
@@ -19695,6 +20888,34 @@
         "from_s": 2374.0
       },
       "reason": "In occurrence 2 Brandenburg tells his own story in a continuous account, and goes on after the passage ('I wept like a child'). In occurrence 1 the host describes 'one friend of mine' who thinks there was a nuclear holocaust on Mars, and the clip is cut in mid-sentence.",
+      "model": "opus"
+    },
+    {
+      "id": "jMJDFndJAwc-2275",
+      "text": "same goes for the doctor and the military officers they had no reason to make it up",
+      "occurrences": [
+        {
+          "episode": "jMJDFndJAwc",
+          "from_s": 2275.0,
+          "to_s": 2280.0,
+          "words": 17
+        },
+        {
+          "episode": "nqLnEVcZ8vE",
+          "from_s": 4314.0,
+          "to_s": 4320.0,
+          "words": 17
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "aldo-rebelo",
+      "speaker_name": "Aldo Rebelo",
+      "also_heard": [],
+      "origin": {
+        "episode": "nqLnEVcZ8vE",
+        "from_s": 4314.0
+      },
+      "reason": "In occurrence 1 Michels introduces it with 'I interviewed the Brazilian defense minister and he was like yeah I think this happened' and a >> opens the clip; in occurrence 2 it closes the minister's longer answer to the question 'Do you believe him?'.",
       "model": "opus"
     },
     {
@@ -19978,6 +21199,36 @@
         "from_s": 5504.0
       },
       "reason": "Grusch talks about plants and Wi-Fi routers, with Jesse interjecting 'Oh yeah', inside the Grusch interview. In the Buhler episode, the host's narration about Montagnier resumes right after the clip.",
+      "model": "opus"
+    },
+    {
+      "id": "lcaY-rd9Dhc-7306",
+      "text": "we're out in the desert late at night and we see my mouth dropped open four lights slowly descending no way",
+      "occurrences": [
+        {
+          "episode": "lcaY-rd9Dhc",
+          "from_s": 7306.0,
+          "to_s": 7320.0,
+          "words": 21
+        },
+        {
+          "episode": "wE_hmeP-Q30",
+          "from_s": 4410.0,
+          "to_s": 4423.0,
+          "words": 21
+        }
+      ],
+      "verdict": "clip",
+      "speaker": "jeffrey-mishlove",
+      "speaker_name": "Jeffrey Mishlove",
+      "also_heard": [
+        "jesse-michels"
+      ],
+      "origin": {
+        "episode": "lcaY-rd9Dhc",
+        "from_s": 7306.0
+      },
+      "reason": "In occurrence 1 Mishlove tells the desert story in a running conversation, Michels reacts 'No way' and Mishlove answers 'Yes, in front of us'; in occurrence 2 Michels recalls having Mishlove on his show and a >> opens the replayed first-person passage before he resumes in the third person.",
       "model": "opus"
     },
     {

@@ -1,0 +1,56 @@
+{
+  "id": "puharich-s-paranoid-legal-pad-of-suspicious-contacts-1995",
+  "title": "Puharich's paranoid legal pad of suspicious contacts",
+  "era": "nineties",
+  "years": {
+    "from": 1995,
+    "to": 1995
+  },
+  "place": null,
+  "place_text": "Reynolds estate, North Carolina",
+  "coordinates": null,
+  "kind": "document",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 7102.0,
+      "to_s": 7111.0,
+      "teller": "greg-malatzi",
+      "quote": "in\nhis final years, he had this legal pad\nand he wrote um all these like journals",
+      "kind": "researcher",
+      "cites": [
+        "andrija-puharich"
+      ],
+      "documents": [
+        "puharich-legal-pad-notes"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

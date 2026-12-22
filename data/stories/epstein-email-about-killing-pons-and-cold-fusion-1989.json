@@ -101,36 +101,63 @@
         "place_text": "unspecified",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5963.0,
+      "to_s": 5972.0,
+      "teller": "jason-simosa",
+      "quote": "And also said that he was like lobbying the government not to fund research into this science, right? That was part of the trail and said he met with the head of the Mormon Church as part of this.",
+      "kind": "researcher",
+      "cites": [
+        "jeffrey-epstein"
+      ],
+      "documents": [
+        "epstein-email"
+      ],
+      "difference": "Adds that Epstein said he lobbied the government not to fund the research and met the head of the Mormon Church as part of it.",
+      "link_reason": "Both refer to the Epstein email in which he claims to have 'killed' Pons over cold fusion.",
+      "as_told": {
+        "title": "Epstein says he killed Pons and lobbied against funding",
+        "years": {
+          "from": 1990,
+          "to": 1999
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.7,
+  "score": 2.2,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 0,
+    "researcher": 1,
     "host": 1,
     "documents": 0,
     "credited_documents": 3,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "researcher",
     "tellers": [
+      "jason-simosa",
       "jesse-michels"
     ],
     "episodes": [
       "CiQTBOQ1dTg",
+      "M6tnYsvAD8g",
       "d9tdJ2SkBKQ",
       "kccrkCGGzX4",
       "yGtVzBbUvx4"
     ]
   },
-  "attestation": 0.85,
-  "tier": "told-once",
+  "attestation": 1.1,
+  "tier": "well-attested",
   "plain": "Jeffrey Epstein is said to have bragged in an email that \"I killed Pons\", meaning Stanley Pons and Martin Fleischmann, the two chemists who claimed in 1989 to have made cold fusion work, that is, nuclear energy produced at room temperature. Michels brings it up himself on four episodes, citing the Epstein emails, which would mean Epstein helped bury a possible new energy source. In one telling he adds, crediting the journalist Whitney Webb and her book One Nation Under Blackmail, that Epstein sold PROMIS, software from Sandia National Labs that Michels says siphoned off American nuclear secrets."
 }

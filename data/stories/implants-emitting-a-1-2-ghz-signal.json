@@ -1,0 +1,52 @@
+{
+  "id": "implants-emitting-a-1-2-ghz-signal",
+  "title": "Implants emitting a 1.2 GHz signal",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "not stated",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 3885.0,
+      "to_s": 3895.0,
+      "teller": "jesse-michels",
+      "quote": "you can actually detect a signal and often the signal is 1.2 GHz, which uh, cuts through the atmosphere of the Earth",
+      "kind": "host",
+      "cites": [
+        "steve-coburn",
+        "roger-leir"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.2,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.1,
+  "tier": "told-once"
+}

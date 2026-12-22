@@ -25,11 +25,36 @@
       "documents": [
         "fdr-letter"
       ]
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6323.0,
+      "to_s": 6335.0,
+      "teller": "jason-simosa",
+      "quote": "even FDR would come back in the mid-thirties, 1930s, and write to a friend saying that the government's been controlled by financial interests for 100 years",
+      "kind": "researcher",
+      "cites": [
+        "fdr"
+      ],
+      "documents": [
+        "fdr-letter-to-a-friend"
+      ],
+      "difference": "Says mid-1930s, to a friend, that government had been controlled for 100 years, without mentioning Andrew Jackson.",
+      "link_reason": "Both are FDR writing that financial interests had long controlled the US government.",
+      "as_told": {
+        "title": "FDR's letter on financial control of government",
+        "years": {
+          "from": 1930,
+          "to": 1939
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -40,7 +65,7 @@
     "researcher": 1,
     "host": 0,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
@@ -48,10 +73,11 @@
       "jason-simosa"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "kccrkCGGzX4"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.75,
   "tier": "told-once",
-  "plain": "Franklin Roosevelt is said to have written or said, sometime in the 1930s, that financial interests had owned America since the days of President Andrew Jackson. The researcher Jason Simosa brings this up with Michels, saying it was \"a conversation or letter\" but naming neither one. He uses it to argue that hidden money and power have shaped the country for a long time."
+  "plain": "Franklin Roosevelt is said to have written or said, sometime in the 1930s, that financial interests had owned America since the days of President Andrew Jackson. The researcher Jason Samosa brings this up with Michels, saying it was \"a conversation or letter\" but naming neither one. He uses it to argue that hidden money and power have shaped the country for a long time."
 }

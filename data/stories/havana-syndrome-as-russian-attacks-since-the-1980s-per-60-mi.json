@@ -68,6 +68,29 @@
         "place_text": "worldwide diplomatic posts",
         "story_kind": "theory"
       }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 837.0,
+      "to_s": 848.0,
+      "teller": "jesse-michels",
+      "quote": "all sorts of diplomats and ambassadors in different countries are saying that they are feeling kind of vestibular destabilization, migraines, ringing in the ears, that sort of thing.",
+      "kind": "host",
+      "cites": [
+        "der-spiegel",
+        "60-minutes"
+      ],
+      "documents": [
+        "der-spiegel-60-minutes-report"
+      ],
+      "difference": "Stresses the symptoms reported by diplomats and ambassadors (vestibular disturbance, migraines, ringing ears), and the quoted words name neither Russia nor the 1980s.",
+      "link_reason": "Both relay the 60 Minutes and Der Spiegel piece on Havana syndrome affecting US officials abroad, told by the same host.",
+      "as_told": {
+        "title": "Havana Syndrome among diplomats",
+        "years": null,
+        "place_text": "Various countries",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -113,7 +136,7 @@
     }
   ],
   "tags": [],
-  "score": 2.3,
+  "score": 2.8,
   "profile": {
     "independent_tellers": 2,
     "firsthand": 0,
@@ -124,7 +147,7 @@
     "researcher": 0,
     "host": 1,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "official",
@@ -135,10 +158,11 @@
     "episodes": [
       "5udx_SDdL3Y",
       "K4gYHs84BIc",
-      "jMCavr3dVP0"
+      "jMCavr3dVP0",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 1.15,
+  "attestation": 1.4,
   "tier": "well-attested",
   "plain": "The claim is that Havana syndrome comes from Russian attacks on Americans going back to the 1980s. Havana syndrome is the name for sudden, unexplained headaches, dizziness and brain injuries reported by US diplomats and spies. Michels says a recent 60 Minutes piece, made with the German magazine Der Spiegel, laid this out. A former senior NSA official named Eric Haseltine refers to the same 60 Minutes interview: \"if it's the Russians doing it to us, that's an act of war.\" In a later episode Michels tells it in his own words, crediting the CIA and the NSA. There he says \"Russia and microwave weaponry\" are behind it, puts it in the last couple of years and leaves out the 1980s. All three tellings rest on the news report rather than on anything the tellers saw. If true, a foreign power would have been quietly harming American officials for decades."
 }

@@ -69,6 +69,29 @@
         "place_text": "Apollo 14",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 5433.0,
+      "to_s": 5438.0,
+      "teller": "jesse-michels",
+      "quote": "said that the ride from Apollo XIV cracked him wide open.",
+      "kind": "host",
+      "cites": [
+        "edgar-mitchell"
+      ],
+      "documents": [],
+      "difference": "Calls the experience samadhi and says the ride 'cracked him wide open'.",
+      "link_reason": "Both describe Edgar Mitchell's transformative experience on the return journey from the Moon on Apollo 14.",
+      "as_told": {
+        "title": "Edgar Mitchell's samadhi on the return from the moon",
+        "years": {
+          "from": 1971,
+          "to": 1971
+        },
+        "place_text": "Space, returning from the moon",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -103,6 +126,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "bVhSPH2A5Vw",
       "jyTKETcxj0M",
       "uVVqFg2v7ro"

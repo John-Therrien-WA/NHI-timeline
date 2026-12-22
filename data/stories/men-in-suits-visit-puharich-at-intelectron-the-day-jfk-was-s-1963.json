@@ -23,6 +23,29 @@
         "melanie"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 6829.0,
+      "to_s": 6846.0,
+      "teller": "greg-malatzi",
+      "quote": "the day\nof the assassination or the next day,\nwithin 24 hours, these men in suits, you\nknow, kind of showed up, went into the\noffice, closed the door, something\nseemed serious, left.",
+      "kind": "secondhand",
+      "cites": [
+        "an-unnamed-assistant-of-puharich-at-inte"
+      ],
+      "documents": [],
+      "difference": "Allows that it was the day of the assassination or the next day, and adds that something seemed serious before they left.",
+      "link_reason": "Both tell of men in suits coming to Puharich's Intelectron office around the JFK assassination and going behind a closed door.",
+      "as_told": {
+        "title": "Men in suits visit Puharich's company after the JFK assassination",
+        "years": {
+          "from": 1963,
+          "to": 1963
+        },
+        "place_text": "Intelectron office",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -46,10 +69,11 @@
       "greg-malatzi"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 0.5,
   "tier": "told-once",
-  "plain": "On the day President Kennedy was shot in 1963, men in suits are said to have walked into the New York offices of Intelectron, a company linked to the researcher Puharich, and gone straight into Puharich's office. The researcher Greg Malatzi tells Michels he heard this from a woman named Melanie, who says she was working at Intelectron that day and saw them. Puharich is the scientist the episode describes as tied to the CIA and as having contacted an alien council."
+  "plain": "On the day President Kennedy was shot in 1963, men in suits are said to have walked into the New York offices of Intelectron, a company linked to the researcher Puharich, and gone straight into Puharich's office. The researcher Greg Mallozzi tells Michels he heard this from a woman named Melanie, who says she was working at Intelectron that day and saw them. Puharich is the scientist the episode describes as tied to the CIA and as having contacted an alien council."
 }

@@ -436,6 +436,30 @@
         "place_text": "Magenta, Italy",
         "story_kind": "crash-retrieval"
       }
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5597.0,
+      "to_s": 5612.0,
+      "teller": "jason-simosa",
+      "quote": "the story is that something crashed in Magenta in 1933. Some sort of non-human craft, presumably. Um Mussolini orders lockdown, sets up a panel which is run by Guglielmo Marconi.",
+      "kind": "researcher",
+      "cites": [
+        "guglielmo-marconi",
+        "mussolini"
+      ],
+      "documents": [],
+      "difference": "Adds that Mussolini ordered a lockdown and set up a panel run by Guglielmo Marconi, told cautiously as 'the story is'.",
+      "link_reason": "Both tell of a non-human craft coming down at Magenta in 1933 under Mussolini. The Magenta crash story holds the general account, while the RS33 and Marconi-belief stories each cover one part of it.",
+      "as_told": {
+        "title": "Magenta 1933 crash and Marconi's panel",
+        "years": {
+          "from": 1933,
+          "to": 1933
+        },
+        "place_text": "Magenta, Italy",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [
@@ -451,15 +475,15 @@
     }
   ],
   "tags": [],
-  "score": 2.6,
+  "score": 3.1,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 3,
     "firsthand": 0,
     "official_records": 1,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
@@ -468,6 +492,7 @@
     "strongest_kind": "official",
     "tellers": [
       "david-grusch",
+      "jason-simosa",
       "robert-salas"
     ],
     "episodes": [
@@ -480,13 +505,14 @@
       "ABw7EsWh2Us",
       "C4rSj5Aum7w",
       "CiQTBOQ1dTg",
+      "M6tnYsvAD8g",
       "WBTqsbwJyqU",
       "nTiFs8LudUo",
       "xnxasfyHtfo",
       "yAvD5UTziTo"
     ]
   },
-  "attestation": 1.3,
+  "attestation": 1.55,
   "tier": "well-attested",
   "plain": "The story is that a flying disc crashed near Magenta, in the Lombardy region of Italy, in 1933, and that Mussolini's government took it. Harold Malmgren, a former presidential advisor, tells Michels that Richard Bissell told him about it. Michels describes Bissell as the CIA's number two and the founder of Area 51. Malmgren says Bissell told him \"this didn't start last week\" and mentioned \"1933 Magenta.\" David Grusch, a former intelligence officer turned UFO whistleblower, tells it himself. He calls it \"the first recovery in Europe\", says a partially intact vehicle was found, and says the Italian government kept it at a secure air base until 1944 or 1945. Michels, retelling Grusch and others, says the disc was 10 to 12 meters across, came down in June 1933, and was covered by a Fascist press blackout. He also says it passed through the Vatican and was moved to the US under Franklin Roosevelt. In one episode he places the crash, unsure, near Bologna, and in another he calls the whole account hypothetical. Robert Salas, a former Air Force officer, points to a new book by a researcher named Roberto Pinotti, which he says documents the crash. He also says Mussolini put the radio inventor Guglielmo Marconi in charge of studying it. If true, the hidden recovery of crashed craft would go back to before World War II."
 }

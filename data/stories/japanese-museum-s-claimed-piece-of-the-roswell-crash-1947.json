@@ -23,6 +23,30 @@
         "takano-josen"
       ],
       "documents": []
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 3070.0,
+      "to_s": 3075.0,
+      "teller": "takano-josen",
+      "quote": "Uh this is a uh Roswell material.",
+      "kind": "firsthand",
+      "cites": [
+        "takiharu-mikami",
+        "walter-haut"
+      ],
+      "documents": [],
+      "difference": "Told firsthand by Takano, naming Cosmo Isle in Hakui and crediting Takiharu Mikami and Walter Haut.",
+      "link_reason": "Both concern the fragment Takano Josen holds at his Japanese museum and claims is from the Roswell crash.",
+      "as_told": {
+        "title": "Roswell fragment displayed at Cosmo Isle",
+        "years": {
+          "from": 1947,
+          "to": 1947
+        },
+        "place_text": "New Mexico; Cosmo Isle, Hakui",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [
@@ -190,13 +214,14 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
-      "jesse-michels"
+      "takano-josen"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "nRKNVFQBi38"
     ]
   },

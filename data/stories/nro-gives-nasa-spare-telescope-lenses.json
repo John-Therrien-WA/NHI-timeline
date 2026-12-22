@@ -1,0 +1,51 @@
+{
+  "id": "nro-gives-nasa-spare-telescope-lenses",
+  "title": "NRO gives NASA spare telescope lenses",
+  "era": null,
+  "years": null,
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7231.0,
+      "to_s": 7237.0,
+      "teller": "jason-simosa",
+      "quote": "the NRO comes to NASA and says, oh hey, take these extra lenses. We don't need them anymore.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [
+        "an-obscure-article"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

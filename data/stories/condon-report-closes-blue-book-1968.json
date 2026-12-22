@@ -109,6 +109,29 @@
       "kind": "official",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4752.0,
+      "to_s": 4770.0,
+      "teller": "jonathan-caplan",
+      "quote": "this is of course the committee that in 1969 reported and stopped closed down Blue Book and the USAF investigation into UFOs publicly. And it said, look, it was exhorting teachers to say, do not let your students read books about UFOs.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [
+        "condon-report"
+      ],
+      "difference": "Adds that the committee told teachers not to let students read books about UFOs.",
+      "link_reason": "Both are the Condon Committee's report ending the Air Force's Project Blue Book investigation.",
+      "as_told": {
+        "title": "Condon Committee closes Blue Book and discourages UFO reading",
+        "years": {
+          "from": 1969,
+          "to": 1969
+        },
+        "place_text": "United States",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [
@@ -121,18 +144,28 @@
       "story": "bryce-dewitt-paper-on-superconductors-and-gravitational-drag-1968",
       "relation": "same-event",
       "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "blue-book-closed-in-1969-citing-condon",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "national-underwater-reconnaissance-office-established-1969",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
     }
   ],
   "tags": [],
-  "score": 5.8,
+  "score": 6.3,
   "profile": {
-    "independent_tellers": 3,
+    "independent_tellers": 4,
     "firsthand": 1,
     "official_records": 1,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 0,
+    "researcher": 1,
     "host": 1,
     "documents": 2,
     "credited_documents": 0,
@@ -142,15 +175,17 @@
     "tellers": [
       "edward-condon",
       "jesse-michels",
+      "jonathan-caplan",
       "us-air-force"
     ],
     "episodes": [
       "A2-y_HasHEw",
       "_bM9eAtCOGw",
+      "jMJDFndJAwc",
       "uVVqFg2v7ro"
     ]
   },
-  "attestation": 2.9,
+  "attestation": 3.15,
   "tier": "well-attested",
   "plain": "The Condon report, a University of Colorado study of UFO reports led by Edward Condon and dated 31 October 1968, is said to have ended Project Blue Book, the US Air Force's UFO study of the 1950s and 60s. Michels tells it himself several times: the report \"closed shop on Bluebook\" and explained away many cases in ordinary terms. Yet he says that if you read the substance, \"over 30% of cases were totally still unidentified\", a point he credits to J. Allen Hynek, an astronomer who worked on the Air Force project. He compares that with AARO, the Pentagon's present UFO office, which under its director Sean Kirkpatrick also left cases unexplained. The report's own conclusion is that \"nothing has come from the study of UFOs in the past 21 years that has added to scientific knowledge\". On closing Blue Book it gives only Condon's \"impression\" that the defense role could be done without \"a special unit such as Project Blue Book\", calling that \"a question for defense specialists\", so the report recommends and leaves the decision to others. An Air Force fact sheet of January 1985 says the Secretary of the Air Force ended Blue Book on December 17, 1969, based on \"an evaluation\" of the Colorado report and other reviews. Michels does not say where the report gives the share of over 30%, and the edition read here states no overall figure for unidentified cases, so the number is his reading of the cases rather than a line in the text.",
   "discussion": [
@@ -161,5 +196,8 @@
       "source": "https://files.ncas.org/condon/",
       "text": "The report, sent to the Air Force on 31 October 1968, did not itself close Blue Book: Condon gives as his \"impression\" that the defense function could be performed without \"a special unit such as Project Blue Book\" and calls that \"a question for defense specialists\". The tellers do not say where the report gives \"over 30%\" of cases as unidentified; the report's text read here (the NCAS edition) states no overall share of unidentified cases."
     }
+  ],
+  "aliases": [
+    "condon-committee-closes-blue-book-and-discourages-ufo-readin-1969"
   ]
 }

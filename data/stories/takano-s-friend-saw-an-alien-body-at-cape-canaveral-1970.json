@@ -1,0 +1,55 @@
+{
+  "id": "takano-s-friend-saw-an-alien-body-at-cape-canaveral-1970",
+  "title": "Takano's friend saw an alien body at Cape Canaveral",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1970,
+    "to": 1979
+  },
+  "place": null,
+  "place_text": "Cape Canaveral",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 5224.0,
+      "to_s": 5234.0,
+      "teller": "jesse-michels",
+      "quote": "he says a friend saw an alien body at Cape Canaveral, that this friend is an aerospace engineer who would never lie.",
+      "kind": "secondhand",
+      "cites": [
+        "takano-josen",
+        "unnamed-friend"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

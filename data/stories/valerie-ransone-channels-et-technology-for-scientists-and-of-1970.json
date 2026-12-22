@@ -1,0 +1,77 @@
+{
+  "id": "valerie-ransone-channels-et-technology-for-scientists-and-of-1970",
+  "title": "Valerie Ransone channels ET technology for scientists and officials",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1970,
+    "to": 1989
+  },
+  "place": "united-states",
+  "place_text": "United States",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 475.0,
+      "to_s": 495.0,
+      "teller": "greg-malatzi",
+      "quote": "She, you know, allegedly channeled information about certain extraterrestrial technologies that she claimed she was receiving and then, you know, giving that information to scientists and powerful people in technology and government",
+      "kind": "researcher",
+      "cites": [
+        "jacques-vallee"
+      ],
+      "documents": [
+        "forbidden-science"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "story": "vallee-suspects-ransone-s-channeling-was-a-cover-1970",
+      "relation": "variant",
+      "note": "It concerns the same Ransone channeling as telling 2, but claims Vallée suspected it was a cover for other work, where telling 2 presents it as channeled technology she passed on."
+    },
+    {
+      "story": "bill-moore-interviewed-t-townsend-brown-1970",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "owens-extorts-sports-team-owners-and-a-suicide-follows-1970",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "tessa-dick-says-philip-k-dick-believed-the-world-was-a-simul-1970",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

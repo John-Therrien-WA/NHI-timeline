@@ -335,6 +335,33 @@
         "place_text": "New Hampshire",
         "story_kind": "encounter"
       }
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 10370.0,
+      "to_s": 10384.0,
+      "teller": "steve-aspin",
+      "quote": "They'd already been, you know, outlier cases like the Hill case in um um Barney and Betty Hill in in New Hampshire in 19 61 that that John Fuller had written his book about.",
+      "kind": "researcher",
+      "cites": [
+        "john-fuller",
+        "barney-hill",
+        "betty-hill"
+      ],
+      "documents": [
+        "the-interrupted-journey"
+      ],
+      "difference": "Mentions John Fuller's book about the case, places it in New Hampshire, and frames it as an earlier outlier case.",
+      "link_reason": "Both tell of Betty and Barney Hill's 1961 abduction case; the story's tellings describe the event itself, and the other Hill stories cover narrower side claims such as human perpetrators, differing accounts or C.D. Jackson's visit.",
+      "as_told": {
+        "title": "Barney and Betty Hill abduction case",
+        "years": {
+          "from": 1961,
+          "to": 1961
+        },
+        "place_text": "New Hampshire",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [
@@ -357,7 +384,7 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 4,
+    "repetitions": 5,
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
@@ -365,6 +392,7 @@
       "clas-svahn"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "A2-y_HasHEw",
       "ABw7EsWh2Us",
       "C_Na1tI5qpw",

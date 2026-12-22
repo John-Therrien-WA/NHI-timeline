@@ -46,6 +46,31 @@
         "place_text": "Washington DC",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 5342.0,
+      "to_s": 5345.0,
+      "teller": "steve-coburn",
+      "quote": "Well, Armstrong Armstrong Armstrong was overheard at a party saying that.",
+      "kind": "secondhand",
+      "cites": [
+        "neil-armstrong"
+      ],
+      "documents": [],
+      "difference": "Told by an unnamed clip speaker, with the warning framed as not returning without permission.",
+      "link_reason": "Both tell of Neil Armstrong being overheard at a party saying they were told not to come back to the Moon.",
+      "as_told": {
+        "title": "Armstrong overheard saying not to return to the moon without permission",
+        "years": null,
+        "place_text": "A party; the moon",
+        "story_kind": "testimony"
+      },
+      "replay_of": {
+        "episode": "iPxbILOMQ08",
+        "from_s": 2836.0
+      },
+      "teller_was": "unnamed-clip-speaker"
     }
   ],
   "related": [
@@ -61,6 +86,11 @@
     },
     {
       "story": "ribicoff-mission-on-soviet-jewish-emigration-and-a-mossad-sh-1970",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "barbara-marx-hubbard-draws-willard-into-her-conferences-1970",
       "relation": "same-event",
       "note": "same years, place and kind (merge)"
     }
@@ -86,6 +116,7 @@
       "steve-coburn"
     ],
     "episodes": [
+      "NO-z5BaM61U",
       "iPxbILOMQ08",
       "uVVqFg2v7ro"
     ]

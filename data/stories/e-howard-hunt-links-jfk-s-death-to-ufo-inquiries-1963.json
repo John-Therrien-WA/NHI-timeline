@@ -143,6 +143,30 @@
         "place_text": "Dallas",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 3320.0,
+      "to_s": 3327.0,
+      "teller": "jonathan-caplan",
+      "quote": "Kennedy was\nkilled because he's about to reveal the\nalien presence.",
+      "kind": "secondhand",
+      "cites": [
+        "douglas-caddy",
+        "e-howard-hunt"
+      ],
+      "documents": [],
+      "difference": "Specifies that Kennedy was about to reveal the alien presence.",
+      "link_reason": "Both are E. Howard Hunt telling Douglas Caddy that Kennedy was killed over the alien presence.",
+      "as_told": {
+        "title": "Howard Hunt tells Douglas Caddy Kennedy was killed for planning to reveal aliens",
+        "years": {
+          "from": 1963,
+          "to": 1975
+        },
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -158,14 +182,14 @@
     }
   ],
   "tags": [],
-  "score": 1.0,
+  "score": 2.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 2,
     "researcher": 0,
     "host": 0,
     "documents": 0,
@@ -174,7 +198,8 @@
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
-      "jesse-michels"
+      "jesse-michels",
+      "jonathan-caplan"
     ],
     "episodes": [
       "09KP8XVf5nY",
@@ -182,10 +207,11 @@
       "9QMrhcpJq8I",
       "DPmO-2E7Ayg",
       "TH10mD9hQas",
-      "Y7PLeu5rTv4"
+      "Y7PLeu5rTv4",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-once",
+  "attestation": 1.0,
+  "tier": "told-by-several",
   "plain": "President Kennedy was killed in 1963 at least partly over UFOs, according to a former CIA officer named E. Howard Hunt, who claimed some part in the assassination; Michels repeats this across several episodes as something others reported Hunt saying. In some tellings Hunt said it to his son, Saint John Hunt, while in others a lawyer named Douglas Caddy kept pressing Hunt about what the murder was really about until Hunt answered that it was about \"the alien presence\", perhaps as he was dying, an account Michels credits to the online interviewer Dark Journalist. If true, a president was killed in part over a secret about non-human visitors."
 }

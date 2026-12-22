@@ -1,0 +1,69 @@
+{
+  "id": "boac-stratocruiser-flying-saucer-sighting-reported-by-captai",
+  "title": "BOAC Stratocruiser flying saucer sighting reported by Captain Howard",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Flight from New York",
+  "coordinates": null,
+  "kind": "sighting",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 322.0,
+      "to_s": 334.0,
+      "teller": "jonathan-caplan",
+      "quote": "And there was a case involving a plane\ncoming from New York. And\nflying saucer had\nsighted by the passengers and the pilot\non that plane.",
+      "kind": "secondhand",
+      "cites": [
+        "captain-howard"
+      ],
+      "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 347.0,
+      "to_s": 356.0,
+      "teller": "captain-howard",
+      "quote": "10 of us, the entire crew and some of\nthe passengers watched this object\nfor 18 minutes.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Given in the captain's own words, adding that ten people, the whole crew and some passengers, watched the object for 18 minutes.",
+      "link_reason": "This is the captain's own account of the same object seen by crew and passengers on the BOAC flight from New York in telling 2.",
+      "as_told": {
+        "title": "Captain's account of an object watched for 18 minutes",
+        "years": null,
+        "place_text": "Aboard a BOAC flight from New York",
+        "story_kind": "sighting"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 1,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "captain-howard"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

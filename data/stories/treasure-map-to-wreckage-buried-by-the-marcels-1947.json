@@ -1,0 +1,57 @@
+{
+  "id": "treasure-map-to-wreckage-buried-by-the-marcels-1947",
+  "title": "Treasure map to wreckage buried by the Marcels",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1947,
+    "to": 1947
+  },
+  "place": null,
+  "place_text": "Near the Marcel home",
+  "coordinates": null,
+  "kind": "crash-retrieval",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 5279.0,
+      "to_s": 5289.0,
+      "teller": "jesse-michels",
+      "quote": "He said that Jesse Marcel and Jesse Marcel Jr. dug a hole near their home and buried some of the remaining Roswell wreckage.",
+      "kind": "secondhand",
+      "cites": [
+        "takano-josen",
+        "jesse-marcel-jr"
+      ],
+      "documents": [
+        "treasure-map"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.75,
+  "tier": "told-once"
+}

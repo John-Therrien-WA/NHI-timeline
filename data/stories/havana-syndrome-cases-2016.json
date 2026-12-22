@@ -1,0 +1,52 @@
+{
+  "id": "havana-syndrome-cases-2016",
+  "title": "Havana Syndrome cases",
+  "era": "aatip",
+  "years": {
+    "from": 2016,
+    "to": 2016
+  },
+  "place": null,
+  "place_text": "US embassy in Cuba and worldwide",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6252.0,
+      "to_s": 6261.0,
+      "teller": "unidentified-news-reporter",
+      "quote": "2016 officials at the US embassy in Cuba started reporting head pressure, ear pain, dizziness, and nausea, and they they couldn't explain it.",
+      "kind": "journalist",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.2,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 1,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "journalist",
+    "tellers": [
+      "unidentified-news-reporter"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.6,
+  "tier": "told-once"
+}

@@ -23,6 +23,29 @@
         "freddy-snyder"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 7209.0,
+      "to_s": 7213.0,
+      "teller": "jesse-michels",
+      "quote": "Carl Grilmer at JPL, Caltech, who",
+      "kind": "host",
+      "cites": [
+        "carl-grillmair"
+      ],
+      "documents": [],
+      "difference": "Only names him and his Caltech/JPL affiliation among the missing-scientist cases, without recounting the killing.",
+      "link_reason": "Both concern the case of the Caltech/JPL astronomer Carl Grillmair, raised among the suspicious scientist cases.",
+      "as_told": {
+        "title": "Carl Grillmair among the missing-scientist cases",
+        "years": {
+          "from": 2020,
+          "to": 2029
+        },
+        "place_text": "Caltech / JPL",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -46,6 +69,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "wE_hmeP-Q30",
       "wlsQIbpEKSM"
     ]
   },

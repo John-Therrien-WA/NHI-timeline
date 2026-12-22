@@ -71,6 +71,29 @@
         "place_text": "United States / Soviet Union",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 3562.0,
+      "to_s": 3574.0,
+      "teller": "jesse-michels",
+      "quote": "there is\nliterally language between you know the\nUS and the Soviets in 1971 saying um you\nknow we have to coordinate\non unknowns in our airspace",
+      "kind": "host",
+      "cites": [],
+      "documents": [
+        "salt-i-treaty"
+      ],
+      "difference": "",
+      "link_reason": "Both are the language in the 1971 US-Soviet SALT talks or treaty about coordinating on unknowns in airspace.",
+      "as_told": {
+        "title": "SALT I language on unknowns in airspace",
+        "years": {
+          "from": 1971,
+          "to": 1971
+        },
+        "place_text": "United States and Soviet Union",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
@@ -96,6 +119,7 @@
     ],
     "episodes": [
       "09KP8XVf5nY",
+      "jMJDFndJAwc",
       "lbGE3EC6StE",
       "nTiFs8LudUo"
     ]

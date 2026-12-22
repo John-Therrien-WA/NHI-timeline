@@ -47,19 +47,40 @@
         "place_text": "United States",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7047.0,
+      "to_s": 7058.0,
+      "teller": "jason-simosa",
+      "quote": "the real purpose of this wasn't just to defend against intercontinental ballistic missiles, but also to create a new type of defense system against anomalous phenomena.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [],
+      "difference": "Frames the hidden aim as building a new type of defense system against anomalous phenomena, with no mention of back-door funding and no source credited.",
+      "link_reason": "Both claim that SDI had a hidden purpose of countering UAP beyond its public missile-defense role. The telling does not draw the Bluegill Triple Prime lineage of the other SDI story.",
+      "as_told": {
+        "title": "SDI as a defense against anomalous phenomena",
+        "years": {
+          "from": 1980,
+          "to": 1989
+        },
+        "place_text": "United States and space",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 1.5,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 1,
-    "researcher": 0,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
@@ -67,13 +88,15 @@
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
+      "jason-simosa",
       "uapgerb"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "nTiFs8LudUo"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-once",
+  "attestation": 0.75,
+  "tier": "told-by-several",
   "plain": "Ronald Reagan's Strategic Defense Initiative, the missile defence plan announced in 1983, was likely a back door to pay for secret programmes on UAP, the official term for unidentified flying objects, and to act \"offensively against UAP\". That is the view of a researcher who goes by UAPGerb, speaking to Michels. He gives it once as his own reading of the history, without naming a source. He gives it once as something he heard from unnamed sources during his projects. If true, it would mean a famous Cold War weapons plan also hid money and a military aim aimed at unknown craft."
 }

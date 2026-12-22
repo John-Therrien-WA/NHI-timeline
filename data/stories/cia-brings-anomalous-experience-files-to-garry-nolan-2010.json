@@ -47,6 +47,33 @@
         "place_text": "not stated",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 1644.0,
+      "to_s": 1654.0,
+      "teller": "gary-nolan",
+      "quote": "When I got involved, the CIA came to my office and then they showed me MRIs of some of these people. And most of those people had interactions with UFOs.",
+      "kind": "firsthand",
+      "cites": [
+        "kit-green"
+      ],
+      "documents": [],
+      "difference": "Told firsthand by Nolan, specifying that the CIA showed him MRIs at his office and crediting Kit Green.",
+      "link_reason": "Both are Garry Nolan's account of the CIA coming to him with cases of people who had anomalous or UFO experiences, in the mid-2010s.",
+      "as_told": {
+        "title": "CIA brings Nolan MRIs of people who had UFO interactions",
+        "years": {
+          "from": 2015,
+          "to": 2016
+        },
+        "place_text": "Nolan's office",
+        "story_kind": "program"
+      },
+      "replay_of": {
+        "episode": "dzTZbSNsKV8",
+        "from_s": 342.0
+      }
     }
   ],
   "related": [
@@ -77,30 +104,31 @@
     }
   ],
   "tags": [],
-  "score": 0.2,
+  "score": 2.0,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 0,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 0,
-    "host": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "firsthand",
     "tellers": [
-      "jesse-michels"
+      "gary-nolan"
     ],
     "episodes": [
       "aa9Xx5wI8Rw",
-      "dnnpyNuPdXs"
+      "dnnpyNuPdXs",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 1.0,
   "tier": "told-once",
   "plain": "The CIA came to a Stanford scientist named Garry Nolan with files on people who had had strange, unexplained experiences, according to Michels, who says the agency told Nolan \"we have these files of people who've had all these anomalous experiences.\" Michels tells it himself on two episodes, once dating the approach to around 2016 and framing it as being about the bodily effects of encounters with UAP, short for unidentified anomalous phenomena, the official term for UFOs. If true, it would mean the CIA was quietly studying the health effects of such encounters."
 }

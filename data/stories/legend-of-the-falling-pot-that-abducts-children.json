@@ -1,0 +1,49 @@
+{
+  "id": "legend-of-the-falling-pot-that-abducts-children",
+  "title": "Legend of the falling pot that abducts children",
+  "era": null,
+  "years": null,
+  "place": "japan",
+  "place_text": "Japan",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 4354.0,
+      "to_s": 4363.0,
+      "teller": "takano-josen",
+      "quote": "大きな 鍋 が 降っ て き て 子供 たち が さらわ れ るっていう 話 が 残っ てる ん です よ。",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "takano-josen"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

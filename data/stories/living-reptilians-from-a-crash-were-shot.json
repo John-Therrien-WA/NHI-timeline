@@ -13,38 +13,68 @@
       "episode": "1F7DHbSbgbQ",
       "from_s": 2458.0,
       "to_s": 2466.0,
-      "teller": "unidentified-clip-speaker",
+      "teller": "david-grusch",
       "quote": ">> Do you know what supposedly happened to those living reptilians from the crash? >> Uh uh deceased. They were killed.",
       "kind": "secondhand",
       "cites": [],
-      "documents": []
+      "documents": [],
+      "replay_of": {
+        "outside": true
+      },
+      "teller_was": "unidentified-clip-speaker"
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 6555.0,
+      "to_s": 6562.0,
+      "teller": "david-grusch",
+      "quote": "Uh deceased. They were killed. >> They were killed? So we killed them? >> Yeah. >> Did we shoot them? >> Yeah.",
+      "kind": "official",
+      "cites": [
+        "joe-rogan"
+      ],
+      "documents": [
+        "joe-rogan-interview-with-david-grusch"
+      ],
+      "difference": "Names David Grusch as the speaker, on Joe Rogan's podcast, where the story has an unidentified clip speaker.",
+      "link_reason": "Both say living reptilians recovered from a crash were killed by being shot.",
+      "as_told": {
+        "title": "Grusch: reptilians from a crash were shot",
+        "years": null,
+        "place_text": "Not stated",
+        "story_kind": "crash-retrieval"
+      },
+      "replay_of": {
+        "outside": true
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 2.1,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
-    "official_records": 0,
+    "official_records": 1,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "official",
     "tellers": [
-      "unidentified-clip-speaker"
+      "david-grusch"
     ],
     "episodes": [
-      "1F7DHbSbgbQ"
+      "1F7DHbSbgbQ",
+      "4zd4LhS1WpM"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 1.05,
   "tier": "told-once",
   "plain": "Reptile-like beings are said to have come out of a crashed craft alive and then been killed. In a clip played on the show, a speaker who is not identified is asked what happened to \"those living reptilians from the crash\" and answers, \"deceased. They were killed,\" passing on what someone else had told them. If true, it would mean living beings were recovered from a crash and then deliberately killed."
 }

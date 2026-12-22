@@ -17,36 +17,58 @@
       "quote": "I think there's a story that something landed on one of his properties. >> Wow. >> And his gardener saw it.",
       "kind": "researcher",
       "cites": [
-        "louis-mountbatten"
+        "lord-louis-mountbatten"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 707.0,
+      "to_s": 715.0,
+      "teller": "jonathan-caplan",
+      "quote": "And a craft was supposed to have landed\non his estate at Broadlands and to have\nbeen seen by the gardener.",
+      "kind": "secondhand",
+      "cites": [
+        "lord-louis-mountbatten"
+      ],
+      "documents": [],
+      "difference": "Names the property as the Broadlands estate.",
+      "link_reason": "Both say a craft landed on a Mountbatten property and was seen by his gardener.",
+      "as_told": {
+        "title": "Craft said to have landed on Mountbatten's Broadlands estate",
+        "years": null,
+        "place_text": "Broadlands estate, England",
+        "story_kind": "sighting"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.5,
+  "score": 1.5,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "secondhand",
     "tellers": [
-      "jason-simosa"
+      "jason-simosa",
+      "jonathan-caplan"
     ],
     "episodes": [
+      "jMJDFndJAwc",
       "kccrkCGGzX4"
     ]
   },
-  "attestation": 0.25,
-  "tier": "told-once",
-  "plain": "Something is said to have landed on one of the estates of the British aristocrat Louis Mountbatten, and his gardener supposedly saw it. A researcher named Jason Simosa mentions this to Michels in passing and hedges it, saying 'I think there's a story', with no source given."
+  "attestation": 0.75,
+  "tier": "told-by-several",
+  "plain": "Something is said to have landed on one of the estates of the British aristocrat Louis Mountbatten, and his gardener supposedly saw it. A researcher named Jason Samosa mentions this to Michels in passing and hedges it, saying 'I think there's a story', with no source given."
 }

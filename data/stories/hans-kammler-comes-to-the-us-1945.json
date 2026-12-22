@@ -23,6 +23,31 @@
         "hans-kammler"
       ],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5277.0,
+      "to_s": 5283.0,
+      "teller": "jesse-michels",
+      "quote": "I think we now have documents from the Air Force saying that Kammler made his way to the United States.",
+      "kind": "host",
+      "cites": [
+        "hans-kammler"
+      ],
+      "documents": [
+        "air-force-documents-on-kammler"
+      ],
+      "difference": "",
+      "link_reason": "Both claim that SS General Hans Kammler made his way to the United States at the end of the war.",
+      "as_told": {
+        "title": "Kammler's move to the United States",
+        "years": {
+          "from": 1945,
+          "to": 1945
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [
@@ -38,7 +63,7 @@
     }
   ],
   "tags": [],
-  "score": 0.2,
+  "score": 0.7,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -49,7 +74,7 @@
     "researcher": 0,
     "host": 1,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "host",
@@ -57,10 +82,14 @@
       "jesse-michels"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "nTiFs8LudUo"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 0.35,
   "tier": "told-once",
-  "plain": "Hans Kammler, the Nazi officer in charge of the most secret of Hitler's \"wonder weapon\" projects, made his way to the United States after the war, Michels says. He says \"we now know\" it but names no source, in an episode about a supposed new secret base in Utah. If true, it would mean the man behind Germany's most hidden weapons work ended up serving America."
+  "plain": "Hans Kammler, the Nazi officer in charge of the most secret of Hitler's \"wonder weapon\" projects, made his way to the United States after the war, Michels says. He says \"we now know\" it but names no source, in an episode about a supposed new secret base in Utah. If true, it would mean the man behind Germany's most hidden weapons work ended up serving America.",
+  "aliases": [
+    "kammler-s-move-to-the-united-states-1945"
+  ]
 }

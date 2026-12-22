@@ -1,0 +1,53 @@
+{
+  "id": "kammlerstab-and-skoda-as-an-ss-nuclear-research-site",
+  "title": "Kammlerstab and Skoda as an SS nuclear research site",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Pilsen, Czechoslovakia",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5204.0,
+      "to_s": 5220.0,
+      "teller": "nick-cook",
+      "quote": "Over time, I have come to conclude that it was probably a one of several sites that the Germans, the SS in particular, were using to look into uh nuclear weapons, nuclear technology",
+      "kind": "journalist",
+      "cites": [],
+      "documents": [],
+      "replay_of": {
+        "episode": "G7Ns4Aq1tVc",
+        "from_s": 1439.0
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.2,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 1,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "journalist",
+    "tellers": [
+      "nick-cook"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.6,
+  "tier": "told-once"
+}

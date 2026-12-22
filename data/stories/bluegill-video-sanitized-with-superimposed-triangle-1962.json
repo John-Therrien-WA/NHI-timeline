@@ -50,6 +50,31 @@
         "place_text": "United States (Defense Special Weapons Agency)",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2668.0,
+      "to_s": 2682.0,
+      "teller": "jesse-michels",
+      "quote": "In the Kettle One footage, something appears to shoot out from the nuclear fireball, but in the Kettle Two footage, that same area is covered by a white triangle",
+      "kind": "host",
+      "cites": [
+        "jeff-cruickshank"
+      ],
+      "documents": [
+        "kettle-one-and-kettle-two-films"
+      ],
+      "difference": "Contrasts Kettle One, where something appears to shoot out of the fireball, with Kettle Two, where that area is covered by the triangle.",
+      "link_reason": "Both claim the Bluegill Triple Prime footage was sanitised with a white triangle covering the object that came out of the fireball, credited to Jeff Cruickshank.",
+      "as_told": {
+        "title": "Blue Gill Triple Prime footage with an object and a white triangle",
+        "years": {
+          "from": 1962,
+          "to": 1962
+        },
+        "place_text": "Johnston Island, Pacific",
+        "story_kind": "sighting"
+      }
     }
   ],
   "related": [
@@ -60,7 +85,7 @@
     }
   ],
   "tags": [],
-  "score": 2.0,
+  "score": 2.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -71,7 +96,7 @@
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 2,
+    "credited_documents": 3,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
@@ -80,10 +105,11 @@
     ],
     "episodes": [
       "09KP8XVf5nY",
+      "NO-z5BaM61U",
       "fzvwBBSmWYA"
     ]
   },
-  "attestation": 1.0,
+  "attestation": 1.25,
   "tier": "told-once",
   "plain": "Film of Bluegill Triple Prime, a 1962 American nuclear test near Johnston Atoll in the Pacific, was later doctored to hide a UFO, with a white triangle laid over the spot where it appeared. Michels first relays this from a man named Jeff Cruickshank, who says the video was \"sanitized and censored\" that way. In another episode Michels tells it in his own words with a different date and culprit: he says that at a 1998 declassification review, the Defense Special Weapons Agency, a Pentagon body handling nuclear weapons matters, led by Dr. Byron L. Ristvet, \"applied a large white triangle\" to the footage, which he calls the Kettle 1 footage."
 }

@@ -1,0 +1,56 @@
+{
+  "id": "pons-and-fleischmann-fusion-claims-and-mallove-s-death-1989",
+  "title": "Pons and Fleischmann fusion claims and Mallove's death",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1989,
+    "to": 1989
+  },
+  "place": null,
+  "place_text": "Utah",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5944.0,
+      "to_s": 5954.0,
+      "teller": "jesse-michels",
+      "quote": "this guy named Eugene Mallove at MIT started to review their work. Mallove died in this very suspicious, bizarre, and sudden way.",
+      "kind": "host",
+      "cites": [
+        "eugene-mallove",
+        "pons",
+        "fleischmann"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.2,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.1,
+  "tier": "told-once"
+}

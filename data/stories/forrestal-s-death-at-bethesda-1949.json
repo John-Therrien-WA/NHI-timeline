@@ -97,36 +97,90 @@
         "place_text": "Naval hospital, Bethesda, Maryland",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2075.0,
+      "to_s": 2090.0,
+      "teller": "jonathan-caplan",
+      "quote": "he was found,\num,\non a flat roof uh,\nbelow, uh, um, having allegedly fallen\nout of a window on the 19th floor I\nthink\nwith a bathrobe cord tied around his\nneck.",
+      "kind": "researcher",
+      "cites": [
+        "james-forrestal",
+        "monsignor-sheehy"
+      ],
+      "documents": [
+        "mj12-documents"
+      ],
+      "difference": "Gives the 19th floor (the story has the 16th), says he landed on a flat roof with the cord around his neck, and stresses it was the day before his release.",
+      "link_reason": "Both tell of Forrestal's fatal fall from a high window at Bethesda Naval Hospital in 1949, with the bathrobe cord.",
+      "as_told": {
+        "title": "Forrestal's death at Bethesda the day before his release",
+        "years": {
+          "from": 1949,
+          "to": 1949
+        },
+        "place_text": "Bethesda Naval Hospital",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2143.0,
+      "to_s": 2150.0,
+      "teller": "richard-dolan",
+      "quote": "a couple of big tough navy guys or\nbig tough young guys grab him\nand throw him the hell out the window.",
+      "kind": "secondhand",
+      "cites": [],
+      "documents": [],
+      "difference": "Specifies that a couple of big young navy men grabbed him and threw him out.",
+      "link_reason": "The argument that Forrestal was thrown from the window is the murder reading of his Bethesda death, which the story already carries.",
+      "as_told": {
+        "title": "Argument that Forrestal was thrown from the window",
+        "years": {
+          "from": 1949,
+          "to": 1949
+        },
+        "place_text": "Bethesda Naval Hospital",
+        "story_kind": "theory"
+      },
+      "replay_of": {
+        "episode": "GQlWf54K_7Y",
+        "from_s": 4237.0
+      },
+      "teller_was": "unnamed-speaker-in-clip"
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.2,
+  "score": 2.2,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 3,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 1,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
       "jesse-michels",
+      "jonathan-caplan",
       "richard-dolan"
     ],
     "episodes": [
       "09KP8XVf5nY",
       "ABw7EsWh2Us",
-      "GQlWf54K_7Y"
+      "GQlWf54K_7Y",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.6,
+  "attestation": 1.1,
   "tier": "well-attested",
   "plain": "The story is that James Forrestal, the first US Secretary of Defense, did not take his own life in 1949 but was killed, some say over what he knew about UFOs. In May 1949 he fell from a high window at the Navy hospital in Bethesda, Maryland. Michels tells it himself, saying Forrestal ended up in that hospital and 'gets killed by gravity, quote unquote.' In another episode he adds that 'they found his bathrobe tied to the radiator' before he went out the window. The researcher Richard Dolan, who writes about the history of UFO secrecy, goes further on a show about the case: 'He was absolutely murdered.' Dolan dates the fall to the night of May 21 into 22 and puts it on the 16th floor, mockingly calling it a 'bungee jump.' He draws on Forrestal's own diaries and on figures around him: his brother Henry Forrestal, the defense official Robert Lovett, and a priest, Father Sheehy. If true, a top US official would have been silenced at the very start of the UFO era."
 }

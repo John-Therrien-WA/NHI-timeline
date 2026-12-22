@@ -26,6 +26,27 @@
       "documents": [
         "carter-library-attendee-list-june-1977"
       ]
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2006.0,
+      "to_s": 2013.0,
+      "teller": "jesse-michels",
+      "quote": "Well, I believe Alonzo McDonald was also\nsupposed supposed to be in, uh, Jimmy\nCarter's uh, brief on UFOs.",
+      "kind": "host",
+      "cites": [
+        "alonzo-mcdonald",
+        "jimmy-carter"
+      ],
+      "documents": [],
+      "difference": "Says, tentatively, that McDonald was himself in the briefing, whereas the story has him confirming it from Carter and the staff who attended.",
+      "link_reason": "Both connect Alonzo McDonald to Jimmy Carter's UFO briefing as a source with direct knowledge of it.",
+      "as_told": {
+        "title": "Alonzo McDonald said to be in Jimmy Carter's UFO briefing",
+        "years": null,
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -36,29 +57,31 @@
     }
   ],
   "tags": [],
-  "score": 1.5,
+  "score": 1.7,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 1,
     "researcher": 0,
-    "host": 0,
+    "host": 1,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
-      "eric-davis"
+      "eric-davis",
+      "jesse-michels"
     ],
     "episodes": [
+      "jMJDFndJAwc",
       "xnxasfyHtfo"
     ]
   },
-  "attestation": 0.75,
-  "tier": "told-once",
+  "attestation": 0.85,
+  "tier": "well-attested",
   "plain": "President Jimmy Carter is said to have been given a briefing on UFOs in the Oval Office in 1977, and a man named Alonzo McDonald is said to have confirmed it. The physicist Eric W. Davis, who has worked as a scientist for the Pentagon, tells Michels he did not see this himself: McDonald told Davis's research group back then that he had spoken with the staff who attended the briefing, and with Carter, and \"it happened.\" Davis also points to a Carter Library list of attendees dated June 1977. If true, a sitting president was formally told about UFOs."
 }

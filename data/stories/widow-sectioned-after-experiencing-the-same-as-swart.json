@@ -1,0 +1,51 @@
+{
+  "id": "widow-sectioned-after-experiencing-the-same-as-swart",
+  "title": "Widow sectioned after experiencing the same as Swart",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "A mental hospital",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 1698.0,
+      "to_s": 1707.0,
+      "teller": "tara-swart",
+      "quote": "was from a woman that said when she was widowed, she experienced exactly the same as me and she was sectioned in a mental hospital.",
+      "kind": "secondhand",
+      "cites": [
+        "an-unnamed-widowed-woman"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

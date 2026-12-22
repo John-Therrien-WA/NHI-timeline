@@ -6,7 +6,7 @@
     "from": 1970,
     "to": 1973
   },
-  "place": null,
+  "place": "texas",
   "place_text": "Houston",
   "coordinates": null,
   "kind": "encounter",
@@ -25,14 +25,39 @@
       "documents": [
         "eyes-on-cinema-youtube-interview"
       ]
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 2547.0,
+      "to_s": 2557.0,
+      "teller": "unidentified-woman-in-the-video-billed-a",
+      "quote": "He came in a black limousine, picked me up at the house where I was staying. He had a tape recorder in his car, put a tape in. The tape said he was an extraterrestrial.",
+      "kind": "firsthand",
+      "cites": [
+        "jacques-vallee"
+      ],
+      "documents": [
+        "eyes-on-cinema-youtube-video-valerie-ranson-interview"
+      ],
+      "difference": "Told firsthand by the woman in the video, who says the car was a black limousine that picked her up and that the tape's speaker said he was an extraterrestrial.",
+      "link_reason": "Both tell of a man with a car who plays Ransone a cassette with an extraterrestrial's voice, set in 1970s Houston.",
+      "as_told": {
+        "title": "Limousine driver plays an extraterrestrial's recruitment tape",
+        "years": {
+          "from": 1970,
+          "to": 1979
+        },
+        "place_text": "Not clearly stated (Houston, Texas in the account)",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.5,
+  "score": 4.0,
   "profile": {
-    "independent_tellers": 1,
-    "firsthand": 0,
+    "independent_tellers": 2,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
@@ -40,18 +65,20 @@
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "firsthand",
     "tellers": [
+      "unidentified-woman-in-the-video-billed-a",
       "unnamed-guest"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.75,
-  "tier": "told-once",
+  "attestation": 2.0,
+  "tier": "well-attested",
   "plain": "Sometime in the early 1970s in Houston, a woman named Valerie Ransone is said to have been handed a cassette by a mysterious man. When it played in the car, it was a metallic voice that she took to be from beings not of Earth. An unnamed researcher passes this on from what Ransone said in an interview on the YouTube channel Eyes on Cinema, as a sign that someone was delivering alien messages by tape."
 }

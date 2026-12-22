@@ -1,0 +1,54 @@
+{
+  "id": "2012-academy-retest-gives-different-results",
+  "title": "2012 Academy retest gives different results",
+  "era": "aatip",
+  "years": {
+    "from": 2012,
+    "to": 2012
+  },
+  "place": null,
+  "place_text": "Estonian Academy of Sciences",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 3204.0,
+      "to_s": 3214.0,
+      "teller": "mart-sander",
+      "quote": "even the academy admitted that they [0:53:26] can no longer be sure that the that the [0:53:28] shards, the material they tested was the [0:53:32] same",
+      "kind": "researcher",
+      "cites": [
+        "estonian-academy-of-sciences"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "mart-sander"
+    ],
+    "episodes": [
+      "WRNngby7hk8"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

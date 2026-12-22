@@ -64,6 +64,26 @@
         "place_text": null,
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 6777.0,
+      "to_s": 6783.0,
+      "teller": "jesse-michels",
+      "quote": "apocryphal story of Lucille Ball, and\nshe's driving around and she starts to\nhear the radio",
+      "kind": "host",
+      "cites": [
+        "lucille-ball"
+      ],
+      "documents": [],
+      "difference": "The teller explicitly calls the story apocryphal.",
+      "link_reason": "Both tell of Lucille Ball hearing radio through a tooth filling while driving in her car.",
+      "as_told": {
+        "title": "Lucille Ball hears radio through dental fillings",
+        "years": null,
+        "place_text": "In her car",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -89,7 +109,8 @@
     "episodes": [
       "0qlppHc3-gg",
       "2-GeTxXi670",
-      "KGD1nuM4MR8"
+      "KGD1nuM4MR8",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 1.0,

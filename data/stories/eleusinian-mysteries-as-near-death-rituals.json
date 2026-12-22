@@ -18,6 +18,27 @@
       "kind": "host",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 4092.0,
+      "to_s": 4110.0,
+      "teller": "jesse-michels",
+      "quote": "I believe there's a cathedral near Eleusis in Greece um that says the translation is I think it's St. Paul's Cathedral, if you die before you die you won't die when you die. And it's [laughter] about this, you know, these um they had these Eleusinian mystery rituals which would simulate death",
+      "kind": "host",
+      "cites": [
+        "heidegger",
+        "peter-kingsley"
+      ],
+      "documents": [],
+      "difference": "Speaks of rituals that simulated death and ties them to an inscription near Eleusis, 'if you die before you die you won't die when you die', crediting Heidegger and Peter Kingsley.",
+      "link_reason": "Both claim the Eleusinian mysteries involved simulated or near death of the participant.",
+      "as_told": {
+        "title": "Eleusinian mystery rituals that simulated death",
+        "years": null,
+        "place_text": "Eleusis, Greece",
+        "story_kind": "place-lore"
+      }
     }
   ],
   "related": [],
@@ -41,7 +62,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "A_LsUSxTm7A"
+      "A_LsUSxTm7A",
+      "PKAzN4fgrMs"
     ]
   },
   "attestation": 0.1,

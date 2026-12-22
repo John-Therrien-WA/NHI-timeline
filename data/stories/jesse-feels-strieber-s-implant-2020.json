@@ -43,11 +43,36 @@
         "place_text": "unspecified",
         "story_kind": "encounter"
       }
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 2668.0,
+      "to_s": 2671.0,
+      "teller": "jesse-michels",
+      "quote": "He has an implant in his ear, and I've\nfelt it.",
+      "kind": "firsthand",
+      "cites": [
+        "whitley-strieber"
+      ],
+      "documents": [
+        "communion"
+      ],
+      "difference": "",
+      "link_reason": "Jesse Michels says Strieber has an implant in his ear and that he has felt it himself, which is what the story of Jesse feeling the implant holds. The surgeon-evasion story is a different incident.",
+      "as_told": {
+        "title": "Whitley Strieber's ear implant",
+        "years": {
+          "from": 1980,
+          "to": 1989
+        },
+        "place_text": "Not stated",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 2.0,
+  "score": 2.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 1,
@@ -58,7 +83,7 @@
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "firsthand",
@@ -67,10 +92,11 @@
     ],
     "episodes": [
       "CiQTBOQ1dTg",
+      "U3bNSUiCvPg",
       "nTiFs8LudUo"
     ]
   },
-  "attestation": 1.0,
+  "attestation": 1.25,
   "tier": "told-once",
   "plain": "Jesse Michels says he has touched an implant in the body of the writer Whitley Strieber. An implant here means a small object that some people say was put into their bodies during encounters with non-human beings. On one episode Michels calls feeling it \"the weirdest thing in the world\" and says Strieber told him it \"moves with his own metabolism\"; on a later one he places it in Strieber's ear and does not repeat the part about it moving."
 }

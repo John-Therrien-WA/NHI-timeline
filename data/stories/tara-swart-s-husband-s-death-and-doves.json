@@ -20,33 +20,55 @@
         "tara-swart"
       ],
       "documents": []
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 374.0,
+      "to_s": 385.0,
+      "teller": "tara-swart",
+      "quote": "I start I was living between the countryside and London and I'm not exaggerating because I don't do that. Every time I went to the window a Robin appeared by the window.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Told first hand, with a robin appearing at every window she went to, in both the countryside and London, where the story's host vaguely recalls a bunch of doves at her house.",
+      "link_reason": "Both tell of birds showing up at Tara Swart's home after her husband died.",
+      "as_told": {
+        "title": "A robin at every window",
+        "years": {
+          "from": 2021,
+          "to": 2021
+        },
+        "place_text": "Countryside and London, England",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.2,
+  "score": 2.0,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 0,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 0,
-    "host": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "firsthand",
     "tellers": [
-      "jesse-michels"
+      "tara-swart"
     ],
     "episodes": [
-      "K4gYHs84BIc"
+      "K4gYHs84BIc",
+      "PKAzN4fgrMs"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 1.0,
   "tier": "told-once",
   "plain": "Michels says that after the husband of a woman named Tara Swart died under unfortunate circumstances, a flock of doves showed up at her house. He tells it from memory, hedging with \"I think\", in a 2026 conversation about strange coincidences, as the kind of event that can feel like a message from beyond."
 }

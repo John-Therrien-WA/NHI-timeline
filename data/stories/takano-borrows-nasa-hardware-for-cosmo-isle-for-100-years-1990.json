@@ -1,0 +1,54 @@
+{
+  "id": "takano-borrows-nasa-hardware-for-cosmo-isle-for-100-years-1990",
+  "title": "Takano borrows NASA hardware for Cosmo Isle for 100 years",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1990,
+    "to": 1999
+  },
+  "place": "japan",
+  "place_text": "NASA storage facility, USA; Cosmo Isle, Hakui, Japan",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 458.0,
+      "to_s": 469.0,
+      "teller": "jesse-michels",
+      "quote": "Takeno says when he filled out the loan form, it asked how long he wanted the artifacts for. So he wrote 10 decades.",
+      "kind": "secondhand",
+      "cites": [
+        "takano-josen"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

@@ -60,6 +60,24 @@
         "place_text": "Skinwalker Ranch, Utah",
         "story_kind": "place-lore"
       }
+    },
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 2927.0,
+      "to_s": 2931.0,
+      "teller": "jesse-michels",
+      "quote": "When I was [0:48:49] there, tri-field meter went off.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Mentions only the meter going off, not the battery draining or gamma radiation.",
+      "link_reason": "Both are Jesse Michels's own account of a tri-field meter going off while he was at Skinwalker Ranch.",
+      "as_told": {
+        "title": "Instrument anomalies during a visit to Skinwalker Ranch",
+        "years": null,
+        "place_text": "Skinwalker Ranch",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
@@ -84,6 +102,7 @@
     ],
     "episodes": [
       "7W7iOt57fOo",
+      "WRNngby7hk8",
       "Y26iMB0r-f8",
       "jyTKETcxj0M"
     ]

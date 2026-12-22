@@ -297,6 +297,71 @@
         "place_text": "Palomar Observatory, California",
         "story_kind": "sighting"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2881.0,
+      "to_s": 2900.0,
+      "teller": "jonathan-caplan",
+      "quote": "the work of Dr. Beatrice Villarroel in\nthousands of\nanomalous small objects which are\nreflective and\nappear\nthe day before and on the day of\nsignificant events 26,000 miles in\nspace.",
+      "kind": "researcher",
+      "cites": [
+        "beatriz-villarroel"
+      ],
+      "documents": [],
+      "difference": "Puts the objects 26,000 miles out and says they appear the day before and the day of significant events, without naming Palomar or the years.",
+      "link_reason": "Both are Villarroel's finding of thousands of small reflective transients in space that correlate in time with significant events.",
+      "as_told": {
+        "title": "Villarroel's anomalous reflective objects in space",
+        "years": null,
+        "place_text": "Space around Earth",
+        "story_kind": "sighting"
+      }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2903.0,
+      "to_s": 2911.0,
+      "teller": "beatriz-villarroel",
+      "quote": "and these short flashes and not streaks\nthey are associated with things that are\nextremely flat and extremely reflective",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [],
+      "difference": "Told firsthand, stressing short flashes rather than streaks, with no place, years or count.",
+      "link_reason": "Villarroel herself describes the short, streakless flashes from very flat, reflective objects, which is the finding of her Palomar transients.",
+      "as_told": {
+        "title": "Short flashes from flat, mirror-like objects",
+        "years": null,
+        "place_text": "Space",
+        "story_kind": "sighting"
+      },
+      "replay_of": {
+        "episode": "1zRWi_r3HRM",
+        "from_s": 779.0
+      }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5037.0,
+      "to_s": 5045.0,
+      "teller": "jesse-michels",
+      "quote": "Beatrice Villarroel at Stockholm University finding all sorts of transient UFOs in the at the Palomar Observatory",
+      "kind": "host",
+      "cites": [
+        "beatriz-villarroel"
+      ],
+      "documents": [],
+      "difference": "Places Villarroel at Stockholm University and calls the transients UFOs.",
+      "link_reason": "Both are Beatriz Villarroel's finding of transient objects in 1950s Palomar Observatory observations.",
+      "as_told": {
+        "title": "Villarroel's transient objects in Palomar observations",
+        "years": {
+          "from": 1950,
+          "to": 1959
+        },
+        "place_text": "Palomar Observatory",
+        "story_kind": "sighting"
+      }
     }
   ],
   "related": [],
@@ -313,7 +378,7 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
-    "repetitions": 1,
+    "repetitions": 2,
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
@@ -326,6 +391,7 @@
       "IWui5cBkwoE",
       "hBrfe4hFuM0",
       "iPxbILOMQ08",
+      "jMJDFndJAwc",
       "mOWwdIuyaQA",
       "u7g5Sn1DJF4",
       "uVVqFg2v7ro",

@@ -1,0 +1,52 @@
+{
+  "id": "cernan-s-photo-of-artificial-structures-on-the-far-side-of-t",
+  "title": "Cernan's photo of artificial structures on the far side of the moon",
+  "era": null,
+  "years": null,
+  "place": "moon-far-side",
+  "place_text": "Far side of the moon",
+  "coordinates": null,
+  "kind": "document",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 5348.0,
+      "to_s": 5364.0,
+      "teller": "jesse-michels",
+      "quote": "He said that Cernan saw structures on the far side of the moon and that he gave Takeno a photo of them.",
+      "kind": "secondhand",
+      "cites": [
+        "takano-josen",
+        "eugene-cernan"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

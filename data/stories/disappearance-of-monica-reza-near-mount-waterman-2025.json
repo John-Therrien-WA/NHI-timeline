@@ -23,6 +23,29 @@
         "la-county-sheriff-s-department"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 7165.0,
+      "to_s": 7177.0,
+      "teller": "jesse-michels",
+      "quote": "Monica Reza is hiking\nout here in LA and like just disappears\non the hike and I think a six-month\nmanhunt can't find her.",
+      "kind": "host",
+      "cites": [
+        "monica-reza"
+      ],
+      "documents": [],
+      "difference": "Adds that a manhunt, which the teller thinks lasted six months, could not find her.",
+      "link_reason": "Both tell of Monica Reza vanishing while hiking in the Los Angeles area.",
+      "as_told": {
+        "title": "Monica Reza vanishes while hiking",
+        "years": {
+          "from": 2020,
+          "to": 2029
+        },
+        "place_text": "Los Angeles area",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -46,6 +69,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "wE_hmeP-Q30",
       "wlsQIbpEKSM"
     ]
   },

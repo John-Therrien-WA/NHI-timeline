@@ -1,0 +1,54 @@
+{
+  "id": "alien-discussions-book-arrives-ripped-open-and-taped-by-cust",
+  "title": "Alien Discussions book arrives ripped open and taped by customs",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "United Kingdom; shipped from Germany",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 8210.0,
+      "to_s": 8216.0,
+      "teller": "steve-aspin",
+      "quote": "And when did reach me, it had been ripped uh the packaging had been ripped open.",
+      "kind": "firsthand",
+      "cites": [
+        "john-mack",
+        "david-pritchard"
+      ],
+      "documents": [
+        "alien-discussions"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "steve-aspin"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 1.25,
+  "tier": "told-once"
+}

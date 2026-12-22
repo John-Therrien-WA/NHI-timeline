@@ -74,6 +74,54 @@
         "place_text": "United States; Teton ranch, Wyoming",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1086.0,
+      "to_s": 1093.0,
+      "teller": "jesse-michels",
+      "quote": "And um the Rockefellers funded a lot of\nUFO research um in the '90s. They were\nfunding John Mack and Steven Greer.",
+      "kind": "host",
+      "cites": [
+        "john-mack",
+        "steven-greer"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both tell of the Rockefellers funding UFO research in the 1990s, naming John Mack and Steven Greer.",
+      "as_told": {
+        "title": "Rockefeller funding of UFO research in the 1990s",
+        "years": {
+          "from": 1990,
+          "to": 1999
+        },
+        "place_text": "United States",
+        "story_kind": "program"
+      }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 6465.0,
+      "to_s": 6476.0,
+      "teller": "jesse-michels",
+      "quote": "the Rockefellers funded\nthe Princeton Engineering an Anomalous\nResearch lab, you know, the all sorts of\nparapsychology research. They were\nfunding John Mack. They were funding\nSteven Greer in the 90s.",
+      "kind": "host",
+      "cites": [
+        "john-mack",
+        "steven-greer"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both say the Rockefellers funded the Princeton PEAR parapsychology lab, John Mack and Steven Greer in the 1990s.",
+      "as_told": {
+        "title": "Rockefeller funding of parapsychology and UFO research",
+        "years": {
+          "from": 1997,
+          "to": 1999
+        },
+        "place_text": "Princeton and elsewhere",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [
@@ -106,6 +154,11 @@
       "story": "project-preserve-destiny-mother-abducted-and-fetus-genetical-1990",
       "relation": "same-event",
       "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "bigelow-s-nids-aawsap-and-beings-walking-among-us-1990",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
     }
   ],
   "tags": [],
@@ -130,7 +183,9 @@
     "episodes": [
       "ABOP8ZJsyIk",
       "C4rSj5Aum7w",
-      "kRO5jOa06Qw"
+      "jMJDFndJAwc",
+      "kRO5jOa06Qw",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 0.1,

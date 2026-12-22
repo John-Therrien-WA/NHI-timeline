@@ -1,0 +1,60 @@
+{
+  "id": "takano-the-blue-gill-test-aimed-to-shoot-down-a-ufo-1962",
+  "title": "Takano: the Blue Gill test aimed to shoot down a UFO",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1962,
+    "to": 1962
+  },
+  "place": "johnston-atoll",
+  "place_text": "Pacific test range",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2685.0,
+      "to_s": 2695.0,
+      "teller": "takano-josen",
+      "quote": "The purpose is that foreign down to the aims is to broken the UFO.",
+      "kind": "secondhand",
+      "cites": [
+        "unnamed-person"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [
+    {
+      "story": "bluegill-triple-prime-as-missile-defense-tied-to-sdi-1962",
+      "relation": "variant",
+      "note": "Both are about the purpose of the Bluegill Triple Prime high-altitude test, but Takano says it was meant to bring down a UFO, while the story says it was a defence against Russian ICBMs."
+    }
+  ],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "takano-josen"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

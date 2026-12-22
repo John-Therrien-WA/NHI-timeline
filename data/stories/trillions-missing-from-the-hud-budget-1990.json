@@ -1,0 +1,71 @@
+{
+  "id": "trillions-missing-from-the-hud-budget-1990",
+  "title": "Trillions missing from the HUD budget",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1990,
+    "to": 1999
+  },
+  "place": "united-states",
+  "place_text": "United States Department of Housing",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4501.0,
+      "to_s": 4513.0,
+      "teller": "jesse-michels",
+      "quote": "So trillions of dollars missing in the in the Department of Housing budget in the 90s under Bush 41. And then she says, I think it's being invested in space, in breakaway technology.",
+      "kind": "host",
+      "cites": [
+        "catherine-austin-fitts",
+        "richard-dolan"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [
+    {
+      "story": "fitts-trillions-missing-from-dod-budget-funding-secret-proje",
+      "relation": "variant",
+      "note": "Both are Catherine Austin Fitts's claim that trillions missing from the federal budget fund secret projects, but this telling places the missing money in the Housing department rather than the Department of Defense."
+    },
+    {
+      "story": "department-of-energy-holds-both-ufo-secrets-and-the-human-ge-1990",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "senator-claiborne-pell-part-of-the-cabal-1990",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 0.2,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.1,
+  "tier": "told-once"
+}

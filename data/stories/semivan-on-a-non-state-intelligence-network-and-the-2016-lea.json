@@ -26,6 +26,26 @@
         "donald-trump"
       ],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6240.0,
+      "to_s": 6250.0,
+      "teller": "jesse-michels",
+      "quote": "Famously, Jim Semivan, who is, you know, very high up at the CIA, I think said this is clearly a, you know, a non-state hostile actor.",
+      "kind": "host",
+      "cites": [
+        "jim-semivan"
+      ],
+      "documents": [],
+      "difference": "Words it as a 'non-state hostile actor', hedged with 'I think', and the quote does not name the 2016 leaks.",
+      "link_reason": "Both attribute to Jim Semivan the view that a non-state intelligence actor was at work, which the existing story ties to the 2016 email leaks.",
+      "as_told": {
+        "title": "Jim Semivan's non-state hostile actor remark",
+        "years": null,
+        "place_text": "unspecified",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -36,29 +56,31 @@
     }
   ],
   "tags": [],
-  "score": 0.5,
+  "score": 0.7,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 1,
-    "host": 0,
+    "host": 1,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
-      "jason-simosa"
+      "jason-simosa",
+      "jesse-michels"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "kccrkCGGzX4"
     ]
   },
-  "attestation": 0.25,
-  "tier": "told-once",
-  "plain": "The emails leaked in 2016, a story that touches Hillary Clinton, Donald Trump and Mike Pompeo, were leaked by an intelligence network that belongs to no government, according to a man named Jim Semivan. A researcher named Jason Simosa passes this on to Michels without naming a source: 'According to Semivan, a non-state intelligence network is responsible for the leaking of these emails.' If true, it would mean a private spy network outside any state helped shape that year's events."
+  "attestation": 0.35,
+  "tier": "told-by-several",
+  "plain": "The emails leaked in 2016, a story that touches Hillary Clinton, Donald Trump and Mike Pompeo, were leaked by an intelligence network that belongs to no government, according to a man named Jim Semivan. A researcher named Jason Samosa passes this on to Michels without naming a source: 'According to Semivan, a non-state intelligence network is responsible for the leaking of these emails.' If true, it would mean a private spy network outside any state helped shape that year's events."
 }

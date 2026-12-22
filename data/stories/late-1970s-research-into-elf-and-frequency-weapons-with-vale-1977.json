@@ -23,11 +23,43 @@
         "valerie"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 960.0,
+      "to_s": 974.0,
+      "teller": "greg-malatzi",
+      "quote": "So the point is he was doing experiments with I guess what are now called directed energy devices and weapons and so forth in 75, 76, 77 and was blew the whistle on it to warn people.",
+      "kind": "researcher",
+      "cites": [
+        "andrija-puharich",
+        "bob-beck"
+      ],
+      "documents": [
+        "havana-syndrome-book-by-two-new-york-times-reporters"
+      ],
+      "difference": "Names Bob Beck alongside Puharich, dates the work to 1975-77 and says Puharich blew the whistle to warn people, without mentioning Valerie.",
+      "link_reason": "Both are Greg Mallozzi's account of the late-1970s research into ELF and frequency weapons with Puharich in the middle of it.",
+      "as_told": {
+        "title": "Puharich and Bob Beck experiment with ELF weapons and warn about them",
+        "years": {
+          "from": 1975,
+          "to": 1977
+        },
+        "place_text": "United States",
+        "story_kind": "program"
+      }
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "story": "exotic-technology-company-of-stahr-ransone-and-cooper-1977",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
   "tags": [],
-  "score": 0.5,
+  "score": 1.0,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -38,7 +70,7 @@
     "researcher": 1,
     "host": 0,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
@@ -46,10 +78,11 @@
       "greg-malatzi"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.25,
+  "attestation": 0.5,
   "tier": "told-once",
-  "plain": "In the late 1970s, the story goes, researchers were scrambling to work out what extremely low frequency radio waves (ELF) and other frequency-based weapons were and what could be done with them, and someone Greg Malatzi names only as Valerie was involved. Malatzi, a researcher, tells Michels it was 'like the wild west' and that the figure he is describing was 'right in the middle of that'. He names no source."
+  "plain": "In the late 1970s, the story goes, researchers were scrambling to work out what extremely low frequency radio waves (ELF) and other frequency-based weapons were and what could be done with them, and someone Greg Mallozzi names only as Valerie was involved. Mallozzi, a researcher, tells Michels it was 'like the wild west' and that the figure he is describing was 'right in the middle of that'. He names no source."
 }

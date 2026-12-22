@@ -42,6 +42,26 @@
         "place_text": "England, court of Queen Elizabeth I",
         "story_kind": "encounter"
       }
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 2828.0,
+      "to_s": 2839.0,
+      "teller": "jesse-michels",
+      "quote": "John Dee, who was the spy master for Queen Elizabeth, was really interested in numerology specifically and thought that he could commune with, you know, angelic beings through numerology.",
+      "kind": "host",
+      "cites": [
+        "john-dee"
+      ],
+      "documents": [],
+      "difference": "Names numerology as Dee's means of communing with angels, rather than an Enochian language or magic.",
+      "link_reason": "Both say John Dee, at Elizabeth's court, communicated with angelic beings by esoteric means. The Trithemius story is wider, centring on cryptography and several people.",
+      "as_told": {
+        "title": "John Dee and angelic beings through numerology",
+        "years": null,
+        "place_text": "London",
+        "story_kind": "cosmology"
+      }
     }
   ],
   "related": [],
@@ -65,6 +85,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "PKAzN4fgrMs",
       "Sct30Qijfv8",
       "h3u8EkGI8OQ"
     ]

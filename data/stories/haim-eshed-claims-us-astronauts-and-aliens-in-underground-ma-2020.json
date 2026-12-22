@@ -23,11 +23,33 @@
         "haim-eshed"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1413.0,
+      "to_s": 1420.0,
+      "teller": "jesse-michels",
+      "quote": "he talks about uh bases on Mars with\nhumans and ETs on bases underground\nbases.",
+      "kind": "host",
+      "cites": [
+        "haim-eshed"
+      ],
+      "documents": [
+        "beyond-the-horizon"
+      ],
+      "difference": "Cites the book Beyond the Horizon and speaks of humans generally rather than American astronauts.",
+      "link_reason": "Both are Eshed's claim of underground bases on Mars shared by humans and extraterrestrials.",
+      "as_told": {
+        "title": "Eshed's claim of underground bases on Mars with humans and ETs",
+        "years": null,
+        "place_text": "Mars",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.2,
+  "score": 0.7,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -38,7 +60,7 @@
     "researcher": 0,
     "host": 1,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "host",
@@ -46,10 +68,11 @@
       "jesse-michels"
     ],
     "episodes": [
-      "2ttdlCa5ZCI"
+      "2ttdlCa5ZCI",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 0.35,
   "tier": "told-once",
   "plain": "In 2020, Haim Eshed, the former head of the space directorate of Israel's defence ministry and, in Michels's words, essentially the father of the Israeli space program, publicly claimed that American astronauts and alien representatives were working together at underground bases on Mars. Michels tells it himself as a public statement Eshed made, notable because it came from such a senior figure."
 }

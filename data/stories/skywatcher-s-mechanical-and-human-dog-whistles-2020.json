@@ -23,6 +23,27 @@
         "jake-barber"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 3711.0,
+      "to_s": 3719.0,
+      "teller": "jesse-michels",
+      "quote": "they claimed to have this mechanical dog whistle, which they unfortunately don't open source and tell everybody what the dog whistle is.",
+      "kind": "host",
+      "cites": [
+        "jake-barber",
+        "james-fowler"
+      ],
+      "documents": [],
+      "difference": "Mentions only the mechanical whistle, complains that Skywatcher has not open-sourced or disclosed what it is, and also credits James Fowler.",
+      "link_reason": "Both are Jesse Michels's account of Skywatcher's mechanical dog whistle used to call UFOs, credited to Jake Barber.",
+      "as_told": {
+        "title": "Skywatcher's dog whistle summons UFOs",
+        "years": null,
+        "place_text": "not stated",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [
@@ -70,6 +91,11 @@
       "story": "toughbook-programs-lured-ufos-and-downed-them-with-emp-weapo-2020",
       "relation": "same-event",
       "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "trump-s-ufo-disclosure-promise-and-hamada-s-excitement-2020",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
     }
   ],
   "tags": [],
@@ -92,7 +118,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "CiQTBOQ1dTg"
+      "CiQTBOQ1dTg",
+      "wE_hmeP-Q30"
     ]
   },
   "attestation": 0.1,

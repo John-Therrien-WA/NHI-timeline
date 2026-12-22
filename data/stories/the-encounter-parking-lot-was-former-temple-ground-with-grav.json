@@ -1,0 +1,51 @@
+{
+  "id": "the-encounter-parking-lot-was-former-temple-ground-with-grav",
+  "title": "The encounter parking lot was former temple ground with graves and ghosts",
+  "era": null,
+  "years": null,
+  "place": "japan",
+  "place_text": "Temple parking lot, Japan",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 2923.0,
+      "to_s": 2940.0,
+      "teller": "chiaki-hayasaka",
+      "quote": "あの お 寺、 駐車場 イコール お 寺 だっ た ん\nです ね。 あの お化け が 出る あの お 墓 も あり まし た し、 そう\nいう ところ の 駐車場 だっ た ん です ね。",
+      "kind": "firsthand",
+      "cites": [
+        "atsushi-hayasaka"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "chiaki-hayasaka"
+    ],
+    "episodes": [
+      "U3bNSUiCvPg"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

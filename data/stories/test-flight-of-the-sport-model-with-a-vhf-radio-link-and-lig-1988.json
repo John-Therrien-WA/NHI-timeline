@@ -6,7 +6,7 @@
     "from": 1988,
     "to": 1989
   },
-  "place": null,
+  "place": "nevada-test-site",
   "place_text": "S-4, Nevada",
   "coordinates": null,
   "kind": "sighting",
@@ -24,6 +24,30 @@
         "barry"
       ],
       "documents": []
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 815.0,
+      "to_s": 822.0,
+      "teller": "jesse-michels",
+      "quote": "Yeah, no, he says that the one he worked on they test flew and he saw it flying over him. He actually like sort of walked under it.",
+      "kind": "host",
+      "cites": [
+        "bob-lazar",
+        "billy-meier"
+      ],
+      "documents": [],
+      "difference": "Told second hand by the host, who says Lazar saw it fly over him and walked under it, with no mention of the radio link or light bending.",
+      "link_reason": "Both describe Lazar seeing the craft he worked on test-flown at S4 around 1988-89; this is the host relaying the flight.",
+      "as_told": {
+        "title": "Bob Lazar's S4 craft and its test flight",
+        "years": {
+          "from": 1989,
+          "to": 1989
+        },
+        "place_text": "S4, Area 51",
+        "story_kind": "reverse-engineering"
+      }
     }
   ],
   "related": [],
@@ -40,13 +64,14 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
       "bob-lazar"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "d9tdJ2SkBKQ"
     ]
   },

@@ -1,0 +1,70 @@
+{
+  "id": "mario-woods-leukemia-and-the-request-for-a-sign-on-a-trip",
+  "title": "Mario Woods, leukemia and the request for a sign on a trip",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 139.0,
+      "to_s": 149.0,
+      "teller": "jesse-michels",
+      "quote": "Because in Mario's story, an alarm goes off. We've been asking for a son this whole trip because Mario also passed of leukemia.",
+      "kind": "firsthand",
+      "cites": [
+        "mario-woods"
+      ],
+      "documents": []
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 6417.0,
+      "to_s": 6429.0,
+      "teller": "tara-swart",
+      "quote": "You were both crying. You'd been asking for a sign. The siren went up whilst you were saying this person's name. And I was thinking of Robin and Chernobyl cuz you were talking about nuclear stuff.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Swart tells it: both were crying, the siren sounded as the name was spoken, and she was thinking of Robin and Chernobyl.",
+      "link_reason": "Both describe an alarm or siren going off during this trip's talk of Mario Woods after the group had been asking for a sign.",
+      "as_told": {
+        "title": "Alarm sounds mid-interview after asking for a sign",
+        "years": null,
+        "place_text": "The recording studio",
+        "story_kind": "encounter"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 4.0,
+  "profile": {
+    "independent_tellers": 2,
+    "firsthand": 2,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "jesse-michels",
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 2.0,
+  "tier": "well-attested"
+}

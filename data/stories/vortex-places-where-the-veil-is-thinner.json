@@ -1,0 +1,49 @@
+{
+  "id": "vortex-places-where-the-veil-is-thinner",
+  "title": "Vortex places where the veil is thinner",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Es Vedra off Ibiza, and Hawaii",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 4376.0,
+      "to_s": 4386.0,
+      "teller": "tara-swart",
+      "quote": "Um, the rock off the coast of Ibiza, Es Vedra, is supposed to be like a vortex. And Hawaii is supposed to have a vortex. I think there's seven around the world.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

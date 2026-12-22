@@ -79,6 +79,29 @@
       "kind": "researcher",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 8643.0,
+      "to_s": 8654.0,
+      "teller": "jesse-michels",
+      "quote": "a lot of these you know nuclear security officers and radar operators, people who work at these sites basically saying that they've had close encounters of the third kind",
+      "kind": "host",
+      "cites": [
+        "robert-hastings"
+      ],
+      "documents": [
+        "ufos-and-nukes",
+        "confessions"
+      ],
+      "difference": "Says 'a lot' of them rather than seven or eight of 167, gives no dates, and cites UFOs and Nukes and Confessions.",
+      "link_reason": "Both say that personnel at nuclear sites whom Hastings interviewed have reported close encounters of the third kind, including abductions.",
+      "as_told": {
+        "title": "Nuclear site personnel report close encounters",
+        "years": null,
+        "place_text": "Nuclear weapons sites",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [
@@ -89,7 +112,7 @@
     }
   ],
   "tags": [],
-  "score": 3.5,
+  "score": 4.0,
   "profile": {
     "independent_tellers": 3,
     "firsthand": 0,
@@ -100,7 +123,7 @@
     "researcher": 2,
     "host": 0,
     "documents": 1,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
@@ -110,12 +133,13 @@
       "robert-hastings"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "73YBwFvcmF8",
       "Qe8br8yYEDM",
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 1.75,
+  "attestation": 2.0,
   "tier": "well-attested",
   "plain": "Out of about 167 military men who saw UFOs at American nuclear weapons sites, seven or eight say they also met the beings and were taken by them. This comes from Robert Hastings, a researcher who has spent years interviewing veterans for his book UFOs and Nukes. Michels says he asked Hastings how many of his witnesses had close encounters of the third kind, meaning they saw beings and were abducted, not just saw craft over the base. Hastings answered, \"seven or eight out of the 167.\" If true, it would mean these encounters go beyond lights in the sky. In another episode Michels describes the same witnesses as missile security guards and radar operators who saw craft. Richard Barth, a former missile guard who tells of his own abduction, says the book has \"like 169 accounts\" in it. Hastings puts it in writing in his article \"Ex-USAF Security Policeman Tells of Being Abducted by Aliens\", dated 16 November 2025: \"of the 169 military veterans whom I've interviewed... seven, Barth now makes eight, have also reported experiencing abductions by NHIs\", his term for non-human intelligences."
 }

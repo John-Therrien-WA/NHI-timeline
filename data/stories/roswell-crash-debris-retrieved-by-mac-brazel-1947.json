@@ -177,6 +177,33 @@
         "place_text": "Roswell, New Mexico",
         "story_kind": "crash-retrieval"
       }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 3012.0,
+      "to_s": 3027.0,
+      "teller": "jesse-michels",
+      "quote": "In the summer of 1947, rancher Mac Brazel found strange debris scattered across the JB Foster ranch he worked on.",
+      "kind": "host",
+      "cites": [
+        "mac-brazel",
+        "jesse-marcel",
+        "walter-haut"
+      ],
+      "documents": [
+        "july-8th-1947-press-release"
+      ],
+      "difference": "Names the JB Foster ranch and summer 1947, and brings in Marcel's memory metal, Walter Haut and the July 8th 1947 press release.",
+      "link_reason": "Both tell of rancher Mac Brazel finding the strange debris on his ranch near Roswell/Corona in 1947, the founding retrieval account.",
+      "as_told": {
+        "title": "Roswell debris and Major Marcel's memory metal",
+        "years": {
+          "from": 1947,
+          "to": 1947
+        },
+        "place_text": "Foster ranch near Corona, New Mexico",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [
@@ -337,7 +364,7 @@
     }
   ],
   "tags": [],
-  "score": 3.9,
+  "score": 4.4,
   "profile": {
     "independent_tellers": 5,
     "firsthand": 0,
@@ -348,7 +375,7 @@
     "researcher": 1,
     "host": 1,
     "documents": 0,
-    "credited_documents": 0,
+    "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "journalist",
@@ -363,6 +390,7 @@
       "2ttdlCa5ZCI",
       "ATJwqp5twAg",
       "DPmO-2E7Ayg",
+      "NO-z5BaM61U",
       "d9tdJ2SkBKQ",
       "fzvwBBSmWYA",
       "kRO5jOa06Qw",
@@ -370,7 +398,7 @@
       "xnxasfyHtfo"
     ]
   },
-  "attestation": 1.95,
-  "tier": "told-by-several",
+  "attestation": 2.2,
+  "tier": "well-attested",
   "plain": "In 1947, the story goes, a rancher named Mac Brazel found strange crash debris scattered over his land near Roswell, New Mexico, and it is told as the first famous UFO crash. A scientist named John Brandenburg, who credits Roswell veterans, says Brazel brought the wreckage into town and showed it to the sheriff, who told him to take it to the nearby air base. A researcher named Luigi Vendittelli adds that, besides the debris on the ranch, a pod holding beings crashed about two miles away, where hikers with children found it. A journalist named Michael Shellenberger asks whether one craft or two came down, possibly brought down by radar. A researcher of UFOs at nuclear sites named Robert Hastings says Roswell was then the world's only nuclear bomber base, and that Luis Elizondo calls it a real UFO crash in his new book, while Michels himself says he thinks what happened there was 'otherworldly'."
 }

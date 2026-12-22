@@ -1,0 +1,52 @@
+{
+  "id": "stories-of-a-moon-base-and-structures-on-the-moon",
+  "title": "Stories of a moon base and structures on the moon",
+  "era": null,
+  "years": null,
+  "place": "moon",
+  "place_text": "The Moon",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7791.0,
+      "to_s": 7802.0,
+      "teller": "jason-simosa",
+      "quote": "there's the stories about a a moon base as well, which I think are very interesting, too. Um, Tom Delonge has pointed in that direction. Lou Elizondo recently said there's likely going to be evidence coming out about structures on the moon.",
+      "kind": "researcher",
+      "cites": [
+        "tom-delonge",
+        "luis-elizondo"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

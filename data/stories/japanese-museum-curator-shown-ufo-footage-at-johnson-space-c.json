@@ -20,33 +20,105 @@
         "takano-josen"
       ],
       "documents": []
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 1592.0,
+      "to_s": 1603.0,
+      "teller": "takano-josen",
+      "quote": "NASA が あの 密か に 隠し て た UFO 映像 が ここ に 詰まっ て る。 みんな で この ゲーム 会話 しよう ねっ て いう。",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Takano tells it firsthand and adds that he copied the footage and put it into a video game released in Japan.",
+      "link_reason": "Both are Takano Josen being shown NASA's hidden UFO material at Johnson Space Center in Houston.",
+      "as_told": {
+        "title": "Takano copies NASA UFO footage and puts it in a video game",
+        "years": {
+          "from": 1990,
+          "to": 1993
+        },
+        "place_text": "Johnson Space Center, Houston; Japan",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 1651.0,
+      "to_s": 1662.0,
+      "teller": "jesse-michels",
+      "quote": "There's a 1996 Japanese PlayStation [music] game called Junichi Yaoi Top Secret Project Chase the UFO.",
+      "kind": "host",
+      "cites": [
+        "junichi-yaoi",
+        "takano-josen"
+      ],
+      "documents": [
+        "junichi-yaoi-top-secret-project-chase-the-ufo"
+      ],
+      "difference": "The host names the game, Junichi Yaoi Top Secret Project Chase the UFO, dates it to 1996 for the PlayStation and credits Yaoi.",
+      "link_reason": "The 1996 game is presented as holding the NASA footage Takano smuggled out, which is the account telling 4 gives.",
+      "as_told": {
+        "title": "1996 PlayStation game as lead to the smuggled footage",
+        "years": {
+          "from": 1996,
+          "to": 1996
+        },
+        "place_text": "Japan",
+        "story_kind": "document"
+      }
+    },
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 2172.0,
+      "to_s": 2183.0,
+      "teller": "jesse-michels",
+      "quote": "he [0:36:16] smuggled footage of UFOs out of NASA [0:36:20] Johnson Space Center",
+      "kind": "host",
+      "cites": [
+        "takano-josen"
+      ],
+      "documents": [],
+      "difference": "Claims he smuggled UFO footage out of Johnson Space Center, not just that he was shown photos there.",
+      "link_reason": "Both tell of the Japanese museum man (Takeno/Takano) getting to see UFO imagery at NASA Johnson Space Center; this is the same visit, and smuggling it out does not contradict his being shown it.",
+      "as_told": {
+        "title": "Takeno Jousan smuggles UFO footage out of NASA",
+        "years": {
+          "from": 2000,
+          "to": 2003
+        },
+        "place_text": "NASA Johnson Space Center",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 2.0,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 0,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "firsthand",
     "tellers": [
-      "jesse-michels"
+      "takano-josen"
     ],
     "episodes": [
+      "NO-z5BaM61U",
+      "WRNngby7hk8",
       "uVVqFg2v7ro"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 1.0,
   "tier": "told-once",
   "plain": "A Japanese museum curator named Takano Josen is said to have been taken to a particular building at NASA's Johnson Space Center in Houston and shown photos of UFOs. Michels passes this on from Takano's own account. If true, it would mean NASA keeps a collection of UFO images it does not show the public."
 }

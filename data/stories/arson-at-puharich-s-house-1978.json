@@ -23,33 +23,59 @@
         "itzhak-bentov"
       ],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 987.0,
+      "to_s": 996.0,
+      "teller": "jesse-michels",
+      "quote": "he made some speech about Tesla towers going up all over the world, and that was right before his house ended up burning down.",
+      "kind": "secondhand",
+      "cites": [
+        "jason-jorjani",
+        "andrija-puharich"
+      ],
+      "documents": [],
+      "difference": "Dates it to 1977, mentions the lab, and links it to a speech Puharich had just given about Tesla towers, crediting Jason Giorgianni.",
+      "link_reason": "Both are the burning of Puharich's house in Ossining in the late 1970s.",
+      "as_told": {
+        "title": "Puharich's house and lab burn after Tesla speech",
+        "years": {
+          "from": 1977,
+          "to": 1977
+        },
+        "place_text": "Ossining, New York",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.5,
+  "score": 1.5,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "secondhand",
     "tellers": [
-      "greg-malatzi"
+      "greg-malatzi",
+      "jesse-michels"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.25,
-  "tier": "told-once",
-  "plain": "In 1978 someone deliberately set fire to the house of a scientist named Andrija Puharich in Ossining, New York, according to a researcher named Greg Malatzi. Malatzi tells Michels the fire department showed it was arson but that nobody knows to this day who did it, and he names no source. He suggests that someone may have wanted to stop Puharich's work."
+  "attestation": 0.75,
+  "tier": "told-by-several",
+  "plain": "In 1978 someone deliberately set fire to the house of a scientist named Andrija Puharich in Ossining, New York, according to a researcher named Greg Mallozzi. Mallozzi tells Michels the fire department showed it was arson but that nobody knows to this day who did it, and he names no source. He suggests that someone may have wanted to stop Puharich's work."
 }

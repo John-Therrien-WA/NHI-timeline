@@ -1,0 +1,49 @@
+{
+  "id": "early-viking-boat-burials-near-the-kaali-crater",
+  "title": "Early Viking boat burials near the Kaali crater",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Saaremaa, Estonia",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "WRNngby7hk8",
+      "from_s": 848.0,
+      "to_s": 854.0,
+      "teller": "mart-sander",
+      "quote": "two [0:14:10] boat burials with 46 Vikings.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "mart-sander"
+    ],
+    "episodes": [
+      "WRNngby7hk8"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

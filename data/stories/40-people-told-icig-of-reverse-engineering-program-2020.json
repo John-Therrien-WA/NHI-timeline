@@ -21,6 +21,30 @@
       "kind": "host",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 6713.0,
+      "to_s": 6726.0,
+      "teller": "jesse-michels",
+      "quote": "literally handed 40 people who directly had access to the legacy UFO program firsthand to the Intelligence Community Inspector General Thomas Monheim in in 2022",
+      "kind": "host",
+      "cites": [
+        "david-grusch",
+        "thomas-monheim"
+      ],
+      "documents": [],
+      "difference": "Says Grusch brought them to Inspector General Thomas Monheim in 2022 and that they had firsthand access to the legacy programme.",
+      "link_reason": "Both say about 40 people with knowledge of a UFO reverse-engineering programme went to the Intelligence Community Inspector General.",
+      "as_told": {
+        "title": "Grusch takes legacy UFO program witnesses to the Inspector General",
+        "years": {
+          "from": 2022,
+          "to": 2022
+        },
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -55,7 +79,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "1iaH1a3A4Lk"
+      "1iaH1a3A4Lk",
+      "4zd4LhS1WpM"
     ]
   },
   "attestation": 0.1,

@@ -45,6 +45,29 @@
         "place_text": "Aztec, New Mexico; Roswell, New Mexico",
         "story_kind": "crash-retrieval"
       }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 6509.0,
+      "to_s": 6518.0,
+      "teller": "jesse-michels",
+      "quote": "Detlev Bronk, was on uh became the\npresident of the the Rockefeller\nFoundation. The guy who was rumored to\ndo autopsies on alien bodies.",
+      "kind": "host",
+      "cites": [
+        "detlev-bronk"
+      ],
+      "documents": [],
+      "difference": "Mentions only the Rockefeller presidency and the autopsy rumor, without Johns Hopkins or a particular crash.",
+      "link_reason": "Both say Detlev Bronk, who went on to head the Rockefeller institution, was rumored to have performed alien autopsies.",
+      "as_told": {
+        "title": "Detlev Bronk of Majestic 12 rumored to have autopsied alien bodies",
+        "years": {
+          "from": 1940,
+          "to": 1959
+        },
+        "place_text": "United States",
+        "story_kind": "crash-retrieval"
+      }
     }
   ],
   "related": [],
@@ -69,6 +92,7 @@
     ],
     "episodes": [
       "q7Czo77qhHA",
+      "wE_hmeP-Q30",
       "yAvD5UTziTo"
     ]
   },

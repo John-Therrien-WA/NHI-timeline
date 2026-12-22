@@ -1,0 +1,55 @@
+{
+  "id": "housekeeper-s-dream-that-the-colour-is-blue-2021",
+  "title": "Housekeeper's dream that the colour is blue",
+  "era": "disclosure",
+  "years": {
+    "from": 2021,
+    "to": 2021
+  },
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 1893.0,
+      "to_s": 1908.0,
+      "teller": "tara-swart",
+      "quote": "she left me this long voice note and I remember thinking, is there something terribly wrong because she doesn't usually do that. And it was just basically saying, Tara, I'm really sorry it's Sunday, but I had to call you because um I had such a strong dream of Robin.",
+      "kind": "secondhand",
+      "cites": [
+        "swart-s-housekeeper",
+        "paulina"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

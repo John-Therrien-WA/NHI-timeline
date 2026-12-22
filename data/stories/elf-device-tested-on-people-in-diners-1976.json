@@ -1,0 +1,54 @@
+{
+  "id": "elf-device-tested-on-people-in-diners-1976",
+  "title": "ELF device tested on people in diners",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1976,
+    "to": 1977
+  },
+  "place": null,
+  "place_text": "Los Angeles",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 1040.0,
+      "to_s": 1058.0,
+      "teller": "greg-malatzi",
+      "quote": "They could go into any diner and sort of pick a person. I mean, this is, of course, really unethical, but just pick any person and say, you know, okay, I'm going to admit uh this frequency, watch that person, and within seconds, you know, the person would kind of feel something",
+      "kind": "secondhand",
+      "cites": [
+        "andrija-puharich"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

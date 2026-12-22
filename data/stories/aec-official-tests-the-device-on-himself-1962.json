@@ -6,7 +6,7 @@
     "from": 1962,
     "to": 1963
   },
-  "place": null,
+  "place": "united-states",
   "place_text": "Intelectron, New York City",
   "coordinates": null,
   "kind": "document",
@@ -25,11 +25,37 @@
       "documents": [
         "atomic-energy-commission-letters"
       ]
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 6812.0,
+      "to_s": 6823.0,
+      "teller": "greg-malatzi",
+      "quote": "there's a document\nthat exists from the AEC from archives\nthat details this. And the guys I get,\nit's real. I witnessed it in front of\nme.",
+      "kind": "researcher",
+      "cites": [
+        "annie-jacobsen",
+        "andrija-puharich"
+      ],
+      "documents": [
+        "atomic-energy-commission-archive-document-on-intelectron"
+      ],
+      "difference": "Describes it as an AEC archive document in which the witness states he saw it work in front of him.",
+      "link_reason": "Both describe the Atomic Energy Commission record of an official who tested Puharich's tooth receiver on himself and confirmed that it worked.",
+      "as_told": {
+        "title": "AEC witness confirms Puharich's tooth radio receiver works",
+        "years": {
+          "from": 1960,
+          "to": 1969
+        },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -40,7 +66,7 @@
     "researcher": 1,
     "host": 0,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
@@ -48,10 +74,11 @@
       "greg-malatzi"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.75,
   "tier": "told-once",
-  "plain": "Around 1962, the story goes, an official of the Atomic Energy Commission, the US agency then in charge of nuclear work, doubted a device being shown at Intelectron, a company in New York City. He said \"test me,\" tried it on himself, \"and it worked.\" The researcher Greg Malatzi tells this on the show. He points to letters from the commission and cites the journalist Annie Jacobsen, but does not say what the device did."
+  "plain": "Around 1962, the story goes, an official of the Atomic Energy Commission, the US agency then in charge of nuclear work, doubted a device being shown at Intelectron, a company in New York City. He said \"test me,\" tried it on himself, \"and it worked.\" The researcher Greg Mallozzi tells this on the show. He points to letters from the commission and cites the journalist Annie Jacobsen, but does not say what the device did."
 }

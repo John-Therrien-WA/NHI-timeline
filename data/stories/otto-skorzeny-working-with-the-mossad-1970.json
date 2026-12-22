@@ -6,7 +6,7 @@
     "from": 1970,
     "to": 1973
   },
-  "place": null,
+  "place": "egypt",
   "place_text": "Israel",
   "coordinates": null,
   "kind": "testimony",
@@ -21,19 +21,43 @@
       "kind": "researcher",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5350.0,
+      "to_s": 5355.0,
+      "teller": "jason-simosa",
+      "quote": "And then Skorzeny goes over to the to the Mossad in 1963.",
+      "kind": "researcher",
+      "cites": [
+        "otto-skorzeny",
+        "tom-delonge"
+      ],
+      "documents": [],
+      "difference": "Dates Skorzeny's move to the Mossad to 1963-1964, rather than describing him as working with it in the early 1970s, and ties it to the Sweep network.",
+      "link_reason": "Both claim that Otto Skorzeny went to work with the Mossad, which is the core of the telling's account.",
+      "as_told": {
+        "title": "Skorzeny meets the Mossad and the Sweep network",
+        "years": {
+          "from": 1963,
+          "to": 1964
+        },
+        "place_text": "Egypt and Israel",
+        "story_kind": "theory"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.5,
+  "score": 1.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
@@ -41,13 +65,15 @@
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
-      "jason-jorjani"
+      "jason-jorjani",
+      "jason-simosa"
     ],
     "episodes": [
-      "ABw7EsWh2Us"
+      "ABw7EsWh2Us",
+      "M6tnYsvAD8g"
     ]
   },
-  "attestation": 0.25,
-  "tier": "told-once",
+  "attestation": 0.5,
+  "tier": "told-by-several",
   "plain": "In the early 1970s Otto Skorzeny, a former Nazi SS commando officer, was working with the Mossad, Israel's foreign intelligence service. A researcher named Jason Jorjani says this to Michels in passing, without naming a source, while tracing what became of Nazi figures and their secrets after the war."
 }

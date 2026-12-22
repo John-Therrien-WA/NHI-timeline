@@ -1,0 +1,51 @@
+{
+  "id": "friend-sees-white-hooded-figures-floating-into-a-reynolds-ba",
+  "title": "Friend sees white-hooded figures floating into a Reynolds basement",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "A Reynolds house in Virginia or Devotion, North Carolina",
+  "coordinates": null,
+  "kind": "encounter",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 6126.0,
+      "to_s": 6135.0,
+      "teller": "jesse-michels",
+      "quote": "he\nclaimed that he saw um hooded figures\nwearing all white.",
+      "kind": "secondhand",
+      "cites": [
+        "jesse-michels-s-unnamed-friend"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

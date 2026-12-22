@@ -1,0 +1,52 @@
+{
+  "id": "apollo-8-there-is-a-santa-claus-1968",
+  "title": "Apollo 8: 'there is a Santa Claus'",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1968,
+    "to": 1968
+  },
+  "place": "moon",
+  "place_text": "Lunar orbit, Apollo 8",
+  "coordinates": null,
+  "kind": "sighting",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 1069.0,
+      "to_s": 1072.0,
+      "teller": "jim-lovell",
+      "quote": "Please be informed there is a Santa Claus.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "jim-lovell"
+    ],
+    "episodes": [
+      "NO-z5BaM61U"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

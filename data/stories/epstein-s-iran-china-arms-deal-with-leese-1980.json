@@ -1,0 +1,55 @@
+{
+  "id": "epstein-s-iran-china-arms-deal-with-leese-1980",
+  "title": "Epstein's Iran-China arms deal with Leese",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1980,
+    "to": 1989
+  },
+  "place": null,
+  "place_text": "Iran and China",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5723.0,
+      "to_s": 5733.0,
+      "teller": "jason-simosa",
+      "quote": "He actually was involved in a huge $1.3 billion deal between Iran and China with Sir Douglas Lise.",
+      "kind": "secondhand",
+      "cites": [
+        "steve-hoffenberg",
+        "douglas-leese"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 1,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "secondhand",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

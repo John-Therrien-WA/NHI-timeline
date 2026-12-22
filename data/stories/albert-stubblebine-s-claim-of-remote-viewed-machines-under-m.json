@@ -1,0 +1,51 @@
+{
+  "id": "albert-stubblebine-s-claim-of-remote-viewed-machines-under-m",
+  "title": "Albert Stubblebine's claim of remote-viewed machines under Mars",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Mars, underground",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7767.0,
+      "to_s": 7775.0,
+      "teller": "jason-simosa",
+      "quote": "There's also the testimony of Albert Stubblebine, um, who claimed that there are machines on Mars underground and that they've they've remote viewed that.",
+      "kind": "researcher",
+      "cites": [
+        "albert-stubblebine"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

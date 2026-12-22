@@ -1,0 +1,75 @@
+{
+  "id": "richard-miethe-s-flying-disk-account-after-egypt-1940",
+  "title": "Richard Miethe's flying disk account after Egypt",
+  "era": "pre-1947",
+  "years": {
+    "from": 1940,
+    "to": 1969
+  },
+  "place": "egypt",
+  "place_text": "Israel, Egypt, Germany",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4816.0,
+      "to_s": 4829.0,
+      "teller": "jason-simosa",
+      "quote": "Well, a guy who claimed that he was working on this V7 project involving a flying disk. Yes, Richard Miethke goes to Israel and gives that interview after he's been in Egypt claiming he was working on a program down there.",
+      "kind": "researcher",
+      "cites": [
+        "richard-miethe"
+      ],
+      "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 5112.0,
+      "to_s": 5120.0,
+      "teller": "jesse-michels",
+      "quote": "I think Richard Me told a Parisian newspaper as well, if you see any saucers in the sky, it's probably ours that we built.",
+      "kind": "host",
+      "cites": [
+        "richard-miethe"
+      ],
+      "documents": [],
+      "difference": "Places the interview with a Parisian newspaper and quotes Miethe saying any saucers seen are probably ones the Germans built.",
+      "link_reason": "Both are Richard Miethe's press interview claiming German work on flying disks; the Messerschmitt French-paper story has a similar line but a different speaker.",
+      "as_told": {
+        "title": "Miethe tells a Paris paper the saucers are German-built",
+        "years": null,
+        "place_text": "Paris",
+        "story_kind": "testimony"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.7,
+  "profile": {
+    "independent_tellers": 2,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa",
+      "jesse-michels"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.35,
+  "tier": "told-by-several"
+}

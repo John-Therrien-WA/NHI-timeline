@@ -36,7 +36,7 @@
         "edgar-mitchell"
       ],
       "documents": [
-        "edgar-mitchell-database"
+        "free-edgar-mitchell-study"
       ],
       "difference": "Says over 50%, where the story says 52%.",
       "link_reason": "Both are about the Edgar Mitchell (FREE) experiencer database finding that more than half of respondents report humanlike beings.",
@@ -110,11 +110,55 @@
         "place_text": "United States",
         "story_kind": "document"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5430.0,
+      "to_s": 5440.0,
+      "teller": "jesse-michels",
+      "quote": "if you look at the Edgar Mitchell database on abductions, it's like over 50% have pretty positive, neutral to positive, you know, interactions.",
+      "kind": "host",
+      "cites": [
+        "edgar-mitchell"
+      ],
+      "documents": [
+        "free-edgar-mitchell-study"
+      ],
+      "difference": "Puts it as over 50% of abduction cases being neutral to positive interactions.",
+      "link_reason": "Both cite the Edgar Mitchell FREE experiencer database as showing largely friendly or neutral contacts.",
+      "as_told": {
+        "title": "Edgar Mitchell abduction database shows many neutral or positive cases",
+        "years": null,
+        "place_text": "Not stated",
+        "story_kind": "document"
+      }
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 5839.0,
+      "to_s": 5849.0,
+      "teller": "jesse-michels",
+      "quote": "if you look at the Edgar Mitchell, you know, abduction database, I think it's like 5,000 cases, 52% of them are hominids.",
+      "kind": "host",
+      "cites": [
+        "edgar-mitchell"
+      ],
+      "documents": [
+        "free-edgar-mitchell-study"
+      ],
+      "difference": "",
+      "link_reason": "Both cite the Edgar Mitchell database of about 5,000 experiencer cases in which 52% report hominid beings.",
+      "as_told": {
+        "title": "Edgar Mitchell abduction database: most beings are hominids",
+        "years": null,
+        "place_text": "Not stated",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 2.5,
+  "score": 2.0,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -125,7 +169,7 @@
     "researcher": 1,
     "host": 0,
     "documents": 0,
-    "credited_documents": 4,
+    "credited_documents": 3,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
@@ -134,13 +178,15 @@
     ],
     "episodes": [
       "1f16VvXaSSE",
+      "4zd4LhS1WpM",
       "8Rr_nE65KkI",
       "Rjr3Yq-dMUE",
       "Y26iMB0r-f8",
+      "jMJDFndJAwc",
       "yAvD5UTziTo"
     ]
   },
-  "attestation": 1.25,
+  "attestation": 1.0,
   "tier": "told-once",
   "plain": "More than half of the people who report contact with nonhuman beings describe the beings as humanlike. Michels cites this again and again from a survey run by FREE, a research group tied to the Apollo astronaut Edgar Mitchell, which he says holds \"5,000 plus\" accounts from people who say they were abducted. He gives the figure as 52 percent when speaking to Mike Masters, the author of a book called The Extratempestrial Model, which argues that the visitors may be humans from the future, and as \"over 50%\" elsewhere; in another episode he cites the same study for what it found about tissue being sampled from people."
 }

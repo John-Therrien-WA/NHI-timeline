@@ -1,0 +1,53 @@
+{
+  "id": "terminal-lucidity-in-people-with-dementia",
+  "title": "Terminal lucidity in people with dementia",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Unstated",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 4916.0,
+      "to_s": 4928.0,
+      "teller": "tara-swart",
+      "quote": "this book called Threshold by Professor Alexander Batthyány. It's all about terminal lucidity, which is where people with dementia become completely lucid again towards the end of their life.",
+      "kind": "researcher",
+      "cites": [
+        "alexander-batthyany"
+      ],
+      "documents": [
+        "threshold"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "tara-swart"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

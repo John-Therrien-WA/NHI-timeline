@@ -27,19 +27,68 @@
         "cosmic-humanism",
         "reiser-puharich-letters"
       ]
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 5315.0,
+      "to_s": 5330.0,
+      "teller": "greg-malatzi",
+      "quote": "Riser's theory is that this one tone\nwould would sort of go out to to the\nentire planet and every single person it\nwould tap into every person on the\nplanet Earth at the same time",
+      "kind": "researcher",
+      "cites": [
+        "oliver-reiser",
+        "willard-van-de-bogart"
+      ],
+      "documents": [
+        "cosmic-humanism"
+      ],
+      "difference": "Adds Willard's part and Cosmic Humanism, and says the tone would reach every person on Earth at once to raise consciousness.",
+      "link_reason": "Both tell Oliver Reiser's theory of a single tone reaching the planet, from the University of Pittsburgh.",
+      "as_told": {
+        "title": "Reiser and Willard's idea of a single tone to raise planetary consciousness",
+        "years": {
+          "from": 1950,
+          "to": 1979
+        },
+        "place_text": "University of Pittsburgh",
+        "story_kind": "theory"
+      }
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 5286.0,
+      "to_s": 5300.0,
+      "teller": "greg-malatzi",
+      "quote": "there was\nlike this big stack of letters between\nRiser and Buharic and they were\ndiscussing this um, you know, this idea\nof tapping into the planetary\nintelligence and so forth.",
+      "kind": "researcher",
+      "cites": [
+        "oliver-reiser",
+        "andrija-puharich"
+      ],
+      "documents": [
+        "reiser-puharich-letters"
+      ],
+      "difference": "Places the stack of letters in Puharich's archives and frames their subject as tapping into planetary intelligence.",
+      "link_reason": "Both describe the large body of letters between Reiser and Puharich about Reiser's idea.",
+      "as_told": {
+        "title": "Reiser and Puharich letters on tapping planetary intelligence",
+        "years": null,
+        "place_text": "Puharich's archives",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.5,
+  "score": 2.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
+    "researcher": 2,
     "host": 0,
     "documents": 0,
     "credited_documents": 2,
@@ -47,13 +96,15 @@
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
+      "greg-malatzi",
       "unnamed-guest"
     ],
     "episodes": [
-      "2-GeTxXi670"
+      "2-GeTxXi670",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.75,
-  "tier": "told-once",
+  "attestation": 1.0,
+  "tier": "well-attested",
   "plain": "A thinker at the University of Pittsburgh named Oliver Reiser is said to have built a \"tone\" theory of the universe and to have exchanged \"dozens and dozens of letters\" with Andrija Puharich, a researcher the episode calls a CIA scientist. An unnamed researcher on the show describes this, drawing on Reiser's work Cosmic Humanism and the letters themselves, and brings Einstein into the account of Reiser's ideas."
 }

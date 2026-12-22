@@ -22,33 +22,57 @@
       "documents": [
         "the-sirius-mystery"
       ]
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 4083.0,
+      "to_s": 4093.0,
+      "teller": "jesse-michels",
+      "quote": "they knew that uh the Sirius star system was a binary star system, I think, yeah, well before this came out astronomically.",
+      "kind": "secondhand",
+      "cites": [
+        "robert-temple",
+        "carl-sagan"
+      ],
+      "documents": [
+        "the-sirius-mystery"
+      ],
+      "difference": "Adds that they knew this well before astronomers did, credits The Sirius Mystery and mentions Carl Sagan.",
+      "link_reason": "Both tell that the Dogon of Mali knew Sirius was a binary system, credited to Robert Temple.",
+      "as_told": {
+        "title": "Dogon knowledge of the Sirius binary system",
+        "years": null,
+        "place_text": "Mali",
+        "story_kind": "cosmology"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 0.7,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
-    "host": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "secondhand",
     "tellers": [
       "jesse-michels"
     ],
     "episodes": [
-      "lcaY-rd9Dhc"
+      "lcaY-rd9Dhc",
+      "wE_hmeP-Q30"
     ]
   },
-  "attestation": 0.35,
+  "attestation": 0.75,
   "tier": "told-once",
   "plain": "The Dogon, a people of Mali, are said to have known in their old traditions that Sirius is really two bodies, Sirius A and Sirius B, though the second cannot be seen with the naked eye. Michels brings this up from The Sirius Mystery, a book by the writer Robert Temple, saying they \"somehow\" knew of \"two Sirius planets\"; if true, it would suggest the knowledge came to them from somewhere outside."
 }

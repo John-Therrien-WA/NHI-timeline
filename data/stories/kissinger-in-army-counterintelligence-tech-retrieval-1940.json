@@ -23,6 +23,29 @@
         "henry-kissinger"
       ],
       "documents": []
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 2119.0,
+      "to_s": 2126.0,
+      "teller": "jesse-michels",
+      "quote": "In fact, he was also doing\nNazi tech retrieval stuff, too. He was\nat Oberammergau in Germany.",
+      "kind": "host",
+      "cites": [
+        "henry-kissinger"
+      ],
+      "documents": [],
+      "difference": "Specifies that the retrieval was of Nazi technology and places him at Oberammergau.",
+      "link_reason": "Both say Kissinger, in the 1940s, was doing tech retrieval in Army service in Europe.",
+      "as_told": {
+        "title": "Kissinger's Nazi tech retrieval work at Oberammergau",
+        "years": {
+          "from": 1940,
+          "to": 1949
+        },
+        "place_text": "Oberammergau, Germany",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
@@ -46,6 +69,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "U3bNSUiCvPg",
       "nTiFs8LudUo"
     ]
   },

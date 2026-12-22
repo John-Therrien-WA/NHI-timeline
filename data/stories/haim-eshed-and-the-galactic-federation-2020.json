@@ -154,40 +154,114 @@
         "place_text": "Israel",
         "story_kind": "testimony"
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1209.0,
+      "to_s": 1223.0,
+      "teller": "jonathan-caplan",
+      "quote": "And that interview went actually even\nfurther than book and talked about\nagreements between the United States,\none or two other countries, and a\nfederation called the what he called the\nGalactic Federation.",
+      "kind": "researcher",
+      "cites": [
+        "haim-eshed",
+        "hanan-yablonka"
+      ],
+      "documents": [
+        "beyond-the-horizon"
+      ],
+      "difference": "Says the interview went further than the book, describing agreements between the United States, one or two other countries and the Federation.",
+      "link_reason": "Both are Haim Eshed's 2020 claims about a Galactic Federation.",
+      "as_told": {
+        "title": "Haim Eshed's claims of agreements with a Galactic Federation",
+        "years": {
+          "from": 2020,
+          "to": 2020
+        },
+        "place_text": "Israel",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7620.0,
+      "to_s": 7636.0,
+      "teller": "jesse-michels",
+      "quote": "in his own biography is saying that we have bases that are with men on the on not only the moon, but on Mars, underground in Mars.",
+      "kind": "host",
+      "cites": [
+        "haim-eshed"
+      ],
+      "documents": [
+        "haim-eshed-s-biography"
+      ],
+      "difference": "Adds bases with humans on the Moon as well as underground on Mars, plus crash retrievals and the Grand Canyon.",
+      "link_reason": "This is Haim Eshed's set of claims in his biography (bases on the Moon and Mars, the Galactic Federation), the same former Israeli space chief and claims as the Eshed story.",
+      "as_told": {
+        "title": "Haim Eshed: bases, crash retrievals and a Galactic Federation",
+        "years": null,
+        "place_text": "Moon, Mars, Grand Canyon",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7698.0,
+      "to_s": 7707.0,
+      "teller": "jason-simosa",
+      "quote": "the Israeli space program is literally putting that to his name in his official autobiography as well",
+      "kind": "researcher",
+      "cites": [
+        "uri-geller"
+      ],
+      "documents": [
+        "haim-eshed-s-biography"
+      ],
+      "difference": "Stresses that he put his name to it in an official Hebrew autobiography, and brings in Uri Geller as a credit.",
+      "link_reason": "The former Israeli space program figure who put his claim in his official autobiography is Eshed, the same claims as in telling 4 and the Eshed story.",
+      "as_told": {
+        "title": "Former Israeli space program figure puts his claim in his official autobiography",
+        "years": null,
+        "place_text": "Israel; Mars",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 3.5,
+  "score": 5.0,
   "profile": {
-    "independent_tellers": 3,
+    "independent_tellers": 5,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 3,
-    "researcher": 0,
+    "researcher": 2,
     "host": 0,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
       "chris-ramsay",
       "james-fox",
-      "jesse-michels"
+      "jason-simosa",
+      "jesse-michels",
+      "jonathan-caplan"
     ],
     "episodes": [
       "-0g3lLGxNfc",
       "2-GeTxXi670",
       "JpLThEF2dTM",
+      "M6tnYsvAD8g",
       "bVhSPH2A5Vw",
       "h3u8EkGI8OQ",
+      "jMJDFndJAwc",
       "p0S0BfoZy0w"
     ]
   },
-  "attestation": 1.75,
+  "attestation": 2.5,
   "tier": "well-attested",
   "plain": "In 2020 Haim Eshed, the former head of Israel's space program, is said to have claimed that aliens organised as a \"Galactic Federation\" are in contact with Earth's governments. Michels brings it up again and again. He calls Eshed the head of the Israeli space force and says Eshed made the claim in an autobiography. As Michels tells it, Eshed said the United States and other nations have had \"Direct contact with a Galactic Federation\", spoke of a secret space program and an underground base on Mars, and said that \"there are like factions of aliens fighting each other\" and American astronauts \"working with aliens under the ground in Mars\". The UFO investigator James Fox does not name Eshed or the Federation. He only stresses that the man was head of Israel's \"equivalent of space force\", which he calls \"an extremely important position\". Another guest, Chris Ramsay, adds that the Federation is said to be \"here to stop our nukes.\" The weight they give it is that the claim, if true, comes from someone senior in a country's defence establishment."
 }

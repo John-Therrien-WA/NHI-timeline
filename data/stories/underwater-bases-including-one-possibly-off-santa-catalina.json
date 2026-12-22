@@ -1,0 +1,51 @@
+{
+  "id": "underwater-bases-including-one-possibly-off-santa-catalina",
+  "title": "Underwater bases, including one possibly off Santa Catalina",
+  "era": null,
+  "years": null,
+  "place": "catalina-island-ca",
+  "place_text": "Off Santa Catalina Island",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2853.0,
+      "to_s": 2861.0,
+      "teller": "jonathan-caplan",
+      "quote": "everybody has spoken about a base\npossibly off Santa Catalina or Island\nbecause so many craft have come out of\nthe water and gone back.",
+      "kind": "researcher",
+      "cites": [
+        "david-grusch"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

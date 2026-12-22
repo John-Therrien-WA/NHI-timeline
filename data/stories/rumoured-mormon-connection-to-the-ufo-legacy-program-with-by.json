@@ -18,6 +18,24 @@
       "kind": "host",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 6042.0,
+      "to_s": 6051.0,
+      "teller": "jesse-michels",
+      "quote": "BYU, Brigham Young University is rumored to I think supply some of the legacy program.",
+      "kind": "host",
+      "cites": [],
+      "documents": [],
+      "difference": "Says BYU is rumoured to 'supply some of' the program, hedged with 'I think', without naming the wider Mormon connection in the quote.",
+      "link_reason": "Both are the rumour that BYU feeds or supplies the UFO legacy program.",
+      "as_told": {
+        "title": "BYU rumored to supply the legacy program",
+        "years": null,
+        "place_text": "Brigham Young University, Utah",
+        "story_kind": "place-lore"
+      }
     }
   ],
   "related": [],
@@ -41,6 +59,7 @@
       "jesse-michels"
     ],
     "episodes": [
+      "M6tnYsvAD8g",
       "uYyXpx7ADJQ"
     ]
   },

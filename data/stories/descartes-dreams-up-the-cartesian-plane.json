@@ -1,0 +1,53 @@
+{
+  "id": "descartes-dreams-up-the-cartesian-plane",
+  "title": "Descartes dreams up the Cartesian plane",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 7730.0,
+      "to_s": 7741.0,
+      "teller": "jesse-michels",
+      "quote": "Descartes famously had a dream, you know, while he was a Prussian soldier in the 30 Years' War where he sort of, you know, dreamt up the the Cartesian plane.",
+      "kind": "host",
+      "cites": [
+        "jimena-canales"
+      ],
+      "documents": [
+        "bedeviled"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.7,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "4zd4LhS1WpM"
+    ]
+  },
+  "attestation": 0.35,
+  "tier": "told-once"
+}

@@ -25,6 +25,28 @@
       "documents": [
         "sol-foundation-white-paper-on-uaps-and-financial-stability-r"
       ]
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5611.0,
+      "to_s": 5625.0,
+      "teller": "jesse-michels",
+      "quote": "Helen McCall I believe is this uh Bank of England uh analyst who wrote this paper about the implications for disclosure for the modern economy.",
+      "kind": "host",
+      "cites": [
+        "helen-mccall"
+      ],
+      "documents": [
+        "sol-foundation-white-paper-on-uaps-and-financial-stability-r"
+      ],
+      "difference": "Describes McCall as a Bank of England analyst and frames the paper as about disclosure's implications for the modern economy, without mentioning the Sol Foundation.",
+      "link_reason": "Both refer to Helen McCall's paper on the implications of UAP disclosure for the economy and financial stability, the Sol Foundation white paper.",
+      "as_told": {
+        "title": "Bank of England analyst's paper on disclosure and the economy",
+        "years": null,
+        "place_text": "United Kingdom",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [
@@ -45,29 +67,31 @@
     }
   ],
   "tags": [],
-  "score": 1.0,
+  "score": 1.2,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
     "researcher": 1,
-    "host": 0,
+    "host": 1,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
+      "jesse-michels",
       "matthew-pines"
     ],
     "episodes": [
-      "LpLFWdsIU7M"
+      "LpLFWdsIU7M",
+      "jMJDFndJAwc"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-once",
+  "attestation": 0.6,
+  "tier": "well-attested",
   "plain": "A writer named Helen McCall wrote a white paper for a group called the Sol Foundation on whether UAPs, the official term for UFOs, could be a risk to financial stability. The researcher Matthew Pines mentions it to Michels, without saying what it concludes. The question is whether official word of things in the sky that no one can explain could shake the markets."
 }

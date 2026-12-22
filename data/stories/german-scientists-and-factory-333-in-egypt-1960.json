@@ -1,0 +1,56 @@
+{
+  "id": "german-scientists-and-factory-333-in-egypt-1960",
+  "title": "German scientists and Factory 333 in Egypt",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1960,
+    "to": 1963
+  },
+  "place": "egypt",
+  "place_text": "Egypt",
+  "coordinates": null,
+  "kind": "program",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 4926.0,
+      "to_s": 4931.0,
+      "teller": "jason-simosa",
+      "quote": "there was a place called Factory 333. They were definitely building ballistic missiles.",
+      "kind": "researcher",
+      "cites": [
+        "wilhelm-voss",
+        "otto-skorzeny",
+        "reinhard-gehlen"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

@@ -23,6 +23,24 @@
         "gianini"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 2392.0,
+      "to_s": 2405.0,
+      "teller": "armando-fortunato",
+      "quote": "The infection he had is extremely rare,\nnot impossible.\nA scratch or some sort of contact with\nan extraterrestrial\nshouldn't be ruled out.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Adds that a scratch or some contact with an extraterrestrial should not be ruled out.",
+      "link_reason": "This is the same Armando Fortunato statement that Chereze's infection was extremely rare but not impossible.",
+      "as_told": {
+        "title": "Autopsy doctor on Chereze's rare infection",
+        "years": null,
+        "place_text": "Varginha, Brazil",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [
@@ -177,6 +195,7 @@
       "armando-fortunato"
     ],
     "episodes": [
+      "jMJDFndJAwc",
       "nqLnEVcZ8vE"
     ]
   },

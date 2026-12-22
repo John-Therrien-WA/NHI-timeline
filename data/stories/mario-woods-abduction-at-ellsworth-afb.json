@@ -190,6 +190,51 @@
       "kind": "journalist",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "4zd4LhS1WpM",
+      "from_s": 8961.0,
+      "to_s": 8964.0,
+      "teller": "jesse-michels",
+      "quote": "if Mario Woods, you know, gets abducted at Ellsworth Air",
+      "kind": "host",
+      "cites": [
+        "mario-woods"
+      ],
+      "documents": [],
+      "difference": "A passing mention with no year, companion or other detail.",
+      "link_reason": "Both are Mario Woods's abduction at Ellsworth Air Force Base.",
+      "as_told": {
+        "title": "Mario Woods abducted at Ellsworth",
+        "years": null,
+        "place_text": "Ellsworth Air Force Base",
+        "story_kind": "encounter"
+      }
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 5698.0,
+      "to_s": 5713.0,
+      "teller": "jesse-michels",
+      "quote": "he was stationed at Ellsworth Air Force Base, which is a nuclear site in South Dakota, in 1977, and he had this remarkable experience of encountering aliens on a nuclear site",
+      "kind": "secondhand",
+      "cites": [
+        "mario-woods",
+        "michael-johnson",
+        "an-air-force-office-of-special-investiga"
+      ],
+      "documents": [],
+      "difference": "Frames it as meeting aliens on a nuclear site, credited also to Michael Johnson and an Air Force OSI source.",
+      "link_reason": "Both tell of Mario Woods encountering beings while stationed at Ellsworth Air Force Base, South Dakota, in 1977.",
+      "as_told": {
+        "title": "Mario Woods meets beings at a nuclear site",
+        "years": {
+          "from": 1977,
+          "to": 1977
+        },
+        "place_text": "Ellsworth Air Force Base, South Dakota",
+        "story_kind": "encounter"
+      }
     }
   ],
   "related": [],
@@ -214,8 +259,10 @@
       "robert-hastings"
     ],
     "episodes": [
+      "4zd4LhS1WpM",
       "GQlWf54K_7Y",
       "KGD1nuM4MR8",
+      "PKAzN4fgrMs",
       "WBTqsbwJyqU",
       "h6zMVkncTsE",
       "rjUdn6FklAU",

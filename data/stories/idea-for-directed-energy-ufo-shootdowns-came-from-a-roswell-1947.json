@@ -24,6 +24,30 @@
         "pippa-malmgren"
       ],
       "documents": []
+    },
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 2909.0,
+      "to_s": 2921.0,
+      "teller": "jesse-michels",
+      "quote": "Harold said that after the 1947 Roswell crash, one alien being survived. That survivor was apparently held and questioned for years.",
+      "kind": "secondhand",
+      "cites": [
+        "pippa-malmgren",
+        "harold-malmgren"
+      ],
+      "documents": [],
+      "difference": "Specifies X-ray blasts and adds that the survivor was held and questioned for years.",
+      "link_reason": "Both say, through Harold and Pippa Malmgren, that a being surviving the 1947 Roswell crash gave the idea of using directed energy against UFOs.",
+      "as_told": {
+        "title": "Surviving Roswell being gives the idea of X-ray blasts against UFOs",
+        "years": {
+          "from": 1947,
+          "to": 1947
+        },
+        "place_text": "Roswell; USA",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
@@ -47,7 +71,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "09KP8XVf5nY"
+      "09KP8XVf5nY",
+      "NO-z5BaM61U"
     ]
   },
   "attestation": 0.5,

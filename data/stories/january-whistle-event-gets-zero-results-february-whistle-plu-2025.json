@@ -21,14 +21,32 @@
       "kind": "firsthand",
       "cites": [],
       "documents": []
+    },
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 3744.0,
+      "to_s": 3752.0,
+      "teller": "unnamed-speaker-in-skywatcher-clip",
+      "quote": "Up until February, I'd never seen a UAP with a naked eye. In February, we actually had the for for the first time, the dog whistle paired with psionic assets.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "An unnamed speaker stresses that they had never seen a UAP with the naked eye before that February.",
+      "link_reason": "Both are Skywatcher's account of February, when the dog whistle combined with psionic assets produced the first naked-eye UAP sighting.",
+      "as_told": {
+        "title": "First naked-eye UAP with dog whistle and psionic assets",
+        "years": null,
+        "place_text": "not stated",
+        "story_kind": "sighting"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 2.0,
+  "score": 4.0,
   "profile": {
-    "independent_tellers": 1,
-    "firsthand": 1,
+    "independent_tellers": 2,
+    "firsthand": 2,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
@@ -41,13 +59,15 @@
     "contradicted": false,
     "strongest_kind": "firsthand",
     "tellers": [
-      "skywatcher"
+      "skywatcher",
+      "unnamed-speaker-in-skywatcher-clip"
     ],
     "episodes": [
+      "wE_hmeP-Q30",
       "y_8IKKcTntQ"
     ]
   },
-  "attestation": 1.0,
-  "tier": "told-once",
+  "attestation": 2.0,
+  "tier": "well-attested",
   "plain": "The team at Skywatcher, a startup that says it can summon UFOs, says that at a January 2025 event at its field site it brought its equipment but no \"whistle\", its name for a signal meant to call the objects, and got zero results. In February it used the whistle together with psionics, by which it means sending out signals with the mind, and the team says it saw its first UAP (unidentified anomalous phenomenon, the current term for a UFO) with the naked eye. The team tells Michels this as its own field results. If true, these objects would respond when called."
 }

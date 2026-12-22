@@ -1,0 +1,69 @@
+{
+  "id": "joy-milne-smells-her-husband-s-parkinson-s",
+  "title": "Joy Milne smells her husband's Parkinson's",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Not stated",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 3490.0,
+      "to_s": 3505.0,
+      "teller": "tara-swart",
+      "quote": "Joy Milne um sensed a change of smell in her husband which led him to get his Parkinson's disease diagnosis earlier than he would have through the current next technology that was available.",
+      "kind": "researcher",
+      "cites": [
+        "joy-milne"
+      ],
+      "documents": []
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 3516.0,
+      "to_s": 3527.0,
+      "teller": "joy-milne",
+      "quote": "My nose had diagnosed him. And it took medicine 12 years later to catch up and he was diagnosed with Parkinson's disease.",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Told firsthand and adds that medicine took 12 years to catch up.",
+      "link_reason": "The same event as telling 3: Joy Milne detecting her husband's Parkinson's by smell before medicine diagnosed it, here in her own words.",
+      "as_told": {
+        "title": "Joy Milne: my nose diagnosed him first",
+        "years": null,
+        "place_text": "Not stated",
+        "story_kind": "testimony"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 1,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "joy-milne"
+    ],
+    "episodes": [
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

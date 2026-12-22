@@ -1,0 +1,51 @@
+{
+  "id": "french-officials-report-unclaimed-satellites",
+  "title": "French officials report unclaimed satellites",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Space",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7593.0,
+      "to_s": 7604.0,
+      "teller": "jason-simosa",
+      "quote": "the the the French intelligence officials who blew the whistle on dozens of satellites that didn't report into any nation that were floating up in space",
+      "kind": "researcher",
+      "cites": [
+        "french-intelligence-officials"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

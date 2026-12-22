@@ -1,0 +1,74 @@
+{
+  "id": "the-1803-hitachi-drifting-pod-and-the-red-haired-woman",
+  "title": "The 1803 Hitachi drifting pod and the red-haired woman",
+  "era": null,
+  "years": {
+    "from": 1803,
+    "to": 1803
+  },
+  "place": "japan",
+  "place_text": "Hitachi province, Japan",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "NO-z5BaM61U",
+      "from_s": 4306.0,
+      "to_s": 4318.0,
+      "teller": "jesse-michels",
+      "quote": "legend is usually dated to around 1803 [music] during Japan's Edo period when fishermen in the Hitachi province [music] found a round object drifting in the water.",
+      "kind": "host",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 6575.0,
+      "to_s": 6585.0,
+      "teller": "jesse-michels",
+      "quote": "Fishermen off the coast of the Hitachi province spotted a strange egg-shaped object out at sea. They towed it back to shore.",
+      "kind": "host",
+      "cites": [],
+      "documents": [],
+      "difference": "Calls the object egg-shaped rather than round, and says the fishermen towed it back to shore.",
+      "link_reason": "Both tell the 1803 legend of fishermen in Hitachi province finding a strange object drifting at sea, with the pale or red-haired woman.",
+      "as_told": {
+        "title": "Egg-shaped craft and pale woman off Hitachi",
+        "years": {
+          "from": 1803,
+          "to": 1803
+        },
+        "place_text": "Coast of Hitachi province, Japan",
+        "story_kind": "encounter"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.2,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "NO-z5BaM61U",
+      "PKAzN4fgrMs"
+    ]
+  },
+  "attestation": 0.1,
+  "tier": "told-once"
+}

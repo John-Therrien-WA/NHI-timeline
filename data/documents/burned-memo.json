@@ -1,9 +1,12 @@
 {
   "id": "burned-memo",
-  "title": "burned memo",
+  "title": "Burned memo",
   "issuer": null,
   "date": null,
   "url": null,
   "kind": null,
-  "attests": []
+  "attests": [],
+  "aliases": [
+    "burnt-memo"
+  ]
 }

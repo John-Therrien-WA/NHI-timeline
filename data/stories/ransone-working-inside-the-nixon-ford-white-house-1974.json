@@ -1,0 +1,54 @@
+{
+  "id": "ransone-working-inside-the-nixon-ford-white-house-1974",
+  "title": "Ransone working inside the Nixon/Ford White House",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1974,
+    "to": 1975
+  },
+  "place": "washington-dc",
+  "place_text": "White House, Washington",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "wE_hmeP-Q30",
+      "from_s": 1889.0,
+      "to_s": 1903.0,
+      "teller": "greg-malatzi",
+      "quote": "I spoke to two people who um knew her back then. Again, both didn't want to go on the record, both didn't want to be interviewed for anything, but at least said, you know, they knew her. She was actively working in the White House.",
+      "kind": "researcher",
+      "cites": [
+        "two-unnamed-people-who-knew-her"
+      ],
+      "documents": []
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "greg-malatzi"
+    ],
+    "episodes": [
+      "wE_hmeP-Q30"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

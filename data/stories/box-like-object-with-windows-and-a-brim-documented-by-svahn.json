@@ -1,0 +1,55 @@
+{
+  "id": "box-like-object-with-windows-and-a-brim-documented-by-svahn",
+  "title": "Box-like object with windows and a brim, documented by Svahn",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "unspecified",
+  "coordinates": null,
+  "kind": "sighting",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 1482.0,
+      "to_s": 1494.0,
+      "teller": "clas-svahn",
+      "quote": "When she [music] draw the object to me, it looks like a box [music] with sharp edges and big windows and a brim like a like a hat.",
+      "kind": "researcher",
+      "cites": [
+        "an-unnamed-woman-witness"
+      ],
+      "documents": [],
+      "replay_of": {
+        "episode": "Rjr3Yq-dMUE",
+        "from_s": 2430.0
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "clas-svahn"
+    ],
+    "episodes": [
+      "U3bNSUiCvPg"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

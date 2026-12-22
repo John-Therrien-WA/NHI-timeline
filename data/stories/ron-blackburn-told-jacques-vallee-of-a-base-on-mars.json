@@ -1,0 +1,54 @@
+{
+  "id": "ron-blackburn-told-jacques-vallee-of-a-base-on-mars",
+  "title": "Ron Blackburn told Jacques Vallée of a base on Mars",
+  "era": null,
+  "years": null,
+  "place": null,
+  "place_text": "Mars",
+  "coordinates": null,
+  "kind": "testimony",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "M6tnYsvAD8g",
+      "from_s": 7756.0,
+      "to_s": 7762.0,
+      "teller": "jason-simosa",
+      "quote": "other person who said there was a base on the on on Mars was Ron Blackburn, who worked for Lockheed Martin Skunkworks.",
+      "kind": "researcher",
+      "cites": [
+        "ron-blackburn",
+        "jacques-vallee"
+      ],
+      "documents": [
+        "forbidden-science"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jason-simosa"
+    ],
+    "episodes": [
+      "M6tnYsvAD8g"
+    ]
+  },
+  "attestation": 0.5,
+  "tier": "told-once"
+}

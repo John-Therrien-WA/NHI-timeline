@@ -98,6 +98,27 @@
         "place_text": "Princeton University, New Jersey",
         "story_kind": "program"
       }
+    },
+    {
+      "episode": "PKAzN4fgrMs",
+      "from_s": 6230.0,
+      "to_s": 6241.0,
+      "teller": "jesse-michels",
+      "quote": "in a statistically significant fashion, he sees that there's some sort of skewing going on based on the observer's intention. And this lab was set up by the dean of the Princeton Engineering School",
+      "kind": "secondhand",
+      "cites": [
+        "an-unnamed-friend-who-worked-at-the-lab",
+        "the-dean-of-the-princeton-engineering-sc"
+      ],
+      "documents": [],
+      "difference": "Relays it from an unnamed friend who worked at the lab, without naming Jahn or mentioning Navy interest.",
+      "link_reason": "Both describe the Princeton lab's random event generator research, set up by the engineering dean, finding an effect of observer intention.",
+      "as_told": {
+        "title": "Princeton lab's random event generator experiments",
+        "years": null,
+        "place_text": "Princeton",
+        "story_kind": "program"
+      }
     }
   ],
   "related": [],
@@ -121,6 +142,7 @@
       "herb-metts"
     ],
     "episodes": [
+      "PKAzN4fgrMs",
       "PiFbeWfA3LM",
       "eQIMantuasQ",
       "lcaY-rd9Dhc",

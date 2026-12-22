@@ -1,0 +1,74 @@
+{
+  "id": "frequent-ufos-at-nuclear-bases-some-tampering-with-weapons-1945",
+  "title": "Frequent UFOs at nuclear bases, some tampering with weapons",
+  "era": "pre-1947",
+  "years": {
+    "from": 1945,
+    "to": 1945
+  },
+  "place": "united-states",
+  "place_text": "Nuclear sites in the United States, United Kingdom and former Soviet Union",
+  "coordinates": null,
+  "kind": "place-lore",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 666.0,
+      "to_s": 684.0,
+      "teller": "jesse-michels",
+      "quote": "From Malmstrom to F. E. Warren, to Savannah River Site, to Minot, to Vandenberg, essentially every major nuclear base in the United States, not to mention bases in the United Kingdom [music] and former Soviet Union, have all seen frequent UFOs.",
+      "kind": "host",
+      "cites": [],
+      "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4535.0,
+      "to_s": 4546.0,
+      "teller": "jonathan-caplan",
+      "quote": "UFOs have flown over nuclear weapons storage facilities or have actually shut down missiles.",
+      "kind": "researcher",
+      "cites": [],
+      "documents": [
+        "jonathan-caplan-s-book"
+      ],
+      "difference": "Specifies flights over storage facilities and missile shutdowns, citing Caplan's own book, with no mention of British or Soviet bases.",
+      "link_reason": "Both make the general claim that UFOs have appeared over nuclear weapons sites and interfered with the weapons.",
+      "as_told": {
+        "title": "UFOs over nuclear weapons sites and missile shutdowns",
+        "years": null,
+        "place_text": "Nuclear weapons storage facilities and missile sites",
+        "story_kind": "encounter"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 1.2,
+  "profile": {
+    "independent_tellers": 2,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jesse-michels",
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "U3bNSUiCvPg",
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.6,
+  "tier": "well-attested"
+}

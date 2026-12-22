@@ -1,0 +1,89 @@
+{
+  "id": "asakawa-sees-unknown-flying-objects-as-a-child",
+  "title": "Asakawa sees unknown flying objects as a child",
+  "era": null,
+  "years": null,
+  "place": "japan",
+  "place_text": "Japan",
+  "coordinates": null,
+  "kind": "sighting",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 769.0,
+      "to_s": 794.0,
+      "teller": "jesse-michels",
+      "quote": "He also is a witness to multiple UFOs, taking us to the very first spots he saw these unknown flying objects as a child.",
+      "kind": "host",
+      "cites": [
+        "yoshiharu-asakawa"
+      ],
+      "documents": []
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 3100.0,
+      "to_s": 3109.0,
+      "teller": "jesse-michels",
+      "quote": "brings me back to what Asakawa said\nabout his sighting when he was a boy,\nabout the shapes he saw hanging low in\nthe sky.",
+      "kind": "secondhand",
+      "cites": [
+        "yoshiharu-asakawa"
+      ],
+      "documents": [],
+      "difference": "Adds that he saw shapes hanging low in the sky, looking toward Mount Fuji.",
+      "link_reason": "Both are Asakawa's childhood sighting of unknown objects in Japan, relayed by Jesse Michels. The bright-cloud light story gives no sign of being from his boyhood.",
+      "as_told": {
+        "title": "Asakawa's boyhood sighting of shapes hanging low in the sky toward Mount Fuji",
+        "years": null,
+        "place_text": "Japan, looking west toward Mount Fuji",
+        "story_kind": "sighting"
+      }
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 3309.0,
+      "to_s": 3318.0,
+      "teller": "yoshiharu-asakawa",
+      "quote": "それ と この 間 私 が 昔 住ん で た ところ で 3 つ の 光 が\nこういう ふう に 動い たって 示し た ん です けど、",
+      "kind": "firsthand",
+      "cites": [],
+      "documents": [],
+      "difference": "Told firsthand, specifying three lights that moved in a particular way near his former home in the Takafunedai area.",
+      "link_reason": "Asakawa himself describes lights seen where he used to live in his youth, within view of Fuji, which is the childhood sighting at the first spots he showed Michels.",
+      "as_told": {
+        "title": "Three moving lights seen near a former home, linked to Mount Fuji",
+        "years": null,
+        "place_text": "Takafunedai area, Japan, within view of Mount Fuji",
+        "story_kind": "sighting"
+      }
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.0,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 1,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "yoshiharu-asakawa"
+    ],
+    "episodes": [
+      "U3bNSUiCvPg"
+    ]
+  },
+  "attestation": 1.0,
+  "tier": "told-once"
+}

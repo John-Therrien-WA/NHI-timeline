@@ -54,7 +54,7 @@
       "quote": "a JAL Airlines flight 6, JAL 1628. It was a Japan Airlines cargo flight piloted by Captain Kenju Teruchi.",
       "kind": "researcher",
       "cites": [
-        "kenju-teruchi",
+        "kenju-terauchi",
         "daniel-kumbbe"
       ],
       "documents": [],
@@ -67,6 +67,29 @@
           "to": 1986
         },
         "place_text": "Alaska",
+        "story_kind": "encounter"
+      }
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 901.0,
+      "to_s": 915.0,
+      "teller": "jesse-michels",
+      "quote": "He later said it was so enormous that it was the size of two aircraft carriers shaped like a walnut hanging there in the night sky next to his plane for 50 whole minutes.",
+      "kind": "host",
+      "cites": [
+        "kenju-terauchi"
+      ],
+      "documents": [],
+      "difference": "Describes a walnut-shaped object the size of two aircraft carriers that stayed beside the plane for 50 minutes, against about 45 in the story.",
+      "link_reason": "Both tell of the 1986 Japan Airlines cargo flight 1628 encounter over Alaska with Captain Terauchi.",
+      "as_told": {
+        "title": "Japan Airlines flight 1628 encounter over Alaska",
+        "years": {
+          "from": 1986,
+          "to": 1986
+        },
+        "place_text": "Alaska airspace",
         "story_kind": "encounter"
       }
     }
@@ -94,6 +117,7 @@
     "episodes": [
       "8Rr_nE65KkI",
       "IWui5cBkwoE",
+      "U3bNSUiCvPg",
       "nRKNVFQBi38"
     ]
   },

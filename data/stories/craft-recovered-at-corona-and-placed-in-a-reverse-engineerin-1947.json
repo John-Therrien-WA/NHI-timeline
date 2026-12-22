@@ -1,0 +1,78 @@
+{
+  "id": "craft-recovered-at-corona-and-placed-in-a-reverse-engineerin-1947",
+  "title": "Craft recovered at Corona and placed in a reverse engineering program",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1947,
+    "to": 1947
+  },
+  "place": "new-mexico",
+  "place_text": "Corona, New Mexico (Roswell)",
+  "coordinates": null,
+  "kind": "crash-retrieval",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1573.0,
+      "to_s": 1582.0,
+      "teller": "jonathan-caplan",
+      "quote": "If Roswell happened,\nif a craft was recovered,\nas I'm firmly convinced it was at\nCorona,",
+      "kind": "researcher",
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "related": [
+    {
+      "story": "analysis-of-san-augustine-new-mexico-crash-wreckage-1947",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "colonel-blanchard-announces-a-crashed-flying-saucer-1947",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "plains-of-san-agustin-saucer-crash-with-dead-aliens-and-one-1947",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "red-haired-colonel-takes-over-roswell-base-and-clears-debris-1947",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "roswell-corona-crash-confirmed-via-ed-mitchell-and-admiral-w-1947",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 0.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 1,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 0,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "researcher",
+    "tellers": [
+      "jonathan-caplan"
+    ],
+    "episodes": [
+      "jMJDFndJAwc"
+    ]
+  },
+  "attestation": 0.25,
+  "tier": "told-once"
+}

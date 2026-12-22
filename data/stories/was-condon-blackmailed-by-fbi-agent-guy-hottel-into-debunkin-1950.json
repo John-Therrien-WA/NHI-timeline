@@ -24,6 +24,33 @@
         "guy-hottel"
       ],
       "documents": []
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 4914.0,
+      "to_s": 4920.0,
+      "teller": "jesse-michels",
+      "quote": "was he sort of blackmailed by Guy Hottel to like, you know, stigmatize the entire issue?",
+      "kind": "host",
+      "cites": [
+        "edward-condon",
+        "gordon-gray",
+        "guy-hottel",
+        "donald-menzel",
+        "lewis-branscomb"
+      ],
+      "documents": [],
+      "difference": "Also brings in the loss and restoration of Condon's Q clearance, crediting Gordon Gray, Donald Menzel and Lewis Branscomb.",
+      "link_reason": "Both ask whether Condon, during the trouble over his clearance, was blackmailed by FBI agent Guy Hottel into debunking UFOs.",
+      "as_told": {
+        "title": "Condon's lost and restored Q clearance and possible blackmail into debunking",
+        "years": {
+          "from": 1960,
+          "to": 1969
+        },
+        "place_text": "United States",
+        "story_kind": "theory"
+      }
     }
   ],
   "related": [
@@ -63,7 +90,8 @@
       "jesse-michels"
     ],
     "episodes": [
-      "TH10mD9hQas"
+      "TH10mD9hQas",
+      "jMJDFndJAwc"
     ]
   },
   "attestation": 0.1,

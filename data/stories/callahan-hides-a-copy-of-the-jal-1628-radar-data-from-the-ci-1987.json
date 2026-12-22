@@ -25,33 +25,60 @@
       "documents": [
         "jal-1628-radar-data"
       ]
+    },
+    {
+      "episode": "U3bNSUiCvPg",
+      "from_s": 962.0,
+      "to_s": 975.0,
+      "teller": "jesse-michels",
+      "quote": "And according to Callahan, when it was over, they took the data and they told everyone present that the meeting never happened. Callahan says he quietly kept his own copies.",
+      "kind": "secondhand",
+      "cites": [
+        "john-callahan"
+      ],
+      "documents": [
+        "john-callahan-s-published-copies-of-the-data"
+      ],
+      "difference": "Adds that everyone present was told the meeting never happened, and does not mention the CIA or a box under the table.",
+      "link_reason": "Both tell of John Callahan keeping his own copy of the JAL 1628 radar data when officials took it.",
+      "as_told": {
+        "title": "Callahan says the JAL 1628 data was taken at a classified briefing",
+        "years": {
+          "from": 1980,
+          "to": 1989
+        },
+        "place_text": "United States",
+        "story_kind": "testimony"
+      }
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.5,
+  "score": 3.0,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 2,
     "researcher": 0,
     "host": 0,
     "documents": 0,
-    "credited_documents": 1,
+    "credited_documents": 2,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
+      "jesse-michels",
       "kevin-knuth"
     ],
     "episodes": [
-      "IWui5cBkwoE"
+      "IWui5cBkwoE",
+      "U3bNSUiCvPg"
     ]
   },
-  "attestation": 0.75,
-  "tier": "told-once",
+  "attestation": 1.5,
+  "tier": "well-attested",
   "plain": "When the CIA came for the radar records of Japan Air Lines flight 1628, whose crew had reported an unknown object, an official of the FAA named John Callahan is said to have copied the records first and hidden the copies in a box under the table. The researcher Kevin Knuth tells Michels this as he heard it from Callahan, as an example of evidence that would otherwise have been taken away and kept from the public."
 }

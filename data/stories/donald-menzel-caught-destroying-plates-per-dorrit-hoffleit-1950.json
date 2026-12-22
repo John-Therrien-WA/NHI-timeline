@@ -159,6 +159,56 @@
         "episode": "lbGE3EC6StE",
         "from_s": 1031.0
       }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5029.0,
+      "to_s": 5033.0,
+      "teller": "jesse-michels",
+      "quote": "Menzel was caught destroying astronomical plates",
+      "kind": "host",
+      "cites": [
+        "donald-menzel"
+      ],
+      "documents": [],
+      "difference": "",
+      "link_reason": "Both say Donald Menzel was caught destroying astronomical plates at Harvard.",
+      "as_told": {
+        "title": "Menzel caught destroying astronomical plates",
+        "years": {
+          "from": 1950,
+          "to": 1959
+        },
+        "place_text": "Harvard Observatory",
+        "story_kind": "testimony"
+      }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 5051.0,
+      "to_s": 5061.0,
+      "teller": "jonathan-caplan",
+      "quote": "autobiography by a woman called Doreen Hoffleit >> Mhm. >> uh who was studying working with Menzel and describes actually at the time the destruction of the plates.",
+      "kind": "secondhand",
+      "cites": [
+        "beatriz-villarroel",
+        "dorrit-hoffleit",
+        "donald-menzel"
+      ],
+      "documents": [
+        "dorrit-hoffleit-memoirs"
+      ],
+      "difference": "Adds that Hoffleit was working with or studying under Menzel and described the destruction as it happened.",
+      "link_reason": "Both tell of Menzel destroying Harvard plates as documented by Dorrit (Doreen) Hoffleit in her autobiography.",
+      "as_told": {
+        "title": "Doreen Hoffleit's account of the plate destruction",
+        "years": {
+          "from": 1950,
+          "to": 1959
+        },
+        "place_text": "Harvard Observatory",
+        "story_kind": "document"
+      }
     }
   ],
   "related": [
@@ -181,7 +231,7 @@
     "host": 0,
     "documents": 0,
     "credited_documents": 2,
-    "repetitions": 0,
+    "repetitions": 1,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
@@ -192,6 +242,7 @@
       "1zRWi_r3HRM",
       "Jpf0ZGY87c0",
       "h0hAit-KH9A",
+      "jMJDFndJAwc",
       "lbGE3EC6StE",
       "u7g5Sn1DJF4",
       "uVVqFg2v7ro"

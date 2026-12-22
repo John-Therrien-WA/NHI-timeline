@@ -1,0 +1,1395 @@
+{
+  "episode": "jMJDFndJAwc",
+  "captions": "sources/captions/jMJDFndJAwc.en.txt",
+  "model": "sonnet",
+  "chunks": 2,
+  "candidates": [
+    {
+      "title": "Prince Philip's equerry interviews UFO witnesses at the palace",
+      "story_kind": "program",
+      "years_text": "c. late 1960s-1970s",
+      "years": {
+        "from": 1967,
+        "to": 1979
+      },
+      "place_text": "Buckingham Palace / London, UK",
+      "teller": "Jonathan Kaplan",
+      "kind": "firsthand",
+      "quote": "And one of my tasks was to deliver each copy of the magazine to the equerry to Prince Philip. And Prince Philip, he's no longer with us, was very interested in this subject. So was his equerry. And on occasions they would interview quite key witnesses to significant UFO events at the palace.",
+      "from_s": 257.0,
+      "to_s": 282.0,
+      "cites": [
+        "Prince Philip",
+        "Jacques Vallée"
+      ],
+      "documents": [
+        "Flying Saucer Review"
+      ]
+    },
+    {
+      "title": "BOAC Stratocruiser sighting reported by Captain Howard",
+      "story_kind": "sighting",
+      "years_text": "Kaplan places it in the 1960s-70s",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "Flight coming from New York",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "And there was a case involving a plane coming from New York. And flying saucer had sighted by the passengers and the pilot on that plane.",
+      "from_s": 322.0,
+      "to_s": 334.0,
+      "cites": [
+        "Captain Howard",
+        "Prince Philip"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Captain's own account of watching an object for 18 minutes",
+      "story_kind": "sighting",
+      "years_text": "not stated (BOAC era)",
+      "years": null,
+      "place_text": "Aboard a BOAC flight from New York",
+      "teller": "Captain Howard",
+      "kind": "firsthand",
+      "quote": "10 of us, the entire crew and some of the passengers watched this object for 18 minutes. And I think there's no question that it was no illusion and that it was being intelligently handled.",
+      "from_s": 347.0,
+      "to_s": 362.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Derbyshire schoolboys photograph three flying saucers",
+      "story_kind": "sighting",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Derbyshire, England",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "a case involving two schoolboys um in Derbyshire who took a photograph of three UFOs.",
+      "from_s": 418.0,
+      "to_s": 427.0,
+      "cites": [
+        "Prince Philip"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Sir Peter Horsley meets the mind-reading Mr. Janus",
+      "story_kind": "encounter",
+      "years_text": "not stated (Horsley's time as Prince Philip's equerry)",
+      "years": null,
+      "place_text": "Chelsea, London",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "And when he got there, he found a man in a rather dimly lit room who was introduced as Mr. Janus, who then proceeded to ask him about Prince Philip, and then to ask him about what he knew about the topic of UFOs.",
+      "from_s": 500.0,
+      "to_s": 518.0,
+      "cites": [
+        "Sir Peter Horsley",
+        "Mrs. Markham",
+        "Prince Philip"
+      ],
+      "documents": [
+        "Sounds from Another Room"
+      ]
+    },
+    {
+      "title": "Craft lands on Mountbatten's Broadlands estate",
+      "story_kind": "encounter",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Broadlands estate, England",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "And a craft was supposed to have landed on his estate at Broadlands and to have been seen by the gardener.",
+      "from_s": 707.0,
+      "to_s": 715.0,
+      "cites": [
+        "Lord Louis Mountbatten"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Dorothy Kilgallen's 1955 report of a crashed craft with small humanoids",
+      "story_kind": "crash-retrieval",
+      "years_text": "1955",
+      "years": {
+        "from": 1955,
+        "to": 1955
+      },
+      "place_text": "London (where she reported from)",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "she said that she had been informed by reliable sources that a craft had crashed and that there were small humanoids aboard the craft and that she'd been informed by a very senior cabinet member.",
+      "from_s": 771.0,
+      "to_s": 786.0,
+      "cites": [
+        "Dorothy Kilgallen",
+        "Tim Good",
+        "Lord Mountbatten"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Dan Costello says he saw King Charles flying a saucer",
+      "story_kind": "testimony",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Nova Scotia",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "he was a diver in Nova Scotia on what he claims to be some top secret project. And he said that he saw King Charles flying in a saucer.",
+      "from_s": 849.0,
+      "to_s": 861.0,
+      "cites": [
+        "Dan Costello",
+        "Mark Christopher Lee"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Prince of Liechtenstein's ties to PEAR, Puthoff and the CIA psychic program",
+      "story_kind": "program",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Liechtenstein / Princeton",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Uh Royal Prince of Liechtenstein, Hans Adam II is also interested in UFOs. So much so that you know he's in photos with Bob John who was you know running the Princeton Anomalous Engineering Research Center, PEAR, and with Hal Putoff.",
+      "from_s": 881.0,
+      "to_s": 899.0,
+      "cites": [
+        "Hans Adam II",
+        "Bob Jahn",
+        "Hal Puthoff",
+        "Ed May"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Rockefellers fund UFO research in the 1990s",
+      "story_kind": "program",
+      "years_text": "1990s",
+      "years": {
+        "from": 1990,
+        "to": 1999
+      },
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "the Rockefellers funded a lot of UFO research um in the '90s. They were funding John Mack and Steven Greer.",
+      "from_s": 1086.0,
+      "to_s": 1093.0,
+      "cites": [
+        "John Mack",
+        "Steven Greer"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Eric Walker said to be privy to Wright Field UFO debriefs",
+      "story_kind": "testimony",
+      "years_text": "late 1940s onward",
+      "years": {
+        "from": 1947,
+        "to": 1949
+      },
+      "place_text": "Wright-Patterson Air Force Base / Penn State",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "Robert Sarbacher, who's an atomic energy expert, said Eric Walker uh was privy to Wright-Patterson Air Force Base at at the time Wright Airfield debriefs on the UFO issue and and knows all about it.",
+      "from_s": 1040.0,
+      "to_s": 1055.0,
+      "cites": [
+        "Robert Sarbacher",
+        "Eric Walker",
+        "William Steinman",
+        "Scott Crane"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Haim Eshed's claim of agreements with a Galactic Federation",
+      "story_kind": "testimony",
+      "years_text": "December 2020",
+      "years": {
+        "from": 2020,
+        "to": 2020
+      },
+      "place_text": "Israel",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "And that interview went actually even further than book and talked about agreements between the United States, one or two other countries, and a federation called the what he called the Galactic Federation.",
+      "from_s": 1209.0,
+      "to_s": 1223.0,
+      "cites": [
+        "Haim Eshed",
+        "Hanan Yablonka"
+      ],
+      "documents": [
+        "Beyond the Horizon"
+      ]
+    },
+    {
+      "title": "Kaplan tries to reach Eshed, who goes to ground",
+      "story_kind": "testimony",
+      "years_text": "c. 2020-2021",
+      "years": {
+        "from": 2020,
+        "to": 2021
+      },
+      "place_text": "Israel",
+      "teller": "Jonathan Kaplan",
+      "kind": "firsthand",
+      "quote": "And I went to Israel to try to contact him. And extraordinarily he went completely to ground. He wasn't answering the phone, he wasn't answering emails.",
+      "from_s": 1259.0,
+      "to_s": 1275.0,
+      "cites": [
+        "Haim Eshed",
+        "Hagar Yanai"
+      ],
+      "documents": [
+        "Beyond the Horizon"
+      ]
+    },
+    {
+      "title": "Eshed's signs of intelligent life in Mars rover photos",
+      "story_kind": "theory",
+      "years_text": "Mars rover era",
+      "years": null,
+      "place_text": "Mars",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "his interpretation of photos taken from rovers which we've sent to Mars, picking out signs of intelligent life.",
+      "from_s": 1326.0,
+      "to_s": 1337.0,
+      "cites": [
+        "Haim Eshed"
+      ],
+      "documents": [
+        "Beyond the Horizon"
+      ]
+    },
+    {
+      "title": "Elliptical craft found at Comanche Point in the Grand Canyon",
+      "story_kind": "crash-retrieval",
+      "years_text": "craft dated to 2000 BC",
+      "years": {
+        "from": 2000,
+        "to": 2000
+      },
+      "place_text": "Comanche Point, Grand Canyon",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "he says that an elliptical craft that was found in 2000 BC was discovered or sorry was dated to 2000 BC was discovered in Camanche Point in the Grand Canyon.",
+      "from_s": 1384.0,
+      "to_s": 1398.0,
+      "cites": [
+        "Haim Eshed"
+      ],
+      "documents": [
+        "Beyond the Horizon"
+      ]
+    },
+    {
+      "title": "Underground bases on Mars with humans and ETs",
+      "story_kind": "program",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Mars",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "then he talks about uh bases on Mars with humans and ETs on bases underground bases.",
+      "from_s": 1412.0,
+      "to_s": 1420.0,
+      "cites": [
+        "Haim Eshed"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Majestic 12 documents as an Angleton counterintelligence release",
+      "story_kind": "document",
+      "years_text": "1980s-1990s",
+      "years": {
+        "from": 1980,
+        "to": 1999
+      },
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "my understanding is that they were released as kind of a counter intel initiative under James Jesus Angleton",
+      "from_s": 1490.0,
+      "to_s": 1500.0,
+      "cites": [
+        "James Jesus Angleton"
+      ],
+      "documents": [
+        "Majestic 12 documents"
+      ]
+    },
+    {
+      "title": "Rumor that Admiral Bobby Inman was part of the MJ-12 exercise",
+      "story_kind": "theory",
+      "years_text": "1980s-1990s",
+      "years": {
+        "from": 1980,
+        "to": 1999
+      },
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "I was uh Bobby Inman is supposed to be.",
+      "from_s": 1548.0,
+      "to_s": 1551.0,
+      "cites": [
+        "Bobby Inman"
+      ],
+      "documents": [
+        "Majestic 12 documents"
+      ]
+    },
+    {
+      "title": "Roswell craft recovered and reverse engineered",
+      "story_kind": "reverse-engineering",
+      "years_text": "1947 onward",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "Corona / Roswell, New Mexico",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "If Roswell happened, if a craft was recovered, as I'm firmly convinced it was at Corona, if it was then the subject of a highly [snorts] classified reverse engineering program, and that is your biggest secret",
+      "from_s": 1573.0,
+      "to_s": 1592.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Diaries show the meeting on the date of the Truman Directive creating MJ-12",
+      "story_kind": "document",
+      "years_text": "24 September 1947",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "And you can go to uh Truman's diary, you can go to Forrestal's diary. I don't think Bush ha- has one that's available. And you'll see at 11:30 a.m. on that date the three met.",
+      "from_s": 1687.0,
+      "to_s": 1700.0,
+      "cites": [
+        "Harry Truman",
+        "James Forrestal",
+        "Vannevar Bush"
+      ],
+      "documents": [
+        "Truman Directive",
+        "Truman's diary",
+        "Forrestal's diary"
+      ]
+    },
+    {
+      "title": "Forrestal meets Tizard, who sets up a secret UK flying saucer working party",
+      "story_kind": "program",
+      "years_text": "October 1947 onward",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "United States / Ministry of Defence, London",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "He sets up in the Ministry of Defence a secret flying saucer working party.",
+      "from_s": 1829.0,
+      "to_s": 1834.0,
+      "cites": [
+        "Sir Henry Tizard",
+        "James Forrestal",
+        "Vannevar Bush"
+      ],
+      "documents": [
+        "Forrestal's diary",
+        "Flying saucer working party report"
+      ]
+    },
+    {
+      "title": "James Lay's CIA award and links to UFO committees",
+      "story_kind": "document",
+      "years_text": "1960s (McCone era)",
+      "years": {
+        "from": 1960,
+        "to": 1969
+      },
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "James Lay actually received from John McCone, uh, the director of CIA, um, an award, um, really for um, serving on a project which uh, which had um, multi-agency involvement.",
+      "from_s": 1902.0,
+      "to_s": 1921.0,
+      "cites": [
+        "James Lay",
+        "John McCone",
+        "Richard Drain"
+      ],
+      "documents": [
+        "Majestic 12 documents",
+        "CIA reading room"
+      ]
+    },
+    {
+      "title": "Eric Walker tells Steinman he worked with MJ-12",
+      "story_kind": "testimony",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "He says, yes, I know of MJ-12. I've worked with MJ-12.",
+      "from_s": 1993.0,
+      "to_s": 1997.0,
+      "cites": [
+        "Eric Walker",
+        "William Steinman"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Alonzo McDonald confirms MJ-12 to Eric Davis",
+      "story_kind": "testimony",
+      "years_text": "recent",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "I think it's Alonzo McDonald who confirmed to Eric Davis recently, uh, yes, that MJ-12 existed.",
+      "from_s": 1999.0,
+      "to_s": 2006.0,
+      "cites": [
+        "Alonzo McDonald",
+        "Eric Davis"
+      ],
+      "documents": []
+    },
+    {
+      "title": "James Forrestal's suspicious death at Bethesda",
+      "story_kind": "theory",
+      "years_text": "c. 1949",
+      "years": {
+        "from": 1949,
+        "to": 1949
+      },
+      "place_text": "Bethesda Naval Hospital",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "he was found, um, on a flat roof uh, below, uh, um, having allegedly fallen out of a window on the 19th floor I think with a bathrobe cord tied around his neck.",
+      "from_s": 2075.0,
+      "to_s": 2090.0,
+      "cites": [
+        "James Forrestal",
+        "Monsignor Sheehy"
+      ],
+      "documents": [
+        "Majestic 12 documents"
+      ]
+    },
+    {
+      "title": "CIA Office of Global Access used for crash retrievals",
+      "story_kind": "program",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "United States (CIA)",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "And its purpose is to either collect uh items from uh difficult jurisdictions or to drop people or items in difficult jurisdictions.",
+      "from_s": 2190.0,
+      "to_s": 2201.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Varginha crash, live alien and American plane at Campinas",
+      "story_kind": "crash-retrieval",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Varginha and Campinas, Brazil",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "crash of a uh UAP there and the recovery of at least one live alien. And an American plane landed at Campinas",
+      "from_s": 2227.0,
+      "to_s": 2238.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Brazilian defense minister says he thinks Varginha happened",
+      "story_kind": "testimony",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Brazil",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Yeah I interviewed the Brazilian defense minister and he was like yeah I think this happened.",
+      "from_s": 2259.0,
+      "to_s": 2265.0,
+      "cites": [
+        "Brazilian defense minister"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Varginha neurosurgeon face to face with the being",
+      "story_kind": "encounter",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Hospital Regional, Varginha, Brazil",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "there's you know the chief neurosurgeon of Varginha uh says he was face to face with the alien being for four minutes.",
+      "from_s": 2292.0,
+      "to_s": 2299.0,
+      "cites": [
+        "James Fox"
+      ],
+      "documents": [
+        "Moment of Contact"
+      ]
+    },
+    {
+      "title": "Clip on Cherezi's rare infection",
+      "story_kind": "testimony",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Varginha, Brazil",
+      "teller": "Armando Fortunato",
+      "kind": "firsthand",
+      "quote": "The infection he had is extremely rare, not impossible. A scratch or some sort of contact with an extraterrestrial shouldn't be ruled out.",
+      "from_s": 2392.0,
+      "to_s": 2405.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Jonathan Weygandt and the teardrop craft in Peru",
+      "story_kind": "crash-retrieval",
+      "years_text": "not stated (Operation Laser Strike)",
+      "years": null,
+      "place_text": "Peru",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "was sent to the scene of what they understood to be a downed aircraft, and of course it was discovered a teardrop-shaped object and felt the presence of the occupants.",
+      "from_s": 2425.0,
+      "to_s": 2437.0,
+      "cites": [
+        "Jonathan Weygandt"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Weygandt describes a telepathic presence at the craft",
+      "story_kind": "encounter",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Peru",
+      "teller": "Jonathan Weygandt",
+      "kind": "firsthand",
+      "quote": "I felt this presence that it's real strange. I guess it was almost like I think they were trying to communicate with me like I guess telepathically.",
+      "from_s": 2489.0,
+      "to_s": 2499.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Five Eyes special forces secure crash sites for the Americans",
+      "story_kind": "program",
+      "years_text": "present",
+      "years": null,
+      "place_text": "Five Eyes countries",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "there will be special forces of those countries but who work under American command and will go and isolate an area and wait for the Americans to come in to pick it up.",
+      "from_s": 2547.0,
+      "to_s": 2558.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Special access programs and Lockheed's proposed craft transfer to Bigelow",
+      "story_kind": "program",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "these special access projects exist in the United States with Lockheed Martin, with Northrop Grumman, with Raytheon that Lockheed wanted to transfer a craft to Bigelow Aerospace.",
+      "from_s": 2635.0,
+      "to_s": 2651.0,
+      "cites": [
+        "David Grusch"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Grusch describes video of Nordics, grays and reptilians fighting",
+      "story_kind": "testimony",
+      "years_text": "recent",
+      "years": null,
+      "place_text": "Joe Rogan interview",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "on Joe Rogan he said that he saw a video of Nordic beings, aliens that looked like bluish in in in you know die and and and this sort of firefight or whatever",
+      "from_s": 2747.0,
+      "to_s": 2760.0,
+      "cites": [
+        "David Grusch",
+        "Karl Nell"
+      ],
+      "documents": [
+        "Joe Rogan interview"
+      ]
+    },
+    {
+      "title": "Huge undersea bases, including off Santa Catalina",
+      "story_kind": "place-lore",
+      "years_text": "present",
+      "years": null,
+      "place_text": "Off Santa Catalina Island and elsewhere",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "everybody has spoken about a base possibly off Santa Catalina or Island because so many craft have come out of the water and gone back.",
+      "from_s": 2853.0,
+      "to_s": 2861.0,
+      "cites": [
+        "David Grusch"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Villarroel's thousands of reflective objects in space",
+      "story_kind": "sighting",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "About 26,000 miles out in space",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "you're talking about the work of Dr. Beatrice Villarroel in thousands of anomalous small objects which are reflective and appear the day before and on the day of significant events 26,000 miles in space.",
+      "from_s": 2880.0,
+      "to_s": 2900.0,
+      "cites": [
+        "Beatriz Villarroel"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Clip: short flashes from flat, mirror-like objects",
+      "story_kind": "sighting",
+      "years_text": "not stated",
+      "years": null,
+      "place_text": "Space",
+      "teller": "Beatriz Villarroel",
+      "kind": "researcher",
+      "quote": "flashes that we see and these short flashes and not streaks they are associated with things that are extremely flat and extremely reflective",
+      "from_s": 2901.0,
+      "to_s": 2911.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Paul Hellyer doubts Eshed's Galactic Federation",
+      "story_kind": "testimony",
+      "years_text": "c. 2020-2021",
+      "years": {
+        "from": 2020,
+        "to": 2021
+      },
+      "place_text": "Canada",
+      "teller": "Jonathan Kaplan",
+      "kind": "firsthand",
+      "quote": "And by the way, I spoke to him just before he died in relation to claim. And he thought the Americans would be pretty, if I may say so, pissed off obviously. But he didn't believe the Galactic Federation.",
+      "from_s": 2984.0,
+      "to_s": 2997.0,
+      "cites": [
+        "Paul Hellyer"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Howard Hunt tells Caddy Kennedy was killed to stop an alien disclosure",
+      "story_kind": "testimony",
+      "years_text": "c. 1975 (about 1963)",
+      "years": {
+        "from": 1963,
+        "to": 1975
+      },
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "he then told them that there was a reason that the they thought the Cubans had documents relating to Kennedy's assassination and that Kennedy was killed because he's about to reveal the alien presence.",
+      "from_s": 3314.0,
+      "to_s": 3327.0,
+      "cites": [
+        "Douglas Caddy",
+        "Howard Hunt"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Sturgis confession and libel jury on CIA role in Kennedy's death",
+      "story_kind": "testimony",
+      "years_text": "1963 and after",
+      "years": {
+        "from": 1963,
+        "to": 1963
+      },
+      "place_text": "Dallas / United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "Sturges confessed to this police officer that he in fact had been one of the gunmen in Dallas.",
+      "from_s": 3383.0,
+      "to_s": 3391.0,
+      "cites": [
+        "John Sturgis",
+        "Marita Lorenz",
+        "Howard Hunt"
+      ],
+      "documents": []
+    },
+    {
+      "title": "1971 US-Soviet agreement on unidentified objects",
+      "story_kind": "document",
+      "years_text": "1971",
+      "years": {
+        "from": 1971,
+        "to": 1971
+      },
+      "place_text": "United States and Soviet Union",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "in 1971 surprisingly we there was we we know that there was an agreement between Russia and the United States about this subject.",
+      "from_s": 3500.0,
+      "to_s": 3514.0,
+      "cites": [],
+      "documents": [
+        "SALT One treaty"
+      ]
+    },
+    {
+      "title": "Kennedy memos seeking UFO information sharing with NASA and the Soviets",
+      "story_kind": "document",
+      "years_text": "1961-1963",
+      "years": {
+        "from": 1961,
+        "to": 1963
+      },
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "I think there are those memos to Angleton and Dulles in 1961 and 1963 in which he's calling for that and indeed to NASA asking them to CIA to share with NASA more information about this.",
+      "from_s": 3545.0,
+      "to_s": 3559.0,
+      "cites": [
+        "John F. Kennedy",
+        "James Jesus Angleton",
+        "Allen Dulles"
+      ],
+      "documents": [
+        "Kennedy memos of 1961 and 1963"
+      ]
+    },
+    {
+      "title": "JFK letter to McCone ten days before the assassination",
+      "story_kind": "document",
+      "years_text": "November 1963",
+      "years": {
+        "from": 1963,
+        "to": 1963
+      },
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "I believe there's also a letter but of kind of unknown provenance between JFK and John McCone who was acting CIA director after he file fired Dulles.",
+      "from_s": 3590.0,
+      "to_s": 3601.0,
+      "cites": [
+        "John F. Kennedy",
+        "John McCone"
+      ],
+      "documents": [
+        "JFK letter to McCone dated 11/12/63"
+      ]
+    },
+    {
+      "title": "The burnt memo about Lancer interfering in MJ-12 activities",
+      "story_kind": "document",
+      "years_text": "1963",
+      "years": {
+        "from": 1963,
+        "to": 1963
+      },
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "researcher",
+      "quote": "um Kennedy they used his code name Lancer is interfering too much in our activities and you know, we need to do something about it.",
+      "from_s": 3700.0,
+      "to_s": 3711.0,
+      "cites": [
+        "James Jesus Angleton",
+        "Robert Wood",
+        "Ryan Wood",
+        "Speckin Laboratory"
+      ],
+      "documents": [
+        "Burnt memo"
+      ]
+    },
+    {
+      "title": "Stanton Friedman's letter about early Majestic documents",
+      "story_kind": "document",
+      "years_text": "after Friedman's Roswell discovery",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jonathan Kaplan",
+      "kind": "firsthand",
+      "quote": "And indeed I've got a letter which he wrote to me very soon after um he discovered um he'd had this conversation about Roswell.",
+      "from_s": 3771.0,
+      "to_s": 3782.0,
+      "cites": [
+        "Stanton Friedman"
+      ],
+      "documents": [
+        "Friedman's letter to Kaplan",
+        "Majestic documents"
+      ]
+    },
+    {
+      "title": "Friedman's cosmic Watergate: governments have known since 1947",
+      "story_kind": "theory",
+      "years_text": "since July 1947",
+      "years": {
+        "from": 1947,
+        "to": 1947
+      },
+      "place_text": "United States, Canada and other countries",
+      "teller": "Stanton Friedman",
+      "kind": "researcher",
+      "quote": "The subject of flying saucers represents a kind of cosmic Watergate. That is to say some few people in the governments of the United States, Canada, undoubtedly many other countries have known since July 1947 that some UFOs are extraterrestrial spacecraft.",
+      "from_s": 3845.0,
+      "to_s": 3862.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Kaplan's pre-birth memory of a craft and two beings",
+      "story_kind": "encounter",
+      "years_text": "before Kaplan's birth",
+      "years": null,
+      "place_text": "An unknown place in space",
+      "teller": "Jonathan Kaplan",
+      "kind": "firsthand",
+      "quote": "And then I had two beings who showed me my parents and told me I was um had to be born again.",
+      "from_s": 3986.0,
+      "to_s": 3993.0,
+      "cites": [
+        "John Mack"
+      ],
+      "documents": []
+    },
+    {
+      "title": "A woman's loud voice in Kaplan's childhood room",
+      "story_kind": "encounter",
+      "years_text": "Kaplan's childhood",
+      "years": null,
+      "place_text": "His childhood bedroom",
+      "teller": "Jonathan Kaplan",
+      "kind": "firsthand",
+      "quote": "And I remember actually something else I do remember is being in my room as a child and woman woman's voice loudly",
+      "from_s": 4211.0,
+      "to_s": 4233.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Plato, the myth of Er and the Eleusinian mysteries",
+      "story_kind": "cosmology",
+      "years_text": "ancient Greece",
+      "years": null,
+      "place_text": "Eleusis, Greece",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "And Plato himself actually went through rituals, you know, the Eleusinian mystery rituals which you know where he it's it's called noesis where you you gain knowledge of your primordial soul self.",
+      "from_s": 4343.0,
+      "to_s": 4357.0,
+      "cites": [
+        "Plato"
+      ],
+      "documents": [
+        "Myth of Er"
+      ]
+    },
+    {
+      "title": "Robert Hastings's childhood experiences leading to UFOs and Nukes",
+      "story_kind": "encounter",
+      "years_text": "from Hastings's childhood onward",
+      "years": null,
+      "place_text": "not stated",
+      "teller": "Jonathan Kaplan",
+      "kind": "secondhand",
+      "quote": "But he does describe um experiences which he has had from a child onwards.",
+      "from_s": 4421.0,
+      "to_s": 4429.0,
+      "cites": [
+        "Robert Hastings"
+      ],
+      "documents": [
+        "Confessions",
+        "UFOs and Nukes"
+      ]
+    },
+    {
+      "title": "Military witnesses see UFOs around nuclear weapons sites",
+      "story_kind": "sighting",
+      "years_text": "nuclear era",
+      "years": null,
+      "place_text": "Nuclear weapons sites",
+      "teller": "Jesse Michels",
+      "kind": "secondhand",
+      "quote": "they're radar operators, there's security personnel, and they all see Tic Tac, saucers, orbs, things flying around these nuclear sites, sometimes tampering with the nukes themselves.",
+      "from_s": 4493.0,
+      "to_s": 4503.0,
+      "cites": [
+        "Robert Hastings"
+      ],
+      "documents": [
+        "UFOs and Nukes"
+      ]
+    },
+    {
+      "title": "UFOs over nuclear weapons storage sites and missile shutdowns",
+      "story_kind": "encounter",
+      "years_text": "nuclear weapons era (not specified)",
+      "years": null,
+      "place_text": "Nuclear weapons storage facilities and missile sites",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "uh UFOs have flown over nuclear weapons storage facilities or have actually shut down missiles.",
+      "from_s": 4535.0,
+      "to_s": 4546.0,
+      "cites": [],
+      "documents": [
+        "Jonathan's book"
+      ]
+    },
+    {
+      "title": "Carl Jung's book reading UFOs as a symbol of psychic completeness",
+      "story_kind": "theory",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "not specified",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "You know Carl Jung wrote a book called Flying Saucers and it's all about UFOs, the Sanskrit you know symbol of psychic completeness",
+      "from_s": 4600.0,
+      "to_s": 4609.0,
+      "cites": [
+        "Carl Jung"
+      ],
+      "documents": [
+        "Flying Saucers"
+      ]
+    },
+    {
+      "title": "Marco Rubio on unknown objects flying over military installations",
+      "story_kind": "testimony",
+      "years_text": "not specified (recent)",
+      "years": null,
+      "place_text": "United States military installations",
+      "teller": "Marco Rubio",
+      "kind": "official",
+      "quote": "For me, is there stuff flying over military installations and no one knows what it is and it isn't ours.",
+      "from_s": 4627.0,
+      "to_s": 4635.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Condon Committee closes Blue Book and urges teachers to discourage UFO books",
+      "story_kind": "program",
+      "years_text": "1969",
+      "years": {
+        "from": 1969,
+        "to": 1969
+      },
+      "place_text": "United States",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "And this is of course the committee that in 1969 reported and stopped closed down Blue Book and the USAF investigation into UFOs publicly. And it said, look, it was exhorting teachers to say, do not let your students read books about UFOs.",
+      "from_s": 4752.0,
+      "to_s": 4770.0,
+      "cites": [],
+      "documents": [
+        "Condon Committee report"
+      ]
+    },
+    {
+      "title": "2017 New York Times article and David Grusch's testimony as watershed",
+      "story_kind": "testimony",
+      "years_text": "2017 onward",
+      "years": {
+        "from": 2017,
+        "to": 2017
+      },
+      "place_text": "United States",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "starting in 2017, the New York Times taking it seriously, and I really would rate highly as a watershed moment David Grush's testimony.",
+      "from_s": 4781.0,
+      "to_s": 4789.0,
+      "cites": [
+        "David Grusch"
+      ],
+      "documents": [
+        "New York Times article (2017)"
+      ]
+    },
+    {
+      "title": "Condon's Q clearance stripped and restored before the UFO study",
+      "story_kind": "theory",
+      "years_text": "1920s-1960s",
+      "years": {
+        "from": 1920,
+        "to": 1969
+      },
+      "place_text": "United States",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "And then they they give him his Q clearance back and he's even in an interview. He's like, you know, they just I don't really know why they gave me my Q clearance back.",
+      "from_s": 4888.0,
+      "to_s": 4897.0,
+      "cites": [
+        "Edward Condon",
+        "Gordon Gray",
+        "Guy Hottel",
+        "Don Menzel",
+        "Lou Branscomb"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Guy Hottel memo on three flying saucers recovered in New Mexico",
+      "story_kind": "crash-retrieval",
+      "years_text": "not stated in the episode (Hoover era)",
+      "years": null,
+      "place_text": "New Mexico",
+      "teller": "Unidentified clip narrator",
+      "kind": "journalist",
+      "quote": "Agent Guy Hottel, then head of the FBI's Washington field office, writes that an Air Force investigator stated that three so-called flying saucers had been recovered in New Mexico.",
+      "from_s": 4929.0,
+      "to_s": 4941.0,
+      "cites": [
+        "Guy Hottel",
+        "an Air Force investigator"
+      ],
+      "documents": [
+        "Guy Hottel memo to Hoover"
+      ]
+    },
+    {
+      "title": "Menzel caught destroying astronomical plates",
+      "story_kind": "document",
+      "years_text": "1950s",
+      "years": {
+        "from": 1950,
+        "to": 1959
+      },
+      "place_text": "Harvard Observatory",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "And Menzel was caught destroying astronomical plates",
+      "from_s": 5028.0,
+      "to_s": 5033.0,
+      "cites": [
+        "Don Menzel"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Villarroel finds transient objects in Palomar Observatory plates",
+      "story_kind": "sighting",
+      "years_text": "1950s",
+      "years": {
+        "from": 1950,
+        "to": 1959
+      },
+      "place_text": "Palomar Observatory",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Beatrice Villarroel at Stockholm University finding all sorts of transient UFOs in the at the Palomar Observatory",
+      "from_s": 5037.0,
+      "to_s": 5045.0,
+      "cites": [
+        "Beatrice Villarroel"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Doreen Hoffleit's autobiography describes the plate destruction",
+      "story_kind": "document",
+      "years_text": "1950s",
+      "years": {
+        "from": 1950,
+        "to": 1959
+      },
+      "place_text": "Harvard Observatory",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "autobiography by a woman called Doreen Hoffleit >> Mhm. >> uh who was studying working with Menzel and describes actually at the time the destruction of the plates.",
+      "from_s": 5051.0,
+      "to_s": 5061.0,
+      "cites": [
+        "Beatrice Villarroel",
+        "Doreen Hoffleit",
+        "Don Menzel"
+      ],
+      "documents": [
+        "Doreen Hoffleit's autobiography"
+      ]
+    },
+    {
+      "title": "Menzel's debunking book and Hynek's letter of congratulation",
+      "story_kind": "document",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "certainly one book on flying debunking flying saucers and Hynek wrote congratulating him that this should be the end of anybody associating flying saucers with any non-human intelligence.",
+      "from_s": 5071.0,
+      "to_s": 5086.0,
+      "cites": [
+        "Don Menzel",
+        "J. Allen Hynek"
+      ],
+      "documents": [
+        "Menzel's book debunking flying saucers",
+        "Hynek's letter to Menzel"
+      ]
+    },
+    {
+      "title": "Menzel disparages the witnesses of the Father Gill sighting",
+      "story_kind": "sighting",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "Papua New Guinea",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "rude about the witnesses to the Father Gill sighting in Papua New Guinea. >> Mhm. >> And he described them in the the the New Guineans who made witness statements in very derogatory terms.",
+      "from_s": 5128.0,
+      "to_s": 5140.0,
+      "cites": [
+        "Father Gill",
+        "Don Menzel"
+      ],
+      "documents": []
+    },
+    {
+      "title": "CIA programme looking at hybridization",
+      "story_kind": "program",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "United States",
+      "teller": "Jonathan",
+      "kind": "secondhand",
+      "quote": "Then he talks also about CIA having uh active program looking at hybridization.",
+      "from_s": 5262.0,
+      "to_s": 5270.0,
+      "cites": [
+        "John Ramirez"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Harm to people at Colares",
+      "story_kind": "encounter",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "Colares, Brazil",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "harm to human beings. For example, if you take colares in Brazil,",
+      "from_s": 5287.0,
+      "to_s": 5291.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Mutilated cattle and other animals apparently dropped from a height",
+      "story_kind": "encounter",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "not specified",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "these cattle not just cattle, it's other animal animal species have been horribly mutilated. And they appear because they've got broken legs or some of them to have been dropped from a height.",
+      "from_s": 5311.0,
+      "to_s": 5325.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Radiation levels allegedly reduced over nuclear sites",
+      "story_kind": "encounter",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "Nuclear sites",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "Of course there are some things that they've done allegedly over nuclear sites. They've actually reduced the radiation levels on some occasions.",
+      "from_s": 5382.0,
+      "to_s": 5393.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Edgar Mitchell database shows many abductions neutral or positive",
+      "story_kind": "document",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "not specified",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "if you look at the Edgar Mitchell database on abductions, it's like over 50% have pretty positive, neutral to positive, you know, interactions.",
+      "from_s": 5430.0,
+      "to_s": 5440.0,
+      "cites": [
+        "Edgar Mitchell"
+      ],
+      "documents": [
+        "Edgar Mitchell database on abductions"
+      ]
+    },
+    {
+      "title": "Valensole: farmer Maurice Masse's encounter with beings",
+      "story_kind": "encounter",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "Valensole, France",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "the Valensole case, for example, if you remember the French farmer Maurice Mass, who found a sphere in his fields, and they were picking his lavender shoots. And he had an encounter with those beings.",
+      "from_s": 5466.0,
+      "to_s": 5487.0,
+      "cites": [
+        "Maurice Masse",
+        "Jacques Vallée"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Prince Philip's enquiry: meeting with a suspected non-human",
+      "story_kind": "encounter",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "not specified",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "You mentioned Prince Philip's uh enquiry meeting with somebody who he thought was an alien or non-human intelligence who had telepathic communication possibly with him or could read his mind.",
+      "from_s": 5535.0,
+      "to_s": 5548.0,
+      "cites": [
+        "Prince Philip",
+        "Jonathan"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Timothy Good's meetings with human-looking beings who spoke to him",
+      "story_kind": "encounter",
+      "years_text": "not specified",
+      "years": null,
+      "place_text": "In a crowd (location not specified)",
+      "teller": "Jonathan",
+      "kind": "secondhand",
+      "quote": "Timothy Good uh told me that he had and uh on a number of occasions I think he met somebody who did actually in a crowd speak to him",
+      "from_s": 5554.0,
+      "to_s": 5567.0,
+      "cites": [
+        "Timothy Good"
+      ],
+      "documents": []
+    },
+    {
+      "title": "Bank of England analyst's paper on the economic implications of disclosure",
+      "story_kind": "document",
+      "years_text": "not specified (recent)",
+      "years": null,
+      "place_text": "United Kingdom",
+      "teller": "Jesse Michels",
+      "kind": "host",
+      "quote": "Helen McCall I believe is this uh Bank of England uh analyst who wrote this paper about the implications for disclosure for the modern economy.",
+      "from_s": 5611.0,
+      "to_s": 5625.0,
+      "cites": [
+        "Helen McCall"
+      ],
+      "documents": [
+        "Paper on the implications of disclosure for the modern economy"
+      ]
+    },
+    {
+      "title": "Helicopters surround an object seen over London",
+      "story_kind": "sighting",
+      "years_text": "2026 (last month at recording)",
+      "years": {
+        "from": 2026,
+        "to": 2026
+      },
+      "place_text": "London",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "even last month of a sighting over London where helicopters come out quite quickly to surround the the object and s- see it off or find out what it is.",
+      "from_s": 5675.0,
+      "to_s": 5685.0,
+      "cites": [],
+      "documents": []
+    },
+    {
+      "title": "Five Eyes caucus group meets at the Pentagon",
+      "story_kind": "program",
+      "years_text": "not specified (recent)",
+      "years": null,
+      "place_text": "The Pentagon",
+      "teller": "Jonathan",
+      "kind": "researcher",
+      "quote": "there's a Five Eyes caucus group as we know that's met at the Pentagon. And there's sharing between uh different intelligence departments and signals intelligence, of course.",
+      "from_s": 5734.0,
+      "to_s": 5745.0,
+      "cites": [],
+      "documents": []
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Marco Cherezi dies after contact with the Varginha being",
+      "quote": "he's on record saying, yeah, the nail of the ET penetrated the skin of Cherazi, and that's what ended up killing him.",
+      "reason": "quote is not a verbatim substring of the caption text",
+      "where": "chunk 1 story 30"
+    },
+    {
+      "title": "Robert Hastings' autobiographical experiences in Confessions",
+      "quote": "Robert Hastings and he writes this book called Confessions and he is sort of you know following these synchronicities and and and has had all these trippy autobiographical experiences that have led him to cover this stuff",
+      "reason": "quote is not a verbatim substring of the caption text",
+      "where": "chunk 2 story 2"
+    },
+    {
+      "title": "John Ramirez on a CIA conference reporting non-human DNA in human DNA",
+      "quote": "genome sequencing in which uh DNA from biologics in the 1940s had could be compared with DNA from humans and they'd found the presence of alien DNA or non-human intelligence DNA in human DNA.",
+      "reason": "quote is not a verbatim substring of the caption text",
+      "where": "chunk 2 story 14"
+    }
+  ]
+}

@@ -25,7 +25,7 @@
     <p id="subtitle"></p>
   </div>
   <div class="seg" id="mode-seg" role="tablist" aria-label="View">
-    <button data-mode="corridor" class="on" title="Fly through time">Tunnel</button><button data-mode="map" title="The tunnel unrolled: time left to right, a lane per kind (O)">Map</button><button data-mode="globe" title="Regions on a globe, eras as shells (M)">Globe</button>
+    <button data-mode="corridor" class="on" title="Fly through time">Tunnel</button><button data-mode="map" title="The tunnel unrolled: time left to right, a lane per kind (O)">Map</button><button data-mode="globe" title="The stories where they are set, rising with time (M)">Globe</button>
   </div>
   <div id="topright">
     <div id="search-wrap">
@@ -106,7 +106,7 @@
       <p class="note">In the tunnel, the better told a story is, the nearer the centre it flies. The field of small stars is the stories told once.</p>
     </section>
     <section class="only-globe">
-      <p class="note">Each patch is a region, sized by how many stories it holds, not by its geography. Height above a patch is time: the shells are eras, thicker where more stories fall.</p>
+      <p class="note">Every story stands at the place it names. Height above the ground is time: the oldest are lowest, and the shells are eras, thicker where more stories fall. Many stories name the United States and no place in it; they stand in a wide column over the middle of the country.</p>
       <div id="ramp-wrap" hidden><h2>Time, as colour</h2><div class="ramp" id="ramp"></div><div class="rampax" id="rampax"></div></div>
     </section>
     <details open>
@@ -199,8 +199,8 @@
     </section>
     <section>
       <h3>How to move</h3>
-      <p class="no-touch"><b>Tunnel:</b> scroll, or hold W and S, to fly through time; click a story to open it. <b>Map:</b> the same stories on one sheet, time left to right; drag and scroll. <b>Globe:</b> regions are patches, eras are shells above them, and the ring holds the stories that name no place. Previous and Next step through the stories told by two or more people. The Keys panel has the rest, and / searches for a story, teller or place.</p>
-      <p class="only-touch"><b>Tunnel:</b> drag to look around, two fingers up and down to move along time, or hold the arrows on the pad; tap a story to open it. <b>Map:</b> the same stories on one sheet, time left to right; drag, pinch and tap. <b>Globe:</b> regions are patches, eras are shells, drag to turn it and pinch to zoom. Help has the rest, and the search box finds a story, teller or place.</p>
+      <p class="no-touch"><b>Tunnel:</b> scroll, or hold W and S, to fly through time; click a story to open it. <b>Map:</b> the same stories on one sheet, time left to right; drag and scroll. <b>Globe:</b> every story stands at the place it names and rises with time, the oldest lowest; the ring holds the stories that name no place. Previous and Next step through the stories told by two or more people. The Keys panel has the rest, and / searches for a story, teller or place.</p>
+      <p class="only-touch"><b>Tunnel:</b> drag to look around, two fingers up and down to move along time, or hold the arrows on the pad; tap a story to open it. <b>Map:</b> the same stories on one sheet, time left to right; drag, pinch and tap. <b>Globe:</b> every story stands at the place it names and rises with time; drag to turn it and pinch to zoom. Help has the rest, and the search box finds a story, teller or place.</p>
     </section>
     <section>
       <h3>How to leave a note</h3>
@@ -232,6 +232,7 @@
 <script src="js/cards.js"></script>
 <script src="js/stars.js"></script>
 <script src="js/corridor.js"></script>
+<script src="js/earth.js"></script>
 <script src="js/globe.js"></script>
 <script src="js/desktop.js"></script>
 <script src="app.js"></script>

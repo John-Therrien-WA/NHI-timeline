@@ -61,7 +61,7 @@ desktop-app kit's build makes the publish set from `site/app.json`: `app build s
 kit's folder, `desktop-apps/kit/` of universal-tools) writes `site/dist/`
 (git-ignored by its own `.gitignore`): the page with its `<title>` and desktop manifest tag written from
 `app.json` (their one home), the files `app.json` lists (`app.js`, `style.css`, `data.json`, `plain.json`,
-the eight scripts under `js/`, and `assets.json` from `publish/assets.json`), the kit's page scripts and the
+the scripts under `js/`, and `assets.json` from `publish/assets.json`), the kit's page scripts and the
 feedback module under `kit/` with `kit/build.js`, the build's record (the app's name and URL, the commits; no
 folder), and `dist/publish.json`, whose `page`, `files` and `capabilities` the Artifact tool publishes to its
 `url`. The build refuses a published file that names a home folder. Never `data.js` or
@@ -124,8 +124,9 @@ controller) and `js/`, each with a header comment saying what it does. Every sto
 batch (`js/stars.js`), so a view of the whole corpus is a handful of draw calls. Three views: the tunnel (the default; the code
 calls it the corridor), where time runs ahead, stretched where many stories are told by two or more people, the angle is
 the kind or the region, and the better told fly nearer the centre; the map, the same stories unrolled onto one sheet, time
-left to right and a lane per kind or region (`O`); and the globe, regions as patches sized by story count, eras as shells,
-and a ring around it for the stories that name no place (`M`). Links are drawn only for the story pointed at or open.
+left to right and a lane per kind or region (`O`); and the globe, the Earth with each
+place's stories rising above it as a column in time, eras as shells, a small Moon for the stories set off the Earth and a ring
+for those that name no place (`M`; its coastlines are `js/earth.js`, public-domain map data, whose header says from where). Links are drawn only for the story pointed at or open.
 Previous and Next walk the stories told by two or more people; "also told once" adds the rest. A first visit opens on a
 short welcome card. The keys are listed on the page. On a phone or tablet (a coarse pointer) the page shows a touch pad and touch
 guidance instead of the keys: one finger looks around, two fingers move along time in the tunnel and

@@ -1,9 +1,11 @@
-/* The globe: each region a circular patch on a sphere, sized by how many stories it holds, not by its
-   geography; height above a patch is time, with one shell per era, thicker where more stories fall.
-   the stories that name no place circle the globe as a ring, in order of time, instead of posing as a
-   region. Every story is a star of one batch (NHI.stars); stems, and the links of the story pointed at,
-   are one line set each. Flatten collapses the altitude and paints time as colour. A story with pictures
-   carries its first one as a card above its star where there is room on the screen for it. NHI.globe(C, addons) builds the view. */
+/* The globe: the Earth (coastlines and borders from js/earth.js) with every story standing at the place it names.
+   Height above the ground is time, with one shell per era, thicker where more stories fall, so the stories of a
+   place rise from it as a column, the oldest lowest; places too close to stand apart are nudged, with a tick back
+   to the true spot. The stories set off the Earth stand around a small Moon, and those that name no place circle
+   the globe as a ring, in order of time. Every story is a star of one batch (NHI.stars); stems, and the links of
+   the story pointed at, are one line set each. Flatten collapses the altitude and paints time as colour. A story
+   with pictures carries its first one as a card above its star where there is room on the screen for it.
+   NHI.globe(C, addons) builds the view. */
 (function () {
   "use strict";
   const NHI = window.NHI = window.NHI || {};
@@ -14,12 +16,14 @@
     const R = 10;                 // globe radius
     const H = 6.4;                // total altitude of all shells above the surface
     const LIFT = 0.22;            // gap between the surface and the lowest story
-    const FLOOR_PATCH = 3;        // the floor added to each region's story count for its patch area
     const FLOOR_SHELL = 4;        // the floor added to each era's story count for its shell thickness
-    const MARGIN = 0.016;         // angular gap between touching patches (rad)
+    const PACK = 0.0046;          // a column's radius in rad is PACK * sqrt(its stories)
+    const WIDE = "united-states"; // the stories that name only the country: a loose column over its middle, nudging nobody
+    const OFF_EARTH = "Off Earth";
     const ERAS = D.eras, Y0 = ERAS[0].from, Y1 = ERAS[ERAS.length - 1].to;
     const WARN = new THREE.Color(0xff4d4d), LINK = new THREE.Color(0xb9caff);
     const RING_IN = R + H + 2.3, RING_W = 2.6, RING_TILT = 0.3;   // the ring of the stories that name no place
+    const MOON_DIR = [60, 62], MOON_D = R + H + 2.2, MOON_R = 0.85;   // latitude and longitude it hangs over, distance, radius
     const isNum = x => typeof x === "number" && isFinite(x);
     const ease = C.ease;
     function fail(msg) { throw new Error("globe: " + msg); }
@@ -41,7 +45,6 @@
       const t = [0, 1, 2].map(k => f.north[k] * Math.cos(beta) + f.east[k] * Math.sin(beta));
       return norm3([0, 1, 2].map(k => c[k] * Math.cos(rho) + t[k] * Math.sin(rho)));
     }
-    function polarOf(c, p) { const f = frameAt(c); return { rho: angle3(c, p), beta: Math.atan2(dot3(p, f.east), dot3(p, f.north)) }; }
     function slide(c, o, amt) {
       let t = [c[0] - o[0] * dot3(c, o), c[1] - o[1] * dot3(c, o), c[2] - o[2] * dot3(c, o)];
       if (Math.hypot(...t) < 1e-9) t = frameAt(c).east;
@@ -49,77 +52,36 @@
       return norm3([0, 1, 2].map(k => c[k] * Math.cos(amt) + t[k] * Math.sin(amt)));
     }
 
-    // ================= the cartogram: regions as touching circular patches =================
-    const regionNames = [];
-    D.places.forEach(p => { if (!regionNames.includes(p.region) && M.regionCounts.has(p.region)) regionNames.push(p.region); });
-    const REGIONS = regionNames.map(name => {
-      const stories = D.stories.filter(s => M.regionOf(s) === name);
-      const places = D.places.filter(p => p.region === name);
-      return { name, stories, places, n: stories.length, w: stories.length + FLOOR_PATCH };
-    });
-    REGIONS.forEach(r => {
-      const geo = r.places.filter(p => isNum(p.lat));
-      if (r.name === "Off Earth") r.anchor = llDir(78, -10);
-      else if (geo.length) { const m = [0, 0, 0]; geo.forEach(p => { const v = llDir(p.lat, p.lon); m[0] += v[0]; m[1] += v[1]; m[2] += v[2]; }); r.anchor = norm3(m); }
-      else fail("region " + r.name + " has no place with coordinates to anchor it");
-      r.geoCenter = r.anchor;
-    });
-    function relax(cover) {
-      const W = REGIONS.reduce((a, r) => a + r.w, 0);
-      REGIONS.forEach(r => { r.theta = Math.acos(1 - 2 * cover * r.w / W); r.c = norm3(r.anchor.map((v, k) => v + (M.hash(r.name + k) - 0.5) * 0.02)); });
-      const N = REGIONS.length;
-      let maxOv = 0;
-      for (let it = 0; it < 900; it++) {
-        const phase = it < 220 ? "spread" : (it < 620 ? "gather" : "clean");
-        maxOv = 0;
-        for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) {
-          const A = REGIONS[i], B = REGIONS[j];
-          const ov = A.theta + B.theta + MARGIN - angle3(A.c, B.c);
-          if (ov > 0) {
-            maxOv = Math.max(maxOv, ov);
-            const shA = B.theta / (A.theta + B.theta), shB = 1 - shA;   // the small patch moves more
-            A.c = slide(A.c, B.c, ov * shA * 0.6); B.c = slide(B.c, A.c, ov * shB * 0.6);
-          } else if (phase === "gather" && -ov < 0.35) {
-            const g = -ov * 0.04;
-            A.c = slide(A.c, B.c, -g * 0.5); B.c = slide(B.c, A.c, -g * 0.5);
-          }
-        }
-        if (phase === "spread") REGIONS.forEach(r => { r.c = norm3(r.c.map((v, k) => v + (r.anchor[k] - v) * 0.015)); });
-      }
-      return maxOv;
-    }
-    let COVER = 0.9, packOv = 1;
-    for (; COVER > 0.4; COVER -= 0.03) { packOv = relax(COVER); if (packOv < 0.0015) break; }
-    if (packOv >= 0.0015) fail("the region patches could not be packed without overlap (residual " + packOv.toFixed(4) + " rad)");
-
-    // places inside each patch: local offsets rescaled to the patch, then spread apart
+    // ================= the places, where they are =================
+    const EARTH = NHI.EARTH || fail("js/earth.js is not loaded");
+    // where a region's name lies: open ground or water near its places, off the crowded columns
+    const NAME_AT = { "North America": [70, -84], "South America": [-12, -62], "Atlantic": [38, -42], "Pacific": [8, -140], "Europe": [50, 24],
+      "Africa": [6, 20], "Middle East": [24, 46], "Asia": [48, 92], "Antarctica": [-80, 40] };
     const storyCountByPlace = new Map();
     D.stories.forEach(s => { if (s.place) storyCountByPlace.set(s.place, (storyCountByPlace.get(s.place) || 0) + 1); });
-    const SPIRAL = 0.026;
     const placeDir = new Map();
-    REGIONS.forEach(r => {
-      let pts;
-      if (r.name === "Off Earth") {
-        pts = r.places.map((p, i) => ({ key: p.id, rho: r.places.length > 1 ? 0.5 : 0, beta: i * 2 * Math.PI / r.places.length, n: storyCountByPlace.get(p.id) || 0 }));
-      } else {
-        const raw = r.places.map(p => Object.assign({ key: p.id, n: storyCountByPlace.get(p.id) || 0 }, polarOf(r.geoCenter, llDir(p.lat, p.lon))));
-        const rmax = Math.max(...raw.map(p => p.rho), 1e-9);
-        // a square-root radial rescale opens the dense core and keeps the bearings
-        pts = raw.map(p => Object.assign({}, p, { rho: rmax < 1e-6 ? 0 : Math.sqrt(p.rho / rmax) }));
+    const pts = D.places.filter(p => p.region !== OFF_EARTH).map(p => {
+      if (!isNum(p.lat) || !isNum(p.lon)) fail("place " + p.id + " has no coordinates");
+      const n = storyCountByPlace.get(p.id) || 0, at = llDir(p.lat, p.lon);
+      return { key: p.id, region: p.region, n, at, d: at, r: PACK * Math.sqrt(n) };
+    });
+    {   // neighbours whose columns would stand in one another step apart, no further than they must
+      const own = pts.filter(p => p.n > 0 && p.key !== WIDE);
+      for (let it = 0; it < 160; it++) for (let i = 0; i < own.length; i++) for (let j = i + 1; j < own.length; j++) {
+        const A = own[i], B = own[j], need = 0.008 + 0.62 * (A.r + B.r), d = angle3(A.d, B.d);
+        if (d >= need) continue;
+        const sh = (B.n + 1) / (A.n + B.n + 2);   // the small one moves more
+        A.d = slide(A.d, B.d, (need - d) * sh * 0.6); B.d = slide(B.d, A.d, (need - d) * (1 - sh) * 0.6);
       }
-      const lim = r.theta * 0.8;
-      pts.forEach(p => { p.d = offsetDir(r.c, p.rho * lim * 0.92, p.beta); });
-      for (let it = 0; it < 220; it++) {
-        for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
-          const A = pts[i], B = pts[j];
-          const need = 0.035 + SPIRAL * 1.15 * (Math.sqrt(A.n) + Math.sqrt(B.n));
-          const d = angle3(A.d, B.d);
-          if (d < need) { A.d = slide(A.d, B.d, (need - d) * 0.5); B.d = slide(B.d, A.d, (need - d) * 0.5); }
-        }
-        pts.forEach(p => { const rho = angle3(r.c, p.d), room = r.theta - 0.03 - SPIRAL * Math.sqrt(p.n); if (rho > room) p.d = slide(p.d, r.c, -(rho - room)); });
-      }
-      pts.forEach(p => placeDir.set(p.key, p));
-      r.pts = pts;
+    }
+    pts.forEach(p => placeDir.set(p.key, p));
+    const REGIONS = [...new Set(D.places.map(p => p.region))].filter(name => M.regionCounts.has(name)).map(name => {
+      const mine = pts.filter(p => p.region === name), n = D.stories.filter(s => M.regionOf(s) === name).length;
+      if (name === OFF_EARTH) return { name, n, c: llDir(...MOON_DIR), theta: 0.1 };
+      if (!NAME_AT[name]) fail("region " + name + " has no spot for its name (NAME_AT)");
+      const m = [0, 0, 0]; mine.forEach(p => p.d.forEach((v, k) => { m[k] += v; }));
+      const c = norm3(m);
+      return { name, n, c, theta: Math.max(...mine.map(p => angle3(c, p.d) + p.r)) };
     });
 
     // shells: an undated layer on the surface, then one shell per era, thickness by story count
@@ -151,14 +113,16 @@
     D.stories.forEach(s => {
       if (M.regionOf(s) === M.UNPLACED) return;
       const key = s.place;
-      if (!placeDir.has(key)) fail("story " + s.id + " has no slot on the globe (" + key + ")");
+      if (M.regionOf(s) !== OFF_EARTH && !placeDir.has(key)) fail("story " + s.id + " has no slot on the globe (" + key + ")");
       if (!groupsByKey.has(key)) groupsByKey.set(key, []);
       groupsByKey.get(key).push(s);
     });
+    const moonStories = [];
     groupsByKey.forEach((list, key) => {
+      if (!placeDir.has(key)) { moonStories.push(...list); return; }
       list.sort((a, b) => a._tier - b._tier || b._score - a._score || (a.id < b.id ? -1 : 1));
       const c = placeDir.get(key).d;
-      list.forEach((s, i) => { s._dir = i === 0 ? c : offsetDir(c, SPIRAL * Math.sqrt(i + 0.3), i * 2.39996323); });
+      list.forEach((s, i) => { s._dir = i === 0 ? c : offsetDir(c, PACK * Math.sqrt(i + 0.3), i * 2.39996323); });
     });
     const tilt = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0.35).normalize(), RING_TILT);
     adrift.forEach((s, i) => {   // once around the ring is the whole of time, the undated last
@@ -168,6 +132,12 @@
     D.stories.forEach(s => {
       if (s.years) { s._alt = altOfYear(s.years.from); s._alt2 = altOfYear(s.years.to); s._tf = timeFrac(s.years.from); }
       else { const L = LAYERS[0]; s._alt = L.a + L.t * (0.12 + 0.76 * M.hash(s.id)); s._alt2 = s._alt; s._tf = null; }
+    });
+
+    moonStories.forEach((s, i) => {   // a shell around the Moon, the older the nearer
+      const y = 1 - 2 * (i + 0.5) / moonStories.length, a = i * 2.39996323, q = Math.sqrt(1 - y * y), d = MOON_R + 0.3 + 1.1 * (s._tf == null ? 0 : s._tf);
+      s._moon = [Math.cos(a) * q * d, y * d, Math.sin(a) * q * d];
+      s._dir = norm3(llDir(...MOON_DIR).map((v, k) => v * MOON_D + s._moon[k]));
     });
 
     // ================= three.js scene =================
@@ -200,53 +170,65 @@
       scene.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0x4a5a72, size: 1.1, sizeAttenuation: false, transparent: true, opacity: 0.6 })));
     }
 
-    // the surface: one shader draws every patch as a cap with a rim, the gaps stay dark
-    const PATCH_HUES = { "North America": "#3d6fa8", "Pacific": "#2f8a9a", "Atlantic": "#3a7f9e", "Europe": "#5b74b8", "Middle East": "#a07a4a",
-      "Africa": "#9a8040", "Asia": "#7a5aa6", "South America": "#4f9a6a", "Antarctica": "#7f9cb5", "Off Earth": "#a89150" };
-    const EXTRA_HUES = ["#5d8a8a", "#8a5d7a", "#7a8a5d", "#5d6a8a"];
-    REGIONS.forEach((r, i) => { r.color = new THREE.Color(PATCH_HUES[r.name] || EXTRA_HUES[i % EXTRA_HUES.length]); });
-    const MAXP = 16;
-    if (REGIONS.length > MAXP) fail("more than " + MAXP + " regions; the surface shader holds " + MAXP);
-    const globeUniforms = {
-      uC: { value: Array.from({ length: MAXP }, (_, i) => REGIONS[i] ? V(REGIONS[i].c) : new THREE.Vector3(0, 1, 0)) },
-      uTh: { value: Array.from({ length: MAXP }, (_, i) => REGIONS[i] ? REGIONS[i].theta : 0) },
-      uCol: { value: Array.from({ length: MAXP }, (_, i) => REGIONS[i] ? REGIONS[i].color.clone() : new THREE.Color()) },
-      uN: { value: REGIONS.length }, uHot: { value: -1 }, uLight: { value: new THREE.Vector3(0.4, 0.7, 0.6).normalize() }
-    };
-    scene.add(new THREE.Mesh(new THREE.SphereGeometry(R, 160, 120), new THREE.ShaderMaterial({
-      uniforms: globeUniforms,
-      vertexShader: `
-        varying vec3 vDir; varying vec3 vN; varying vec3 vV;
-        void main() {
-          vDir = normalize(position);
-          vec4 mv = modelViewMatrix * vec4(position, 1.0);
-          vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz);
-          gl_Position = projectionMatrix * mv;
-        }`,
-      fragmentShader: `
-        #define MAXP ${MAXP}
-        uniform vec3 uC[MAXP]; uniform float uTh[MAXP]; uniform vec3 uCol[MAXP]; uniform int uN; uniform int uHot; uniform vec3 uLight;
-        varying vec3 vDir; varying vec3 vN; varying vec3 vV;
-        void main() {
-          vec3 col = vec3(0.028, 0.042, 0.065);
-          for (int i = 0; i < MAXP; i++) {
-            if (i >= uN) break;
-            float a = acos(clamp(dot(vDir, uC[i]), -1.0, 1.0));
-            float e = uTh[i] - a;
-            if (e > 0.0) {
-              float u = a / uTh[i];
-              vec3 fill = uCol[i] * (0.34 + 0.16 * (1.0 - u * u));
-              float rim = smoothstep(0.018, 0.0, e);
-              float hot = (i == uHot) ? 1.0 : 0.0;
-              col = fill * (1.0 + 0.45 * hot) + mix(uCol[i] * 1.1, vec3(0.85, 0.92, 1.0), 0.35 + 0.4 * hot) * rim * (0.8 + 0.6 * hot);
+    // the ground: the land painted once onto a sheet (longitude across, latitude down), looked up by direction, so its
+    // east and west are llDir's own; the same sheet blurred lights the shallows. The coasts and borders are lines, sharp at any distance
+    const LAND_LINE = new THREE.Color(0x8fc0e6);
+    function eachPoint(flat, f) { let x = 0, y = 0; for (let i = 0; i < flat.length; i += 2) { x += flat[i]; y += flat[i + 1]; f(x / 100, y / 100, i === 0); } }
+    {
+      const sheet = document.createElement("canvas"); sheet.width = 4096; sheet.height = 2048;
+      const g = sheet.getContext("2d"); g.fillStyle = "#000"; g.fillRect(0, 0, 4096, 2048); g.fillStyle = "#fff"; g.beginPath();
+      EARTH.land.forEach(ring => { eachPoint(ring, (lon, lat, first) => g[first ? "moveTo" : "lineTo"]((lon + 180) / 360 * 4096, (90 - lat) / 180 * 2048)); g.closePath(); });
+      g.fill("evenodd");
+      const land = new THREE.CanvasTexture(sheet); land.wrapS = THREE.RepeatWrapping; land.anisotropy = 8;
+      scene.add(new THREE.Mesh(new THREE.SphereGeometry(R, 160, 120), new THREE.ShaderMaterial({
+        uniforms: { uLand: { value: land }, uLight: { value: new THREE.Vector3(0.4, 0.7, 0.6).normalize() } },
+        vertexShader: `
+          varying vec3 vDir; varying vec3 vN; varying vec3 vV;
+          void main() {
+            vDir = normalize(position);
+            vec4 mv = modelViewMatrix * vec4(position, 1.0);
+            vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz);
+            gl_Position = projectionMatrix * mv;
+          }`,
+        fragmentShader: `
+          uniform sampler2D uLand; uniform vec3 uLight;
+          varying vec3 vDir; varying vec3 vN; varying vec3 vV;
+          void main() {
+            vec3 d = normalize(vDir);
+            float u = atan(d.x, d.z) / 6.2831853 + 0.5, w = fract(u + 0.5) - 0.5;   // two ways round, so the date line leaves no seam
+            vec2 uv = vec2(fwidth(u) <= fwidth(w) + 0.0001 ? u : w, asin(clamp(d.y, -1.0, 1.0)) / 3.14159265 + 0.5);
+            float land = texture2D(uLand, uv).r, near = texture2D(uLand, uv, 5.0).r;
+            vec3 col = mix(vec3(0.022, 0.046, 0.092) + vec3(0.020, 0.052, 0.080) * near, vec3(0.105, 0.145, 0.175), land);
+            float lam = 0.6 + 0.5 * max(dot(vN, normalize(uLight)), 0.0);
+            float fres = pow(1.0 - max(dot(vN, vV), 0.0), 3.0);
+            gl_FragColor = vec4(col * lam + vec3(0.10, 0.20, 0.34) * fres * 0.7, 1.0);
+          }`
+      })));
+      const at = [], tint = [], MAX_STEP = 1.5;   // degrees: a longer step would cut under the ground
+      const draw = (lines, alpha) => lines.forEach(l => {
+        let px = 0, py = 0;
+        eachPoint(l, (x, y, first) => {
+          const edge = Math.abs(x) > 179.95 && Math.abs(px) > 179.95 || y < -89 || py < -89;   // where the sheet ends, not a coast
+          if (!first && !edge) {
+            const n = Math.ceil(Math.max(Math.abs(x - px), Math.abs(y - py)) / MAX_STEP);
+            for (let i = 0; i < n; i++) for (const k of [i / n, (i + 1) / n]) {
+              const v = llDir(py + (y - py) * k, px + (x - px) * k);
+              at.push(v[0] * (R + 0.02), v[1] * (R + 0.02), v[2] * (R + 0.02)); tint.push(LAND_LINE.r, LAND_LINE.g, LAND_LINE.b, alpha);
             }
           }
-          float lam = 0.55 + 0.45 * max(dot(vN, normalize(uLight)), 0.0);
-          float fres = pow(1.0 - max(dot(vN, vV), 0.0), 3.0);
-          col = col * lam + vec3(0.10, 0.18, 0.30) * fres * 0.6;
-          gl_FragColor = vec4(col, 1.0);
-        }`
-    })));
+          px = x; py = y;
+        });
+      });
+      draw(EARTH.land, 0.62); draw(EARTH.borders, 0.24); draw(EARTH.states, 0.17);
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute("position", new THREE.Float32BufferAttribute(at, 3)); geo.setAttribute("color", new THREE.Float32BufferAttribute(tint, 4));
+      scene.add(new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false })));
+    }
+    const moonAt = new THREE.Vector3(), moonBall = new THREE.Mesh(new THREE.SphereGeometry(MOON_R, 48, 32), new THREE.ShaderMaterial({
+      vertexShader: `varying vec3 vN; void main() { vN = normalize(normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+      fragmentShader: `varying vec3 vN; void main() { gl_FragColor = vec4(vec3(0.42, 0.43, 0.45) * (0.35 + 0.65 * max(dot(normalize(vN), normalize(vec3(-0.6, 0.5, 0.6))), 0.0)), 1.0); }`
+    }));
+    scene.add(moonBall);
 
     // era shells and their camera-facing rings with the era name
     const SHELL_COL = new THREE.Color("#5d86b8"), UNDATED_SHELL = new THREE.Color("#a89150"), WIN_COL = new THREE.Color("#7fd3ff");
@@ -277,33 +259,30 @@
     });
 
     // region names and place markers
-    const regionLabels = REGIONS.map((r, i) => {
-      const at = offsetDir(r.c, r.theta * 0.55, 0);
+    const regionLabels = REGIONS.map(r => {
+      const off = r.name === OFF_EARTH, at = off ? r.c : llDir(...NAME_AT[r.name]);
       const o = label("", "region", V(at).multiplyScalar(R + 0.05), "<span></span><small></small>");
       o.element.querySelector("span").textContent = r.name;
-      o.element.querySelector("small").textContent = r.n + (r.n === 1 ? " story" : " stories");
-      o.element.style.fontSize = Math.max(10, Math.min(19, 7 + r.theta * 13)) + "px";
+      o.element.querySelector("small").textContent = r.n.toLocaleString("en") + (r.n === 1 ? " story" : " stories");
+      o.element.style.fontSize = Math.min(17, 9 + 2.4 * Math.log10(r.n + 1)).toFixed(1) + "px";
       o.element.addEventListener("click", () => flyToRegion(r));
-      o.element.addEventListener("mouseenter", () => { globeUniforms.uHot.value = i; });
-      o.element.addEventListener("mouseleave", () => { globeUniforms.uHot.value = -1; });
-      o.userData.dir = V(at);
+      Object.assign(o.userData, { dir: V(at), off });
       return o;
     });
     const placeLabels = [];
     {
-      const markers = [];
-      REGIONS.forEach(r => r.pts.forEach(p => {
-        markers.push(V(p.d).multiplyScalar(R + 0.02));
-        if (p.n > 0) {
-          const name = (M.placeById[p.key] ? M.placeById[p.key].name : p.key);
-          const o = label(name, "place", V(p.d).multiplyScalar(R + 0.04));
-          o.center.set(0.5, -0.4);
-          Object.assign(o.userData, { dir: V(p.d), n: p.n, w: name.length * 5.5 + 8 });
-          o.visible = false;
-          placeLabels.push(o);
-        }
-      }));
-      scene.add(new THREE.Points(new THREE.BufferGeometry().setFromPoints(markers), new THREE.PointsMaterial({ color: 0x8fb0d4, size: 0.1, transparent: true, opacity: 0.75, depthWrite: false })));
+      const markers = [], ticks = [];
+      pts.forEach(p => {
+        const spot = V(p.at).multiplyScalar(R + 0.03); markers.push(spot);
+        if (angle3(p.at, p.d) > 0.004) ticks.push(spot, V(p.d).multiplyScalar(R + 0.03));
+        if (!p.n) return;
+        const name = M.placeById[p.key].name, o = label(name, "place", V(p.d).multiplyScalar(R + 0.04));
+        o.center.set(0.5, -0.4);
+        Object.assign(o.userData, { dir: V(p.d), n: p.n, w: name.length * 5.5 + 8 });
+        o.visible = false; placeLabels.push(o);
+      });
+      scene.add(new THREE.Points(new THREE.BufferGeometry().setFromPoints(markers), new THREE.PointsMaterial({ color: 0xd8ecff, size: 0.09, transparent: true, opacity: 0.85, depthWrite: false })));
+      scene.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(ticks), new THREE.LineBasicMaterial({ color: 0xd8ecff, transparent: true, opacity: 0.5, depthWrite: false })));
     }
 
     // the stories: one batch of stars, one line set for the stems of the better told, one for the links in view
@@ -316,12 +295,12 @@
       const tc = s._tf == null ? UNDATED_COL.clone() : rampColor(s._tf, new THREE.Color());
       const pic = cards.pictures(s)[0] || null, card = pic ? cards.card(kc) : null;
       if (card) { scene.add(card.pic); scene.add(card.frame); }
-      const o = { s, i, kc, tc, col: new THREE.Color(), f: 1, target: 1, big: 1, bigT: 1, pos: new THREE.Vector3(), dir: V(s._dir), stem: -1, pic, card, asked: false, cardH: 0, show: 0, showT: 0 };
+      const o = { s, i, kc, tc, col: new THREE.Color(), f: 1, target: 1, big: 1, bigT: 1, pos: new THREE.Vector3(), dir: V(s._dir), free: !!(s._ring || s._moon), stem: -1, pic, card, asked: false, cardH: 0, show: 0, showT: 0 };
       s._gobj = o;
       return o;
     });
     const pictured = storyObjs.filter(o => o.card).sort((a, b) => a.s._tier - b.s._tier || b.s._score - a.s._score);
-    const stemmed = storyObjs.filter(o => o.s._tier < 2 && !o.s._ring);
+    const stemmed = storyObjs.filter(o => o.s._tier < 2 && !o.free);
     stemmed.forEach((o, i) => { o.stem = i; });
     function lineSet(n) {
       const g = new THREE.BufferGeometry();
@@ -351,9 +330,11 @@
     function radiusOf(s, ts) { return s._ring ? s._ring - (1 - ts) * (H - 0.6) : R + LIFT * (0.55 + 0.45 * ts) + s._alt * ts; }
     function placeAll() {
       const ts = state.ts, sp = stems.geometry.attributes.position;
+      moonAt.copy(V(llDir(...MOON_DIR))).multiplyScalar(MOON_D - (1 - ts) * (H - 0.6)); moonBall.position.copy(moonAt);
+      regionLabels.forEach(l => { if (l.userData.off) l.position.copy(moonAt).setY(moonAt.y + MOON_R + 2.1); });
       storyObjs.forEach(o => {
         const s = o.s;
-        o.pos.copy(o.dir).multiplyScalar(radiusOf(s, ts));
+        if (s._moon) o.pos.set(...s._moon).add(moonAt); else o.pos.copy(o.dir).multiplyScalar(radiusOf(s, ts));
         stars.set(o.i, o.pos.x, o.pos.y, o.pos.z);
         if (o.card) { o.card.pic.position.copy(cardTop(o)); o.card.frame.position.copy(o.card.pic.position).addScaledVector(o.dir, -0.01); }
         if (o.stem >= 0) {
@@ -454,7 +435,7 @@
       const names = taken.length, shown = new Set();   // shown: the photographs on screen, each once
       const place = o => {
         o.showT = 0;
-        if (taken.length - names >= MAX_CARDS || o.target < 0.4 || shown.has(o.pic.source) || (o.dir.dot(camDir) < 0.15 && !o.s._ring) || occluded(o.pos)) return;
+        if (taken.length - names >= MAX_CARDS || o.target < 0.4 || shown.has(o.pic.source) || (o.dir.dot(camDir) < 0.15 && !o.free) || occluded(o.pos)) return;
         const p = cardTop(o), px = o.cardH * fovK / camera.position.distanceTo(p), wide = px * (o.card.image ? o.card.aspect : 1.4);
         if (px < 24) return;
         p.project(camera); if (p.z > 1 || Math.abs(p.x) > 1 || Math.abs(p.y) > 1) return;
@@ -472,16 +453,17 @@
     // ================= camera =================
     let fly = null;
     function flyCam(pos, target, ms) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos.clone(), t1: target.clone(), start: performance.now(), ms: ms || 900 }; }
-    const NA = REGIONS.slice().sort((a, b) => b.n - a.n)[0];
+    const HOME = V(llDir(25, -64)), HOME_NARROW = V(llDir(25, -82));   // over the Atlantic: the American columns lean out to the left, Europe and Egypt stand on the right
     function homeCam() {
-      const d = V(NA.c), f = frameAt(NA.c);
-      const dir = d.clone().addScaledVector(V(f.north), 0.35).normalize();
       const fit = (RING_IN + RING_W * 0.6) / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2) * 0.92) * Math.max(1, 1.1 / camera.aspect);
-      return { pos: dir.multiplyScalar(fit), target: new THREE.Vector3() };
+      return { pos: (camera.aspect < 0.8 ? HOME_NARROW : HOME).clone().multiplyScalar(fit), target: new THREE.Vector3() };
     }
     function flyToRegion(r) {
-      const d = V(r.c), f = frameAt(r.c);
-      flyCam(d.clone().addScaledVector(V(f.north), 0.25).normalize().multiplyScalar(R + H + 2 + r.theta * 9), new THREE.Vector3(), 1100);
+      const d = V(r.c), wide = Math.max(1, 1.1 / camera.aspect);
+      if (r.name === OFF_EARTH) { flyCam(d.multiplyScalar(MOON_D + 11 * wide), new THREE.Vector3(), 1100); return; }
+      // the view turns about the region itself, from the south, so its columns are seen from the side
+      const at = d.clone().multiplyScalar(R + H * 0.3), from = d.addScaledVector(V(frameAt(r.c).north), -0.75).normalize();
+      flyCam(from.multiplyScalar((15 + Math.min(0.8, r.theta) * 16) * wide).add(at), at, 1100);
     }
     function flyTo(sid, instant) {
       railRelease(); rail.tween = null;
@@ -732,12 +714,19 @@
       return { x0, x1: x0 + w, y0, y1: y0 + h };
     }
     const placeSorted = placeLabels.slice().sort((a, b) => b.userData.n - a.userData.n);
+    let nameRects = [];
     function declutter() {
-      const taken = cardRects.slice();
+      const taken = cardRects.slice(), top = canvas.clientWidth < 760 ? 104 : 58;
       const w = canvas.clientWidth - viewShift * 2, foot = canvas.clientHeight - (C.onRail() ? 262 : 150);
-      const hit = r => r.x0 < 10 || r.x1 > w - 10 || r.y0 < 58 || r.y1 > foot || taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0);
-      regionLabels.forEach(o => { if (o.visible) taken.push(rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5)); });
+      const hit = r => r.x0 < 10 || r.x1 > w - 10 || r.y0 < top || r.y1 > foot || taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0);
+      regionLabels.forEach(o => {
+        if (!o.visible) return;
+        const r = rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5);
+        if (r.y0 < top || r.y1 > foot) o.visible = false; else taken.push(r);
+      });
       placeSorted.forEach(o => { if (!o.visible) return; const r = rectOf(o, o.userData.w, 14, 0.5, -0.4); if (hit(r)) o.visible = false; else taken.push(r); });
+      if (state.ts > 0.6) eraRings.forEach(E => taken.push(rectOf(E.lbl, E.lbl.element.offsetWidth || 160, 18, E.lbl.center.x, 0.5)));
+      nameRects = taken;
     }
     function labelCandidates(w, h) {
       const out = [], fovK = (h / 2) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
@@ -759,6 +748,7 @@
           x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + sizeOf(s) * 0.5 * fovK / dist + 5;
         }
         if (y > h - (C.onRail() ? 296 : 175) || y < 60) return;
+        if (!sel && nameRects.some(r => x - 58 < r.x1 && x + 58 > r.x0 && y < r.y1 && y + 30 > r.y0)) return;   // no caption over a picture or a name
         out.push({ id: s.id, x, y, rank: (sel ? 100 : 0) + (3 - s._tier) * 10 + s._str * 5 - dist * 0.02 });
       });
       return out;
@@ -801,8 +791,9 @@
         E.lbl.visible = ts > 0.6;
         E.lbl.center.set(narrow ? 1 : 0, 0.5);
       });
-      regionLabels.forEach(o => { const f = o.userData.dir.dot(camDir); o.visible = f > 0.35; o.element.style.opacity = Math.min(1, (f - 0.35) * 5).toFixed(2); });
-      placeLabels.forEach(o => { o.visible = o.userData.dir.dot(camDir) > 0.5 && camera.position.distanceTo(o.position) < 21; });
+      // a continent's name gives way close by, where the places carry their own
+      regionLabels.forEach(o => { const f = o.userData.off ? (occluded(o.position) ? 0 : 1) : camera.position.distanceTo(o.position) < 27 ? 0 : o.userData.dir.dot(camDir); o.visible = f > 0.35; o.element.style.opacity = Math.min(1, (f - 0.35) * 5).toFixed(2); });
+      placeLabels.forEach(o => { o.visible = o.userData.dir.dot(camDir) > 0.4 && camera.position.distanceTo(o.position) < (o.userData.n >= 60 ? 90 : 24); });
       declutter();
       // the ring's name rides its near side
       pv.copy(camera.position).applyQuaternion(tiltBack); pv.y = 0; pv.normalize().applyQuaternion(tilt).multiplyScalar(RING_IN + RING_W + 1.9 - (1 - ts) * (H - 0.6));
@@ -830,7 +821,7 @@
       if (h.get("region")) {
         const r = REGIONS.find(x => x.name === h.get("region"));
         if (!r) throw new Error("#region=" + h.get("region") + " names no region on the globe");
-        flyToRegion(r); camera.position.copy(fly.p1); fly = null;
+        flyToRegion(r); camera.position.copy(fly.p1); controls.target.copy(fly.t1); fly = null;
       }
     }
 

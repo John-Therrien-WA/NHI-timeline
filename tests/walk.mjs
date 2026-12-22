@@ -43,6 +43,10 @@ const STOPS = {
   globe:     { hash: "nohint&mode=globe", steps: [["wait", 2000]], measure: true },
   globeflat: { hash: "nohint&mode=globe", steps: [["wait", 1000], ["key", "KeyG"], ["wait", 2500]] },
   globestory: { hash: "nohint&mode=globe", steps: [...FIND("roswell"), ["wait", 3000]], measure: true },
+  globeusa:  { hash: "nohint&mode=globe&region=North%20America", steps: [["wait", 2000]], measure: true },
+  globenear: { hash: "nohint&mode=globe&region=North%20America", steps: [["wheel", -900], ["wheel", -900], ["wait", 2500]] },   // the coastlines and place names, close
+  globeafrica: { hash: "nohint&mode=globe&region=Africa", steps: [["wait", 2000]] },
+  globemoon: { hash: "nohint&mode=globe&region=Off%20Earth", steps: [["wait", 2000]] },
   back:      { hash: "nohint&mode=map", steps: [["click", "[data-mode=globe]"], ["wait", 1200], ["click", "[data-mode=corridor]"], ["wait", 500], ["expect", "!/mode=/.test(location.hash)"],
     ["click", "[data-mode=globe]"], ["wait", 500], ["key", "KeyO"], ["wait", 500], ["expect", "/mode=map/.test(location.hash)"], ["wait", 1500]] },
   globenext: { hash: "nohint&mode=globe", steps: [["click", "#step-next"], ["wait", 1500], ["expect", "!/told once/.test(document.querySelector('.tierpill').textContent)"]] },
@@ -51,6 +55,7 @@ const STOPS = {
   about:     { hash: "about", steps: [] },
   phone:     { hash: "nohint", view: PHONE, steps: [["wait", 500]] },
   phonemap:  { hash: "nohint&mode=map", view: PHONE, steps: [["wait", 1000]] },
+  phoneglobe: { hash: "nohint&mode=globe", view: PHONE, steps: [["wait", 2000]] },
   phonestory: { hash: "nohint", view: PHONE, steps: [...FIND("roswell"), ["wait", 4000]] },
 };
 

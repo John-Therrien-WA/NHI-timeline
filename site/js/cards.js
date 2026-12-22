@@ -56,7 +56,8 @@
           const k = CARD_PX / Math.max(img.naturalWidth, img.naturalHeight);
           const w = Math.max(1, Math.round(img.naturalWidth * Math.min(1, k))), h = Math.max(1, Math.round(img.naturalHeight * Math.min(1, k)));
           const c = document.createElement("canvas"); c.width = w; c.height = h;
-          c.getContext("2d").drawImage(img, 0, 0, w, h);
+          const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, w, h);   // a see-through picture would show its frame
+          g.drawImage(img, 0, 0, w, h);
           const tex = new THREE.CanvasTexture(c);
           tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
           done({ tex, aspect: w / h });

@@ -27,6 +27,7 @@ const STOPS = {
   entrance:  { hash: "nohint", steps: [] },
   flight:    { hash: "nohint", steps: [["hold", "KeyW", 4000]], measure: "hold" },
   roswell:   { hash: "nohint&year=1947", steps: [["wait", 1500]], measure: true },
+  hastings:  { hash: "nohint&story=robert-hastings-interviews-on-ufos-at-nuclear-bases-1940", steps: [["wait", 2500], ["key", "Escape"], ["hold", "KeyS", 700]] },   // his neighbours once showed one photograph three times
   modern:    { hash: "nohint&year=2017", steps: [["wait", 1500]], measure: true },
   map:       { hash: "nohint&mode=map", steps: [["wait", 1000]], measure: true },
   unroll:    { hash: "nohint&year=1964", steps: [["key", "KeyO"], ["wait", 550]] },

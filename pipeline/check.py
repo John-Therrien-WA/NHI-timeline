@@ -5,7 +5,7 @@
 
 Every story has at least one telling; every episode, document, person, era, place and related
 story id resolves; every quote with an episode is a verbatim substring of that episode's caption
-text (time codes stripped, whitespace collapsed, otherwise exact); kinds and relations are from the
+text (time codes stripped, whitespace collapsed, otherwise exact) and holds no time code of its own; kinds and relations are from the
 schema; `score` is absent, null or numeric; every alias belongs to one story and is no story's id; `plain`, when present, is a non-empty string
 and `plain_by` is absent or "hand" beside a `plain`;
 every candidate `link` names a story or an alias; every telling a `same` link added carries a
@@ -77,7 +77,7 @@ from unittest import mock
 
 import json
 
-from . import clips, images, sources
+from . import clips, extract, images, sources
 from .build import STORY_KEYS
 from . import documents as documents_stage
 from . import people as people_stage
@@ -477,6 +477,8 @@ def problems(root: Root, asset_map: tuple[dict | None, list[str]] | None = None)
                     except SystemExit as e:
                         out.append(f"{tw}: {e}")
                         continue
+                if extract.QUOTE_TIMECODE.search(t.get("quote") or ""):
+                    out.append(f"{tw}: quote holds a caption time code: {t['quote'][:60]!r}")
                 if t.get("quote") and not caps[ep].contains(t["quote"]):
                     out.append(f"{tw}: quote is not a verbatim substring of {ep}'s caption text: {t['quote'][:60]!r}")
         if "discussion" in s:
@@ -650,7 +652,7 @@ def asset_expectations(root: Root, read: tuple[dict | None, list[str]]) -> list[
 
 def expectations(root: Root) -> list[str]:
     """The fixture's expect.json against the chain's result and the extraction helpers."""
-    from . import captions, extract
+    from . import captions
     f = root.path / "expect.json"
     if not f.exists():
         return [f"fixture has no {f.name}"]
@@ -2177,6 +2179,21 @@ def retired_summary_problems(root: Root) -> list[str]:
         f.write_text(kept, encoding="utf-8")
 
 
+def quote_timecode_problems(root: Root) -> list[str]:
+    """A story whose quote holds a caption time code is refused by name; the file is restored after."""
+    f, s = next((f, s) for f in sorted(root.stories.glob("*.json")) for s in [load_json(f)] if s["tellings"][0].get("episode"))
+    kept = f.read_text(encoding="utf-8")
+    first = s["tellings"][0]
+    first["quote"] = first["quote"].replace(" ", " [0:00:16] ", 1)
+    save_json(f, s)
+    try:
+        if not any(s["id"] in x and "quote holds a caption time code" in x for x in problems(root)):
+            return [f"expect: check does not refuse story {s['id']}, whose quote holds a caption time code"]
+        return []
+    finally:
+        f.write_text(kept, encoding="utf-8")
+
+
 def stale_build_problems(root: Root) -> list[str]:
     """A built story in site/data.json carrying `summary` is refused as a stale build; the file is restored after."""
     f = root.site / "data.json"
@@ -2369,6 +2386,7 @@ def _run_fixture(fixtures: Path, tmp: Path) -> list[str]:
     if any(v for k, v in stats.items()):
         out.append(f"merge is not idempotent: a second run reported {stats}")
     out += retired_summary_problems(root)
+    out += quote_timecode_problems(root)
     out += stale_build_problems(root)
     out += explain_shard_problems(root)
     out += explain_answer_problems()

@@ -228,7 +228,9 @@ the stage's plain tellings removed, `--shard 1/2` then `--shard 2/2` in groups o
 untold stories among every other one of the ordered list, from the first and from the second, the
 two sets disjoint and together giving every story the telling the full run gave it, and a malformed
 shard (`0/2`, `3/2`, `1`, `a/b`) is refused. `check.retired_summary_problems` proves that check
-refuses, by name, a story file that still carries the retired `summary` field, and
+refuses, by name, a story file that still carries the retired `summary` field,
+`check.quote_timecode_problems` that it refuses, by name, a story whose quote holds a caption time code
+(the first prepared extract answer gives one across two cues, and the extract stage takes it out), and
 `check.stale_build_problems` that it refuses a story in site/data.json whose keys are not the set
 `build.STORY_KEYS` names (a stale build still carrying `summary`).
 

@@ -4,7 +4,8 @@
 
 Reads sources/captions/<id>.<lang>.txt, sends it in chunks of about --chunk-words words with
 prompts/extract.md through `claude -p` (pipeline/llm.py), validates each answer against the
-prompt's keys, checks every quote to be a verbatim substring of the caption text (both sides with
+prompt's keys, takes the caption time codes `[h:mm:ss]` out of each quote (the model copies them from the
+lines of a passage that runs over several cues), checks every quote to be a verbatim substring of the caption text (both sides with
 the `>>` speaker markers and bracketed tags such as `[music]` removed; a quote that is not is
 dropped, with the reason logged and kept in the output), locates every kept quote in the cues for
 its time codes (of several occurrences, the one nearest the time code the answer gave), and writes data/candidates/<id>.json. Teller and cited names are normalised
@@ -17,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import re
 import sys
 from pathlib import Path
 
@@ -27,6 +29,8 @@ KEYS = ("title", "story_kind", "years", "place", "teller", "kind", "quote", "fro
 KINDS = ("firsthand", "official", "journalist", "secondhand", "researcher", "host")
 STORY_KINDS = ("sighting", "encounter", "crash-retrieval", "reverse-engineering", "program", "document", "testimony",
                "theory", "cosmology", "place-lore")
+
+QUOTE_TIMECODE = re.compile(r"\s*\[\d+:\d\d:\d\d\]\s*")
 
 SCHEMA = {
     "type": "object",
@@ -113,6 +117,11 @@ def answer_list(data) -> list:
     return data
 
 
+def without_timecodes(quote: str) -> str:
+    """The quote with every caption time code in it taken out, a single space in its place."""
+    return QUOTE_TIMECODE.sub(" ", quote).strip()
+
+
 def validate(obj, where: str) -> dict:
     if not isinstance(obj, dict):
         raise SystemExit(f"extract: {where}: a candidate is not an object: {str(obj)[:120]}")
@@ -138,6 +147,7 @@ def candidates_from(answers: list[list], cap: Captions, episode_id: str) -> tupl
         for oi, raw in enumerate(answer_list(answer)):
             where = f"chunk {ci + 1} story {oi + 1}"
             obj = validate(raw, where)
+            obj = {**obj, "quote": without_timecodes(obj["quote"])}
             said = parse_timecode(obj["from_s"])
             loc = cap.locate(obj["quote"], near=said)
             if loc is None:

@@ -7,7 +7,7 @@
    folder at once. A picture that cannot be drawn (a page opened from disk cannot put its own images
    into WebGL) is reported once on the console and the story keeps its star. Several stories may carry the
    same photograph (one source); deal() keeps neighbours from showing it twice.
-   NHI.cards(THREE) returns { pictures(s), deal(stories, close), request(pics, onEach), card(kc), setCard(card, h, op), give(card, entry) }. */
+   NHI.cards(THREE) returns { pictures(s), deal(stories, close), request(pics, onEach), card(kc), setCard(card, h, op, light), give(card, entry) }. */
 (function () {
   const NHI = window.NHI = window.NHI || {};
   const CARD_PX = 384;
@@ -90,13 +90,16 @@
       const frame = new THREE.Sprite(new THREE.SpriteMaterial({ map: frameTexture(), color: kc.clone(), transparent: true, depthWrite: false }));
       pic.visible = frame.visible = false;
       pic.renderOrder = 6; frame.renderOrder = 5; pic.material.fog = frame.material.fog = false;
-      return { pic, frame, aspect: 1, image: null };
+      return { pic, frame, kc: kc.clone(), aspect: 1, image: null };
     }
 
-    function setCard(c, h, op) {
+    /* light under 1 darkens a card that steps back: it stays solid, so nothing shows through it. While a card fades,
+       its frame goes first, or the kind's colour would tint the picture. */
+    function setCard(c, h, op, light) {
       const w = h * c.aspect, pad = h * 0.018;
       c.pic.scale.set(w, h, 1); c.frame.scale.set(w + 2 * pad, h + 2 * pad, 1);
-      c.pic.material.opacity = op; c.frame.material.opacity = op * 0.85;
+      c.pic.material.opacity = op; c.frame.material.opacity = op * op * op * 0.85;
+      c.pic.material.color.setScalar(light ?? 1); c.frame.material.color.copy(c.kc).multiplyScalar(light ?? 1);
       c.pic.visible = c.frame.visible = op > 0.01;
     }
 

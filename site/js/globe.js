@@ -734,7 +734,8 @@
     const placeSorted = placeLabels.slice().sort((a, b) => b.userData.n - a.userData.n);
     function declutter() {
       const taken = cardRects.slice();
-      const hit = r => taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0);
+      const w = canvas.clientWidth - viewShift * 2, foot = canvas.clientHeight - (C.onRail() ? 262 : 150);
+      const hit = r => r.x0 < 10 || r.x1 > w - 10 || r.y0 < 58 || r.y1 > foot || taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0);
       regionLabels.forEach(o => { if (o.visible) taken.push(rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5)); });
       placeSorted.forEach(o => { if (!o.visible) return; const r = rectOf(o, o.userData.w, 14, 0.5, -0.4); if (hit(r)) o.visible = false; else taken.push(r); });
     }
@@ -751,13 +752,13 @@
         if (o.card && o.show > 0.4 && o.card.image) {   // the label hangs under the card on screen, as in the corridor
           pv.copy(cardTop(o)).project(camera);
           if (pv.z > 1 || Math.abs(pv.x) > 0.95 || Math.abs(pv.y) > 0.92) return;
-          x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + o.cardH * 0.5 * fovK / camera.position.distanceTo(o.pos) + 5;
+          x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + o.cardH * 0.5 * fovK / camera.position.distanceTo(cardTop(o)) + 7;
         } else {
           pv.copy(o.pos).project(camera);
           if (pv.z > 1 || Math.abs(pv.x) > 0.95 || Math.abs(pv.y) > 0.92) return;
           x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + sizeOf(s) * 0.5 * fovK / dist + 5;
         }
-        if (y > h - 175 || y < 60) return;
+        if (y > h - (C.onRail() ? 296 : 175) || y < 60) return;
         out.push({ id: s.id, x, y, rank: (sel ? 100 : 0) + (3 - s._tier) * 10 + s._str * 5 - dist * 0.02 });
       });
       return out;

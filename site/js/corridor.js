@@ -224,7 +224,7 @@
       const kc = new THREE.Color(KIND_COLORS[s.kind]);
       const n = { s, i, pos: new THREE.Vector3(), tun: new THREE.Vector3(), chart: new THREE.Vector3(), kc, size: 1, alpha: 1, glow: 0, mapSize: 1, cur: 1, want: 1, r: 0, shown: true,
         stag: M.hash(s.id + "g"), aK: angleOf.kind.get(s.id), aR: angleOf.region.get(s.id), yK: mapY("kind", s), yR: mapY("region", s),
-        ...(dealt.get(s.id) || NONE), cards: [], asked: false, cardH: 0, up: 0 };
+        ...(dealt.get(s.id) || NONE), cards: [], asked: false, cardH: 0, up: 0, zone: 0, h: 0, covered: false, veil: 0 };
       n.pics.forEach(() => { const c = cards.card(kc); scene.add(c.pic); scene.add(c.frame); n.cards.push(c); });
       nodes.set(s.id, n); list.push(n); if (n.cards.length) pictured.push(n);
     });
@@ -598,7 +598,7 @@
     const mm = document.getElementById("minimap"), mmTip = document.getElementById("mm-tip");
     const mmStatic = document.createElement("canvas");
     let mmW = 0, mmH = 0, mmDpr = 1;
-    const MM_PAD = 4;
+    const MM_PAD = 4, MM_TOP = 20;   // the names' row, and under it the playhead's mark
     function mmX(d) { return MM_PAD + d / totalLen * (mmW - 2 * MM_PAD); }
     function mmD(x) { return Math.min(totalLen - 4, Math.max(0, (x - MM_PAD) / (mmW - 2 * MM_PAD) * totalLen)); }
     function drawMinimapStatic() {
@@ -606,22 +606,21 @@
       mmStatic.width = mmW * mmDpr; mmStatic.height = mmH * mmDpr;
       const g = mmStatic.getContext("2d"); g.setTransform(mmDpr, 0, 0, mmDpr, 0, 0);
       g.clearRect(0, 0, mmW, mmH);
-      const laneTop = 15, laneH = mmH - laneTop - 13;
+      const laneTop = MM_TOP, laneH = mmH - laneTop - 13;
       g.fillStyle = "rgba(255,255,255,0.03)"; g.fillRect(mmX(0), laneTop, mmX(totalLen) - mmX(0), laneH);
       D.eras.forEach((e, i) => {
         const x0 = mmX(eraStartD[i]), x1 = mmX(i + 1 < D.eras.length ? eraStartD[i + 1] : datedEnd);
         g.fillStyle = i % 2 ? "rgba(159,184,255,0.06)" : "rgba(159,184,255,0.12)"; g.fillRect(x0, laneTop, x1 - x0, laneH);
         g.fillStyle = "rgba(159,184,255,0.8)"; g.fillRect(x0, laneTop - 2, 1, laneH + 2);
         g.font = "600 10.5px system-ui, sans-serif"; g.fillStyle = "#b6c3e8"; g.textBaseline = "alphabetic";
-        const name = e.name, room = x1 - x0 - 14;
-        let txt = name; while (txt.length > 3 && g.measureText(txt).width > room) txt = txt.slice(0, -2);
-        if (txt !== name) txt = txt.replace(/\s+$/, "") + "…";
-        if (txt === name || room > 64) g.fillText(txt, x0 + 4, laneTop - 4);
+        // a name too long for its stretch keeps only where the era starts ("Roswell to Blue Book": "Roswell"), or is left out
+        const txt = [e.name, e.name.split(" to ")[0]].find(t => g.measureText(t).width <= x1 - x0 - 10);
+        if (txt) g.fillText(txt, x0 + 4, laneTop - 10);
       });
       { const x0 = mmX(chamberStart), x1 = mmX(totalLen);
         g.fillStyle = "rgba(217,163,122,0.12)"; g.fillRect(x0, laneTop, x1 - x0, laneH);
         g.fillStyle = "rgba(217,163,122,0.9)"; g.fillRect(x0, laneTop - 2, 1, laneH + 2);
-        g.font = "600 10.5px system-ui, sans-serif"; g.fillStyle = "#e5c6ad"; g.fillText("Undated", x0 + 4, laneTop - 4); }
+        g.font = "600 10.5px system-ui, sans-serif"; g.fillStyle = "#e5c6ad"; g.fillText("Undated", x0 + 4, laneTop - 10); }
       // the told-once as a silhouette rising from the foot, the better told as dots above it
       const cols = Math.max(40, Math.floor((mmW - 2 * MM_PAD) / 3)), bins = new Float32Array(cols);
       D.stories.forEach(s => { if (!better(s) && M.isVisible(s)) bins[Math.min(cols - 1, Math.floor(s._d / totalLen * cols))]++; });
@@ -655,7 +654,7 @@
       const g = mm.getContext("2d"); g.setTransform(1, 0, 0, 1, 0, 0);
       g.clearRect(0, 0, mm.width, mm.height); g.drawImage(mmStatic, 0, 0);
       g.setTransform(mmDpr, 0, 0, mmDpr, 0, 0);
-      const laneTop = 15, laneH = mmH - laneTop - 13;
+      const laneTop = MM_TOP, laneH = mmH - laneTop - 13;
       if (mode === "overview") {   // the stretch of time the map shows
         const half = vw / 2 * perPx(mv.dist), a = mmX(Math.max(0, ((mv.x - half) / MW + 0.5) * totalLen)), b = mmX(Math.min(totalLen, ((mv.x + half) / MW + 0.5) * totalLen));
         g.fillStyle = "rgba(255,255,255,0.09)"; g.fillRect(a, laneTop, b - a, laneH);
@@ -666,7 +665,7 @@
       const grad = g.createLinearGradient(x, 0, x + dir * reach, 0);
       grad.addColorStop(0, "rgba(255,255,255,0.28)"); grad.addColorStop(1, "rgba(255,255,255,0)");
       g.fillStyle = grad; g.fillRect(Math.min(x, x + dir * reach), laneTop, reach, laneH);
-      g.fillStyle = "#ffffff"; g.fillRect(x - 1, laneTop - 3, 2, laneH + 6);
+      g.fillStyle = "#ffffff"; g.fillRect(x - 1, laneTop - 3, 2, laneH + 4);
       g.beginPath(); g.moveTo(x - 5, laneTop - 7); g.lineTo(x + 5, laneTop - 7); g.lineTo(x, laneTop - 1); g.closePath(); g.fill();
     }
     function resizeMinimap() {
@@ -703,7 +702,8 @@
         const c = n.cards[0].pic.scale, w = c.x * k / z / 2, h = c.y * k / z / 2, x = (tmpV.x + 1) / 2 * vw, y = (1 - tmpV.y) / 2 * vh;
         rects.push({ id: n.s.id, z, x0: x - w, x1: x + w, y0: y - h, y1: y + h });
       });
-      const foot = vh - (phone() ? 130 : 142), side = chart ? inset().left + 70 : 0, open = vw - shiftGoal() * 2;
+      const railTop = C.onRail() ? vh - 262 : vh;   // the rail's own card stands over the middle of the bar
+      const foot = vh - (phone() ? 130 : 146), side = chart ? inset().left + 70 : 0, open = vw - shiftGoal() * 2;
       const far = chart ? [60, 34, 17] : [62, 34, 9];
       list.forEach(n => {
         const t = n.s._tier, sel = n.s.id === selectedSid;
@@ -714,7 +714,7 @@
         if (Math.abs(tmpV.x) > 0.97 || Math.abs(tmpV.y) > 0.95) return;
         const drop = (n.up > 0.3 ? n.cards[0].pic.scale.y * 0.5 : sizeNow(n) * 0.5) * k / ahead;
         const x = (tmpV.x + 1) / 2 * vw, y = (1 - tmpV.y) / 2 * vh + drop + 5;
-        if (y > foot - 34 || y < (chart ? inset().top + 6 : 96) || x < side || x > open - 60) return;
+        if (y > foot - 34 || (y > railTop - 34 && Math.abs(x - open / 2) < 370) || y < (chart ? inset().top + 6 : 96) || x < side || x > open - 60) return;
         if (rects.some(r => r.id !== n.s.id && (r.z < ahead + 6 || chart) && r.x0 < x + 80 && r.x1 > x - 80 && r.y0 < y + 32 && r.y1 > y)) return;
         out.push({ id: n.s.id, x, y, a: Math.min(1, (far[t] - ahead) / (far[t] * 0.35)) * smooth(2.5, 5, ahead) || (sel ? 1 : 0),
           rank: (sel ? 100 : 0) + (3 - t) * 6 + n.s._str * 6 - ahead * (chart ? 0.02 : 0.22) });
@@ -764,6 +764,21 @@
     // a star's size now: on the map it grows slower than the zoom, so a close look spreads the stars apart
     const mapGrow = () => Math.pow(mv.dist / mv.fit, 0.6);
     let grow = 1;
+    // a picture mostly behind another gives its place back to its star: the nearer keeps it in the tunnel, the better told on the map
+    let coverTick = 0;
+    function coverCards(kpx, chart) {
+      if (coverTick++ % 8) return;
+      const taken = [], first = n => n.s.id === selectedSid ? 1 : 0, depth = n => camera.position.z - n.pos.z;
+      pictured.filter(n => { if (n.zone > 0 && n.shown) return true; n.covered = false; return false; })
+        .sort((a, b) => first(b) - first(a) || (chart ? a.s._tier - b.s._tier || b.s._score - a.s._score : depth(a) - depth(b))).forEach(n => {
+          tmpV.copy(n.pos).project(camera);
+          const h = n.h * kpx / Math.max(0.5, depth(n)), w = h * n.cards[0].aspect, x = tmpV.x * vw / 2, y = tmpV.y * vh / 2;
+          const r = { x0: x - w / 2, x1: x + w / 2, y0: y - h / 2, y1: y + h / 2 };
+          const under = taken.reduce((a, t) => a + Math.max(0, Math.min(r.x1, t.x1) - Math.max(r.x0, t.x0)) * Math.max(0, Math.min(r.y1, t.y1) - Math.max(r.y0, t.y0)), 0) / (w * h);
+          n.covered = !first(n) && under > (chart ? 0.08 : 0.22) * (n.covered ? 0.5 : 1);
+          if (!n.covered && n.zone > 0.4) taken.push(chart || n.s._tier > 1 ? r : { x0: Math.min(r.x0, x - 75), x1: Math.max(r.x1, x + 75), y0: r.y0 - 38, y1: r.y1 });   // with the room of its caption
+        });
+    }
     function sizeNow(n) { const mb = morph(), e = n.cur > 1 ? 1 + (n.cur - 1) * 0.4 : 1; return (n.size * (1 - mb) + n.mapSize * grow * mb) * e; }
     function frame(dt, now) {
       const k = c => keys.has(c) ? 1 : 0;
@@ -839,6 +854,7 @@
       if (all) list.forEach(dress);
       // the pictures: near the reader in the tunnel, and on the map once zoomed in far enough to be seen
       const kpx = vh / (2 * TANF), selAhead = selectedSid && mb < 0.5 ? camZ - nodes.get(selectedSid).pos.z : 0;
+      coverCards(kpx, mb > 0.5);
       pictured.forEach(n => {
         const ahead = camZ - n.pos.z, e = n.cur;
         let zone, h = n.cardH;
@@ -853,10 +869,13 @@
         }
         if (n.echo && n.s.id !== selectedSid) zone = 0;   // a neighbour shows this photograph already
         if (!n.asked && (zone > 0 || (mb === 0 && ahead < CARD_AHEAD + 40 && ahead > 0))) askCards(n);
-        const op = n.shown ? zone * Math.min(1, e < 1 ? 0.45 + 0.55 * e : 1) : 0;
+        n.zone = zone; n.h = h;
+        const veil = n.covered ? 1 : 0; n.veil = Math.abs(veil - n.veil) < 0.01 ? veil : n.veil + (veil - n.veil) * damp(9, dt);
+        zone *= 1 - n.veil;
+        const op = n.shown ? zone : 0, light = e < 1 ? 0.3 + 0.7 * e : 1;
         const up = n.cards[0].image ? zone : 0;
         if (op <= 0 && n.up === 0) return;
-        n.cards.forEach((c, i) => cards.setCard(c, h * (e > 1 ? 1 + (e - 1) * 0.12 : 1) * (i ? 0.62 : 1), c.image ? op * (i ? smooth(1.75, 2, e) : 1) : 0));
+        n.cards.forEach((c, i) => cards.setCard(c, h * (e > 1 ? 1 + (e - 1) * 0.12 : 1) * (i ? 0.62 : 1), c.image ? op * (i ? smooth(1.75, 2, e) : 1) : 0, light));
         placeCards(n);
         if (up !== n.up) { n.up = up; dress(n); }
       });

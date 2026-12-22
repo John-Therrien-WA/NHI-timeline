@@ -33,6 +33,11 @@ kbd { display: inline-block; min-width: 20px; padding: 0 5px; border: 1px solid 
 .hud > * { pointer-events: auto; }
 body.mode-corridor .only-globe, body.mode-globe .only-corridor { display: none !important; }
 
+/* the scene sinks into the dark behind the two bars, so nothing passes through them */
+body::before, body::after { content: ""; position: fixed; left: 0; right: 0; z-index: 4; pointer-events: none; }
+body::before { top: 0; height: 84px; background: linear-gradient(180deg, rgba(5,7,14,0.92), rgba(5,7,14,0)); }
+body::after { bottom: 0; height: calc(90px + var(--kit-chrome-h, 0px)); background: linear-gradient(0deg, #05070e 45%, rgba(5,7,14,0)); }
+
 /* top bar: the name at the left, the views in the middle, finding and reading at the right */
 #top { top: calc(var(--chrome-top) + 14px); left: 18px; right: 18px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; gap: 14px; }
 #title { min-width: 0; }
@@ -42,6 +47,7 @@ body.mode-corridor .only-globe, body.mode-globe .only-corridor { display: none !
 #search-wrap { position: relative; flex: 0 1 250px; min-width: 120px; }
 #search { width: 100%; height: 34px; background: var(--ctl); border: 1px solid var(--line); border-radius: 10px; padding: 0 30px 0 12px; outline: none; }
 #search:focus { border-color: var(--accent); }
+#search, #search::placeholder { text-overflow: ellipsis; }
 #search::placeholder { color: var(--dim); }
 #search-key { position: absolute; right: 8px; top: 7px; pointer-events: none; opacity: 0.7; }
 #search:focus ~ #search-key, body.touch #search-key { display: none; }
@@ -88,7 +94,7 @@ body.mode-globe #barrow { justify-content: flex-end; }
 .chip.off { color: #6c7796; } .chip.off i { background: none !important; box-shadow: inset 0 0 0 1.5px #6c7796; }
 #stepper { display: flex; gap: 6px; flex-shrink: 0; }
 #stepper .btn { height: 30px; font-size: 13px; } #stepper .round { width: 30px; }
-#minimap { display: block; width: 100%; height: 60px; cursor: pointer; border-radius: 6px; }
+#minimap { display: block; width: 100%; height: 65px; cursor: pointer; border-radius: 6px; }
 @media (min-width: 761px) and (max-width: 1480px) { #era-name { display: none; } #readout { flex: 0 0 auto; min-width: 86px; } #chips { flex: 1 1 auto; } }
 @media (min-width: 761px) and (max-width: 1180px) { #chips { display: none; } #era-name { display: inline; } #readout { flex: 1 1 0; } }
 body.panel-open #chips { display: none; } body.panel-open #readout { flex: 1 1 0; } body.panel-open #era-name { display: inline; }
@@ -135,7 +141,7 @@ body.welcoming #labels { visibility: hidden; }
 #timebar label { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--dim); white-space: nowrap; }
 
 /* rails */
-#railhud { position: fixed; z-index: 6; bottom: calc(140px + var(--kit-chrome-h, 0px)); left: 50%; transform: translateX(-50%); width: min(560px, calc(100vw - 32px)); display: none;
+#railhud { position: fixed; z-index: 6; bottom: calc(148px + var(--kit-chrome-h, 0px)); left: 50%; transform: translateX(-50%); width: min(560px, calc(100vw - 32px)); display: none;
   background: rgba(10, 14, 28, 0.92); border: 1px solid rgba(159,184,255,0.45); border-radius: 12px; padding: 8px 12px; font-size: 12.5px; }
 body.on-rail #railhud { display: block; }
 body.panel-open #railhud { left: calc((100vw - var(--panel-w)) / 2); width: min(560px, calc(100vw - var(--panel-w) - 36px)); }
@@ -176,7 +182,7 @@ body.touch .rh-rails kbd, body.touch .rh-stepkey { display: none; }
 #railhud.noting .rh-note { display: block; }
 
 /* legend and filters */
-#legend-wrap { left: 16px; top: calc(var(--chrome-top) + 66px); bottom: calc(146px + var(--kit-chrome-h, 0px)); display: flex; flex-direction: column; }
+#legend-wrap { left: 16px; top: calc(var(--chrome-top) + 66px); bottom: calc(152px + var(--kit-chrome-h, 0px)); display: flex; flex-direction: column; }
 #legend { background: var(--hud-bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; width: 268px; max-height: 100%; overflow-y: auto; font-size: 12px; }
 body.legend-hidden #legend-wrap { display: none; }
 #legend h2 { margin: 0; font-size: 11.5px; font-weight: 600; color: var(--dim); text-transform: uppercase; letter-spacing: 0.06em; display: inline; }
@@ -337,7 +343,7 @@ body.touch #about .no-touch { display: none; }
 .label { position: fixed; z-index: 4; pointer-events: none; transform: translate(-50%, calc(-100% - 10px)); white-space: nowrap;
   font-size: 12px; padding: 2px 7px; border-radius: 6px; background: rgba(6, 9, 18, 0.72); color: #dfe5f5; border: 1px solid rgba(150,170,220,0.15);
   max-width: 280px; overflow: hidden; text-overflow: ellipsis; }
-#hover { z-index: 7; max-width: 340px; white-space: normal; background: rgba(8, 12, 26, 0.95); border-color: var(--accent); padding: 6px 9px; display: none; }
+#hover { z-index: 7; max-width: min(440px, 92vw); white-space: normal; background: rgba(8, 12, 26, 0.95); border-color: var(--accent); padding: 6px 9px; display: none; }
 #hover b { display: block; font-size: 13px; }
 #hover span { color: var(--dim); font-size: 11.5px; }
 .l3 { white-space: nowrap; pointer-events: none; text-shadow: 0 0 4px #000, 0 0 2px #000, 0 0 8px #000; }

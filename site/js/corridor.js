@@ -155,7 +155,7 @@
     // ---------- signs: rings, gates and lettering, each shown only inside its stretch of the tunnel ----------
     // { o, d, base, near, far, mode }: near is the distance it has faded out at, far where it starts to appear
     const signs = [];
-    function sign(o, d, base, near, far, m) { o.position.z = -d; o.visible = false; scene.add(o); signs.push({ o, d, base, near, far, mode: m || null }); return o; }
+    function sign(o, d, base, near, far, m) { o.position.z = -d; o.visible = false; scene.add(o); signs.push({ o, d, base, near, far, mode: m || null, reach: 0 }); return o; }
     const torus = new Map();
     function ring(radius, dd, color, opacity, tube) {
       const key = radius + "|" + tube;
@@ -177,8 +177,12 @@
     for (let y = Math.ceil((Y0 + 1) / 10) * 10; y <= Y1; y += 10) { const dd = yearStart[y - Y0]; if (gateDepths.every(g => Math.abs(g - dd) > 40)) decadeDepths.push(dd); }
     ["kind", "region"].forEach(m => SECTORS[m].forEach(sec => {
       const a = sec.center, col = m === "kind" ? KIND_COLORS[sec.key] : "#c9d3ee";
-      gateDepths.forEach(dd => text(sec.name, 0.72, col, 600, (R + 1.9) * Math.cos(a), (R + 0.9) * Math.sin(a), dd, 0.95, 9, 95, m));
-      decadeDepths.forEach(dd => text(sec.name, 0.55, col, 600, (R + 1.9) * Math.cos(a), (R + 0.9) * Math.sin(a), dd, 0.55, 9, 60, m));
+      // each name stands outside the ring, set from its near end; reach is how far out it runs, so one cut by the screen's edge is not shown
+      const name = (size, dd, base, far) => {
+        const t = text(sec.name, size, col, 600, (R + 0.75) * Math.cos(a), (R + 0.9) * Math.sin(a), dd, base, 9, far, m);
+        t.center.set(0.5 - 0.5 * Math.cos(a), 0.5); signs[signs.length - 1].reach = Math.abs(t.position.x) + t.scale.x * (0.5 + 0.5 * Math.abs(Math.cos(a)));
+      };
+      gateDepths.forEach(dd => name(0.72, dd, 0.95, 95)); decadeDepths.forEach(dd => name(0.55, dd, 0.55, 60));
     }));
     function gate(dd, color, title, sub, ink, inkSub) {
       ring(R, dd, color, 0.8, 0.045); ring(R + 0.45, dd, color, 0.28, 0.02); ring(BANDS[1][1], dd, color, 0.16, 0.014);
@@ -206,6 +210,7 @@
     const nodes = new Map(), list = [], pictured = [];
     const cards = NHI.cards(THREE);
     const CARD_AHEAD = 95, CARD_FADE = 30, CARD_BEHIND = 3;
+    const dealt = cards.deal(D.stories, (a, b) => Math.abs(a._d - b._d) < CARD_AHEAD), NONE = { pics: [], echo: false };
     const stars = NHI.stars(THREE, D.stories.length); scene.add(stars.points);
     const laneOf = { kind: new Map(), region: new Map() };   // a lane's top edge and height, as shares of the map's height
     ["kind", "region"].forEach(m => {
@@ -219,13 +224,13 @@
       const kc = new THREE.Color(KIND_COLORS[s.kind]);
       const n = { s, i, pos: new THREE.Vector3(), tun: new THREE.Vector3(), chart: new THREE.Vector3(), kc, size: 1, alpha: 1, glow: 0, mapSize: 1, cur: 1, want: 1, r: 0, shown: true,
         stag: M.hash(s.id + "g"), aK: angleOf.kind.get(s.id), aR: angleOf.region.get(s.id), yK: mapY("kind", s), yR: mapY("region", s),
-        pics: cards.pictures(s), cards: [], asked: false, cardH: 0, up: 0 };
+        ...(dealt.get(s.id) || NONE), cards: [], asked: false, cardH: 0, up: 0 };
       n.pics.forEach(() => { const c = cards.card(kc); scene.add(c.pic); scene.add(c.frame); n.cards.push(c); });
       nodes.set(s.id, n); list.push(n); if (n.cards.length) pictured.push(n);
     });
     function askCards(n) {
       n.asked = true;
-      cards.request(n.s, (i, entry) => cards.give(n.cards[i], entry));
+      cards.request(n.pics, (i, entry) => cards.give(n.cards[i], entry));
     }
     // the first card sits on the story; further cards fan to the right, each past the last one's edge, lower and further back
     function placeCards(n) {
@@ -429,7 +434,7 @@
     }
     // releasing keeps the tween's instantaneous velocity in fl.vel, so free flight starts from it
     function railRelease() { tween = null; }
-    function nearestStory() {
+    function nearestStory(betterOnly) {
       let best = null, bs = Infinity;
       if (mode === "overview") {
         list.forEach(n => { if (!n.shown || !better(n.s)) return; const d = Math.hypot(n.pos.x - mv.x, n.pos.y - mv.y); if (d < bs) { bs = d; best = n.s.id; } });
@@ -439,7 +444,7 @@
       const v = new THREE.Vector3();
       let near = null, nd = Infinity;
       list.forEach(n => {
-        if (!n.shown) return;
+        if (!n.shown || (betterOnly && !better(n.s))) return;
         v.copy(n.pos).sub(camera.position);
         const dist = v.length() * (better(n.s) ? 1 : 4); if (dist < nd) { nd = dist; near = n.s.id; }
         const along = v.dot(dir); if (along < 1) return;
@@ -474,7 +479,7 @@
       return best;
     }
     // touch: one finger looks (and taps a story), two fingers dragged up or down move along time in the
-    // corridor and pinch the overview's distance; a second finger ends the one-finger drag and its tap
+    // corridor and pinch the map's distance; a second finger ends the one-finger drag and its tap
     const touches = new Map();   // pointerId to its last point
     let twoF = null;
     function twoFingers() { const [a, b] = [...touches.values()]; return { my: (a.y + b.y) / 2, dist: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)) }; }
@@ -608,10 +613,10 @@
         g.fillStyle = i % 2 ? "rgba(159,184,255,0.06)" : "rgba(159,184,255,0.12)"; g.fillRect(x0, laneTop, x1 - x0, laneH);
         g.fillStyle = "rgba(159,184,255,0.8)"; g.fillRect(x0, laneTop - 2, 1, laneH + 2);
         g.font = "600 10.5px system-ui, sans-serif"; g.fillStyle = "#b6c3e8"; g.textBaseline = "alphabetic";
-        const name = e.name, room = x1 - x0 - 6;
+        const name = e.name, room = x1 - x0 - 14;
         let txt = name; while (txt.length > 3 && g.measureText(txt).width > room) txt = txt.slice(0, -2);
         if (txt !== name) txt = txt.replace(/\s+$/, "") + "…";
-        if (room > 44) g.fillText(txt, x0 + 4, laneTop - 4);
+        if (txt === name || room > 64) g.fillText(txt, x0 + 4, laneTop - 4);
       });
       { const x0 = mmX(chamberStart), x1 = mmX(totalLen);
         g.fillStyle = "rgba(217,163,122,0.12)"; g.fillRect(x0, laneTop, x1 - x0, laneH);
@@ -709,7 +714,7 @@
         if (Math.abs(tmpV.x) > 0.97 || Math.abs(tmpV.y) > 0.95) return;
         const drop = (n.up > 0.3 ? n.cards[0].pic.scale.y * 0.5 : sizeNow(n) * 0.5) * k / ahead;
         const x = (tmpV.x + 1) / 2 * vw, y = (1 - tmpV.y) / 2 * vh + drop + 5;
-        if (y > foot - 34 || y < 96 || x < side || x > open - 60) return;
+        if (y > foot - 34 || y < (chart ? inset().top + 6 : 96) || x < side || x > open - 60) return;
         if (rects.some(r => r.id !== n.s.id && (r.z < ahead + 6 || chart) && r.x0 < x + 80 && r.x1 > x - 80 && r.y0 < y + 32 && r.y1 > y)) return;
         out.push({ id: n.s.id, x, y, a: Math.min(1, (far[t] - ahead) / (far[t] * 0.35)) * smooth(2.5, 5, ahead) || (sel ? 1 : 0),
           rank: (sel ? 100 : 0) + (3 - t) * 6 + n.s._str * 6 - ahead * (chart ? 0.02 : 0.22) });
@@ -742,11 +747,12 @@
       if (heads.hidden) return;
       const k = 1 / perPx(mv.dist), I = inset(), sx = x => vw / 2 - shift + (x - mv.x) * k, sy = y => vh / 2 - lift - (y - mv.y) * k;
       const right = vw - shiftGoal() * 2;
+      heads.classList.toggle("close", sx(-MW / 2) < I.left - 6 || sy(MH / 2) < I.top - 6);   // zoomed in: the sheet runs under the names, so they get a ground
       laneHeads.forEach(h => { const y = sy(h.y), on = y > I.top - 4 && y < vh - I.bottom + 14; h.e.style.display = on ? "" : "none"; if (on) h.e.style.transform = "translate(" + (phone() ? 8 : Math.max(16, sx(-MW / 2) - 128)).toFixed(1) + "px," + (phone() ? y - 16 : y - 9).toFixed(1) + "px)"; });
       eraHeads.forEach(h => {
         const a = Math.max(I.left - (phone() ? 4 : 0), sx(h.x0)), b = Math.min(right - 8, sx(h.x1)), on = b - a > 56;
         h.e.style.display = on ? "" : "none";
-        if (on) { h.e.style.transform = "translate(" + (a + 7).toFixed(1) + "px," + Math.max(I.top - 38, sy(MH / 2) - 38).toFixed(1) + "px)"; h.e.style.maxWidth = (b - a - 12).toFixed(0) + "px"; }
+        if (on) { h.e.style.transform = "translate(" + (a + 7).toFixed(1) + "px," + Math.max(I.top - 2, sy(MH / 2) - 2).toFixed(1) + "px) translateY(-100%)"; h.e.style.maxWidth = (b - a - 9).toFixed(0) + "px"; }
       });
     }
 
@@ -816,7 +822,8 @@
       signs.forEach(S => {
         const a = camZ + S.d;
         if (mb > 0.98 || a < S.near * 0.5 || a > S.far) { S.o.visible = false; return; }
-        const f = smooth(S.near * 0.5, S.near * 1.3, a) * (1 - smooth(S.far * 0.55, S.far, a)) * (1 - mb) * (S.mode ? (S.mode === "kind" ? 1 - angE : angE) : 1);
+        const f = smooth(S.near * 0.5, S.near * 1.3, a) * (1 - smooth(S.far * 0.55, S.far, a)) * (1 - mb) * (S.mode ? (S.mode === "kind" ? 1 - angE : angE) : 1)
+          * (S.reach ? 1 - smooth(0.95, 1.05, S.reach / (a * TANF * camera.aspect)) : 1);
         S.o.visible = f > 0.01; S.o.material.opacity = S.base * f;
       });
       lanes3.kind.material.opacity = 0.4 * (1 - angE) * (1 - mb); lanes3.region.material.opacity = 0.4 * angE * (1 - mb);
@@ -844,13 +851,14 @@
           zone = Math.min(1, Math.max(0, (CARD_AHEAD - ahead) / CARD_FADE)) * smooth(0.5, CARD_BEHIND, ahead) * (mb > 0 ? Math.max(0, 1 - mb * 3) : 1);
           if (selAhead > 0 && n.s.id !== selectedSid) zone *= smooth(selAhead - 1, selAhead + 3, ahead);   // nothing stands before the open story
         }
+        if (n.echo && n.s.id !== selectedSid) zone = 0;   // a neighbour shows this photograph already
         if (!n.asked && (zone > 0 || (mb === 0 && ahead < CARD_AHEAD + 40 && ahead > 0))) askCards(n);
         const op = n.shown ? zone * Math.min(1, e < 1 ? 0.45 + 0.55 * e : 1) : 0;
         const up = n.cards[0].image ? zone : 0;
         if (op <= 0 && n.up === 0) return;
         n.cards.forEach((c, i) => cards.setCard(c, h * (e > 1 ? 1 + (e - 1) * 0.12 : 1) * (i ? 0.62 : 1), c.image ? op * (i ? smooth(1.75, 2, e) : 1) : 0));
         placeCards(n);
-        if (up !== n.up) { n.up = up; if (!all) dress(n); else dress(n); }
+        if (up !== n.up) { n.up = up; dress(n); }
       });
       stars.near(selAhead > 0 ? Math.max(1.5, selAhead * 0.6) : 1.5);   // no star swells in front of the open story
       stars.flush();
@@ -886,7 +894,7 @@
       looksDirty = true; requestAnimationFrame(resizeMinimap);
     }
 
-    // hash keys this view reads: d, year, yaw, pitch, angle, overview
+    // hash keys this view reads: d, year, yaw, pitch, angle, mode
     function applyHash(h) {
       if (h.has("angle")) { const a = h.get("angle"); if (a !== "kind" && a !== "region") throw new Error("the link asks for angle " + JSON.stringify(a) + "; expected kind or region."); setAngleMode(a, true); }
       if (h.has("d")) fl.pos.z = -(parseFloat(h.get("d")) - 8);
@@ -894,7 +902,7 @@
       if (h.has("yaw")) fl.yaw = parseFloat(h.get("yaw"));
       if (h.has("pitch")) fl.pitch = parseFloat(h.get("pitch"));
       clampFlight();
-      if (h.has("overview") || h.get("mode") === "map") { setMode("overview"); modeBlend = 1; moveNodes(); looksDirty = true; }
+      if (h.get("mode") === "map") { setMode("overview"); modeBlend = 1; moveNodes(); looksDirty = true; }
     }
     function syncCamera() {   // used before a rail snap from a fresh hash, so nearestStory sees the pose
       camera.position.copy(fl.pos); camera.lookAt(fl.pos.clone().add(fwd(fl.yaw, fl.pitch))); camera.updateMatrixWorld();

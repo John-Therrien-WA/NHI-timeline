@@ -133,7 +133,7 @@ pinch the globe.
 
 To see a change, walk the page: `CHROME_LAUNCHER_DIR=<folder of the shared Chrome launcher> node tests/walk.mjs <out folder>
 [stop,stop]` opens it in headless Chrome at each stop a visitor makes (desk and phone), leaves a picture per stop and
-`walk.json` with the load time, the frame times and the draw calls, and fails on a page error. The marks to hold: at most
+`walk.json` with the load time, the frame times and the draw calls, and fails on a page error, an unmet expectation or more than 100 draw calls a frame. The marks to hold: at most
 about 100 draw calls and 6 ms of work a frame in every view, no text over text.
 
 A link may carry `#story=<id or alias>`, `mode=map|globe`, `rail=time|kind|strength|links`,

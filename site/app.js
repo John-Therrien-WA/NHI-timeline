@@ -128,6 +128,14 @@
     // ---------- labels and hover ----------
     const labelsEl = $("labels"), labelPool = [], CAP_W = 180, CAP_H = 42;   // the room a two-line caption keeps to itself
     for (let i = 0; i < 12; i++) { const l = el("div", { class: "cap" }); l.style.display = "none"; labelsEl.appendChild(l); labelPool.push(l); }
+    // a caption is at most two lines: a longer title ends at a whole word, never on a joining one
+    function caption(title) {
+      const max = window.innerWidth < 760 ? 32 : 44;
+      if (title.length <= max) return title;
+      let t = title.slice(0, max).replace(/\s+\S*$/, "");
+      for (let u; (u = t.replace(/[\s,;:]+(a|an|the|of|on|in|at|by|to|and|or|for|with|from|as|his|her|its|their|that|is|was)$/i, "")) !== t;) t = u;
+      return t.replace(/[\s,;:.]+$/, "") + "…";
+    }
     function placeLabels(cands) {
       cands.sort((a, b) => b.rank - a.rank);
       const placed = [];
@@ -139,8 +147,8 @@
         const s = M.storyById[c.id], l = labelPool[k++];
         const cls = "cap t" + s._tier + (c.id === selected ? " sel" : "");
         if (l.className !== cls) l.className = cls;
-        if (l.dataset.sid !== c.id) { l.dataset.sid = c.id; l.textContent = s.title; }
-        l.style.transform = "translate(" + c.x.toFixed(1) + "px," + c.y.toFixed(1) + "px) translateX(-50%)"; l.style.opacity = c.a == null ? 1 : c.a.toFixed(2); l.style.display = "-webkit-box";
+        if (l.dataset.sid !== c.id) { l.dataset.sid = c.id; l.textContent = caption(s.title); }
+        l.style.transform = "translate(" + c.x.toFixed(1) + "px," + c.y.toFixed(1) + "px) translateX(-50%)"; l.style.opacity = c.a == null ? 1 : c.a.toFixed(2); l.style.display = "block";
       }
       for (; k < labelPool.length; k++) labelPool[k].style.display = "none";
     }
@@ -173,7 +181,7 @@
     const trail = { list: [], at: -1, moving: false }, TRAIL_MAX = 200;
     function trailNote() {
       if (trail.moving || !view) return;
-      const st = { story: selected, mode: view.name }, cur = trail.list[trail.at];
+      const st = { story: selected, mode: view.name === "globe" ? "globe" : view.sub() === "map" ? "map" : "corridor" }, cur = trail.list[trail.at];
       if (cur && cur.story === st.story && cur.mode === st.mode) return;
       trail.list.splice(trail.at + 1); trail.list.push(st);
       if (trail.list.length > TRAIL_MAX) trail.list.shift();
@@ -194,7 +202,7 @@
     function select(sid, opts) {
       opts = opts || {};
       if (!sid) { closePanel(); return; }
-      selected = sid;
+      selected = sid; previewSid = null;   // the row that was pointed at goes with the old panel
       usedOnce(); if (hello) hello.close();
       revealStory(sid);
       panel.render(sid);
@@ -208,7 +216,7 @@
     }
     function closePanel() {
       if (rail) leaveRail();
-      selected = null; view.setSelected(null);
+      selected = previewSid = null; view.setSelected(null);
       document.body.classList.remove("panel-open");
       writeHash();
     }
@@ -239,7 +247,7 @@
       const tl = $("tiers"); tl.innerHTML = "";
       M.TIERS.forEach((T, i) => {
         const mark = el("span", { class: "tdot" }), dot = el("i");
-        const px = [11, 8, 5][i]; dot.style.width = dot.style.height = px + "px"; dot.style.opacity = T.bright;
+        const px = [11, 8, 5][i]; dot.style.width = dot.style.height = px + "px"; dot.style.opacity = [1, 0.78, 0.48][i];
         mark.appendChild(dot);
         filterRow(tl, M.hidden.tier, T.id, T.name, M.tierCounts[i], mark);
         tl.lastChild.title = T.rule + ". Click to hide or show.";
@@ -251,15 +259,16 @@
     }
     // the kinds as a row of chips in the bar at the foot: the colour key, and a filter by one click
     const chips = $("chips");
-    const markChips = () => [...chips.children].forEach(c => { const off = M.hidden.kind.has(c.dataset.kind); c.classList.toggle("off", off); c.setAttribute("aria-pressed", String(!off)); });
+    const markChips = () => { $("filters-reset").hidden = !(M.hidden.kind.size + M.hidden.region.size + M.hidden.tier.size); [...chips.children].forEach(c => { const off = M.hidden.kind.has(c.dataset.kind); c.classList.toggle("off", off); c.setAttribute("aria-pressed", String(!off)); }); };
+    const refilter = () => { buildFilters(); markChips(); view.applyVisibility(); if (rail) renderRailHud(); };
+    $("filters-reset").addEventListener("click", () => { M.hidden.kind.clear(); M.hidden.region.clear(); M.hidden.tier.clear(); refilter(); });
     M.KINDS.filter(k => M.kindCounts[k]).forEach(k => {
       const b = el("button", { class: "chip", type: "button", "data-kind": k, "data-ctl": "chip-" + k, title: M.kindCounts[k].toLocaleString("en") + " stories. Click to hide or show; double-click to show only these." }), sw = el("i");
       sw.style.background = M.KIND_COLORS[k]; b.appendChild(sw); b.appendChild(document.createTextNode(M.KIND_NAMES[k]));
-      const after = () => { buildFilters(); markChips(); view.applyVisibility(); if (rail) renderRailHud(); };
-      b.addEventListener("click", () => { if (!M.hidden.kind.delete(k)) M.hidden.kind.add(k); after(); });
+      b.addEventListener("click", () => { if (!M.hidden.kind.delete(k)) M.hidden.kind.add(k); refilter(); });
       b.addEventListener("dblclick", () => {
         const only = M.KINDS.every(x => x === k || M.hidden.kind.has(x) || !M.kindCounts[x]);
-        M.hidden.kind.clear(); if (!only) M.KINDS.forEach(x => { if (x !== k) M.hidden.kind.add(x); }); after();
+        M.hidden.kind.clear(); if (!only) M.KINDS.forEach(x => { if (x !== k) M.hidden.kind.add(x); }); refilter();
       });
       chips.appendChild(b);
     });
@@ -340,11 +349,13 @@
       railMoveTo(list[j]);
     }
     // Previous and Next in the bar: along the rail, or onto it from wherever the reader is
-    function stepButton(dir) { usedOnce(); if (rail) { railStep(dir); return; } if (selected) { goRail("time", selected); railStep(dir); } else snap("time"); }
+    function stepButton(dir) { usedOnce(); if (rail) { railStep(dir); return; } if (selected) { goRail("time", selected); railStep(dir); } else snap("time", !everyStory); }
     $("step-prev").addEventListener("click", () => stepButton(-1));
     $("step-next").addEventListener("click", () => stepButton(1));
-    function snap(type) {
-      const sid = (!rail && selected) && type ? selected : view.nearestStory();
+    // betterOnly: land on a story told by two or more, as the rail itself runs
+    function snap(type, betterOnly) {
+      const first = () => (M.byTime.find(s => s._tier < 2 && M.isVisible(s)) || {}).id;
+      const sid = (!rail && selected) && type ? selected : view.nearestStory(betterOnly) || (betterOnly ? first() : null);
       if (sid) goRail(type || (rail ? rail.type : "time"), sid);
     }
     function leaveRail() {
@@ -489,6 +500,7 @@
       if (view === next) return;
       if (view) { view.deactivate(); hover(null); }
       view = next;
+      if (next === corridor) corridor.setSub("tunnel");   // it may have been left on the map
       document.body.classList.toggle("mode-corridor", name !== "globe");
       document.body.classList.toggle("mode-globe", name === "globe");
       resize();
@@ -518,6 +530,8 @@
       if (c === "Slash" || e.key === "/") { e.preventDefault(); searchEl.focus(); return; }
       if (c === "KeyK") { setKeysCollapsed(!keysWrap.classList.contains("collapsed")); return; }
       if (c === "KeyM") { setMode(view.name === "globe" ? "corridor" : "globe"); return; }
+      if (c === "KeyO" && view.name === "globe") { setMode("map"); return; }
+      if (c === "Tab" && hello.isOpen()) return;   // the card's own buttons are reached first
       if (c === "Tab") { e.preventDefault(); snap(); usedOnce(); return; }
       if (RAIL_CODES[c]) { e.preventDefault(); if (rail) goRail(RAIL_CODES[c], rail.sid); else snap(RAIL_CODES[c]); usedOnce(); return; }
       if (c === "BracketRight" || c === "Period" || c === "BracketLeft" || c === "Comma") {

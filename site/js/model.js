@@ -13,12 +13,11 @@
   const TELLING_KINDS = { firsthand: "first-hand", official: "official", journalist: "journalist", secondhand: "second-hand", researcher: "researcher", host: "host framing" };
   const REGION_ORDER = ["North America", "South America", "Atlantic", "Europe", "Africa", "Middle East", "Asia", "Pacific", "Antarctica", "Off Earth"];
   const UNPLACED = "Unplaced";
-  // Tiers, foreground first. The look is what the views draw: size and brightness multipliers, and how far
-  // away (in world units) a story's label still shows. A told-once story is labelled only near or selected.
+  // Tiers, foreground first. How each is drawn is the view's own (styleNodes in corridor.js, sizeOf in globe.js).
   const TIERS = [
-    { id: "well-attested", name: "well attested", rule: "two or more independent tellers, with a document, a witness or a record", size: 1.3, bright: 1.0, labelAt: 140 },
-    { id: "told-by-several", name: "told by several", rule: "two or more independent tellers, none a witness or a record, no document", size: 1.0, bright: 0.78, labelAt: 34 },
-    { id: "told-once", name: "told once", rule: "one independent teller, however often repeated", size: 0.68, bright: 0.48, labelAt: 9 },
+    { id: "well-attested", name: "well attested", rule: "two or more independent tellers, with a document, a witness or a record" },
+    { id: "told-by-several", name: "told by several", rule: "two or more independent tellers, none a witness or a record, no document" },
+    { id: "told-once", name: "told once", rule: "one independent teller, however often repeated" },
   ];
   const TIER_INDEX = { "well-attested": 0, "told-by-several": 1, "told-once": 2 };
   const PROFILE_NUM = ["independent_tellers", "firsthand", "official_records", "official_conclusions", "journalist", "secondhand", "researcher", "host", "documents", "credited_documents", "repetitions"];

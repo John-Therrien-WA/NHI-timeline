@@ -5,7 +5,8 @@
 //
 // Serves site/ itself on a free loopback port and stops it at the end. Writes <out>/<stop>.png and <out>/walk.json.
 // A stop is an entry of STOPS below: a hash to open the page with, a viewport, and steps (click, key, hold, type, wheel,
-// wait). With no list, every stop is walked. Exit 1 when the page logged an error or showed its failure screen.
+// wait, and expect: a line of JavaScript that must hold in the page). With no list, every stop is walked. Exit 1 when the page logged an error, showed its
+// failure screen, or drew more than DRAWS_MAX calls a frame.
 import { createServer } from "node:http";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { join, normalize, extname, resolve } from "node:path";
@@ -19,6 +20,7 @@ if (!out) throw new Error("walk.mjs: name the output folder");
 const { launchChrome } = await import(pathToFileURL(resolve(dir, "chrome.mjs")).href);
 
 const DESK = { width: 1440, height: 900 }, PHONE = { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
+const DRAWS_MAX = 100;
 const FIND = q => [["click", "#search"], ["type", q], ["wait", 300], ["key", "Enter"]];
 const STOPS = {
   welcome:   { hash: "", steps: [] },
@@ -31,7 +33,7 @@ const STOPS = {
   mapzoom:   { hash: "nohint&mode=map", steps: [["hover", 620, 380], ["wheel", -900], ["wait", 2500]], measure: true },
   mapstory:  { hash: "nohint&mode=map", steps: [...FIND("roswell"), ["wait", 3500]] },
   region:    { hash: "nohint&year=1964", steps: [["key", "KeyC"], ["wait", 1800]] },
-  hover:     { hash: "nohint&year=1964", steps: [["wait", 1500], ["hover", 720, 450]] },
+  hover:     { hash: "nohint&year=1964", steps: [["wait", 1500], ["hover", 552, 640], ["wait", 400]] },
   search:    { hash: "nohint", steps: [["click", "#search"], ["type", "roswell"], ["wait", 500]] },
   story:     { hash: "nohint", steps: [...FIND("roswell"), ["wait", 4000]], measure: true },
   rail:      { hash: "nohint&year=1947", steps: [["click", "#step-next"], ["wait", 1500], ["click", "#step-next"], ["wait", 2000]] },
@@ -40,6 +42,11 @@ const STOPS = {
   globe:     { hash: "nohint&mode=globe", steps: [["wait", 2000]], measure: true },
   globeflat: { hash: "nohint&mode=globe", steps: [["wait", 1000], ["key", "KeyG"], ["wait", 2500]] },
   globestory: { hash: "nohint&mode=globe", steps: [...FIND("roswell"), ["wait", 3000]], measure: true },
+  back:      { hash: "nohint&mode=map", steps: [["click", "[data-mode=globe]"], ["wait", 1200], ["click", "[data-mode=corridor]"], ["wait", 500], ["expect", "!/mode=/.test(location.hash)"],
+    ["click", "[data-mode=globe]"], ["wait", 500], ["key", "KeyO"], ["wait", 500], ["expect", "/mode=map/.test(location.hash)"], ["wait", 1500]] },
+  globenext: { hash: "nohint&mode=globe", steps: [["click", "#step-next"], ["wait", 1500], ["expect", "!/told once/.test(document.querySelector('.tierpill').textContent)"]] },
+  reset:     { hash: "nohint&year=1964", steps: [["click", "#legend-toggle"], ["click", "#tiers li"], ["click", "#kinds li"], ["expect", "document.querySelectorAll('.off').length === 3"], ["click", "#filters-reset"],
+    ["expect", "document.querySelectorAll('.off').length === 0"]] },
   about:     { hash: "about", steps: [] },
   phone:     { hash: "nohint", view: PHONE, steps: [["wait", 500]] },
   phonemap:  { hash: "nohint&mode=map", view: PHONE, steps: [["wait", 1000]] },
@@ -68,7 +75,7 @@ const browser = await launchChrome({ prefix: "nhi-walk-", args: ["--hide-scrollb
 console.log("Chrome up in " + (Date.now() - t0) + " ms");
 try {
   const visit = async name => {
-    const S = STOPS[name], page = await browser.newPage(), errors = [];
+    const S = STOPS[name], context = await browser.createBrowserContext(), page = await context.newPage(), errors = [];   // its own storage: no stop inherits another's choices
     page.on("pageerror", e => errors.push(String(e.message || e)));
     await page.setViewport({ deviceScaleFactor: 1, ...(S.view || DESK) });
     // counts the draw calls of a frame, at the WebGL call itself
@@ -95,6 +102,7 @@ try {
         else if (op === "type") await page.keyboard.type(a, { delay: 30 });
         else if (op === "hover") await page.mouse.move(a, b);
         else if (op === "wheel") await page.mouse.wheel({ deltaY: a });
+        else if (op === "expect") { if (!await page.evaluate(a)) errors.push("expected " + a); }
         else throw new Error("walk.mjs: unknown step " + op);
       }
     };
@@ -108,12 +116,13 @@ try {
     }));
     await run();
     if (S.measure === true) Object.assign(row, await measure());
+    if (row.drawsPerFrame > DRAWS_MAX) errors.push(row.drawsPerFrame + " draw calls a frame, over the " + DRAWS_MAX + " the page keeps to");
     if (!S.steps.some(s => s[0] === "hold")) await page.screenshot({ path: join(out, name + ".png") });
     const f = await page.evaluate(() => getComputedStyle(document.getElementById("fatal")).display !== "none" ? document.getElementById("fatal-msg").textContent : null);
     if (f) errors.push(f);
     if (errors.length) { row.errors = errors; bad = 1; }
     row.gpu = await page.evaluate(() => { const g = document.createElement("canvas").getContext("webgl2"); const x = g && g.getExtension("WEBGL_debug_renderer_info"); return x ? g.getParameter(x.UNMASKED_RENDERER_WEBGL) : null; });
-    await page.close();
+    await context.close();
     console.log(name, JSON.stringify(row));
   };
   // the timed stops one by one, so nothing else shares the machine; then the rest, three at a time

@@ -201,7 +201,7 @@
     }
 
     // the surface: one shader draws every patch as a cap with a rim, the gaps stay dark
-    const PATCH_HUES = { "North America": "#3d6fa8", "Unplaced": "#6b6584", "Pacific": "#2f8a9a", "Atlantic": "#3a7f9e", "Europe": "#5b74b8", "Middle East": "#a07a4a",
+    const PATCH_HUES = { "North America": "#3d6fa8", "Pacific": "#2f8a9a", "Atlantic": "#3a7f9e", "Europe": "#5b74b8", "Middle East": "#a07a4a",
       "Africa": "#9a8040", "Asia": "#7a5aa6", "South America": "#4f9a6a", "Antarctica": "#7f9cb5", "Off Earth": "#a89150" };
     const EXTRA_HUES = ["#5d8a8a", "#8a5d7a", "#7a8a5d", "#5d6a8a"];
     REGIONS.forEach((r, i) => { r.color = new THREE.Color(PATCH_HUES[r.name] || EXTRA_HUES[i % EXTRA_HUES.length]); });
@@ -295,7 +295,7 @@
       REGIONS.forEach(r => r.pts.forEach(p => {
         markers.push(V(p.d).multiplyScalar(R + 0.02));
         if (p.n > 0) {
-          const name = p.label || (M.placeById[p.key] ? M.placeById[p.key].name : p.key);
+          const name = (M.placeById[p.key] ? M.placeById[p.key].name : p.key);
           const o = label(name, "place", V(p.d).multiplyScalar(R + 0.04));
           o.center.set(0.5, -0.4);
           Object.assign(o.userData, { dir: V(p.d), n: p.n, w: name.length * 5.5 + 8 });
@@ -314,9 +314,9 @@
     const storyObjs = D.stories.map((s, i) => {
       const kc = new THREE.Color(M.KIND_COLORS[s.kind]);
       const tc = s._tf == null ? UNDATED_COL.clone() : rampColor(s._tf, new THREE.Color());
-      const card = cards.pictures(s).length ? cards.card(kc) : null;
+      const pic = cards.pictures(s)[0] || null, card = pic ? cards.card(kc) : null;
       if (card) { scene.add(card.pic); scene.add(card.frame); }
-      const o = { s, i, kc, tc, col: new THREE.Color(), f: 1, target: 1, big: 1, bigT: 1, pos: new THREE.Vector3(), dir: V(s._dir), stem: -1, card, asked: false, cardH: 0, show: 0, showT: 0 };
+      const o = { s, i, kc, tc, col: new THREE.Color(), f: 1, target: 1, big: 1, bigT: 1, pos: new THREE.Vector3(), dir: V(s._dir), stem: -1, pic, card, asked: false, cardH: 0, show: 0, showT: 0 };
       s._gobj = o;
       return o;
     });
@@ -450,17 +450,18 @@
       if (cardTick++ % 10) return;
       const w = canvas.clientWidth, h = canvas.clientHeight, fovK = (h / 2) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)), taken = [];
       regionLabels.forEach(o => { if (o.visible && o.element.style.opacity > 0.5) taken.push(rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5)); });
-      const names = taken.length;
+      if (state.ts > 0.6) eraRings.forEach(E => taken.push(rectOf(E.lbl, E.lbl.element.offsetWidth || 160, 18, E.lbl.center.x, 0.5)));
+      const names = taken.length, shown = new Set();   // shown: the photographs on screen, each once
       const place = o => {
         o.showT = 0;
-        if (taken.length - names >= MAX_CARDS || o.target < 0.3 || (o.dir.dot(camDir) < 0.15 && !o.s._ring) || occluded(o.pos)) return;
+        if (taken.length - names >= MAX_CARDS || o.target < 0.4 || shown.has(o.pic.source) || (o.dir.dot(camDir) < 0.15 && !o.s._ring) || occluded(o.pos)) return;
         const p = cardTop(o), px = o.cardH * fovK / camera.position.distanceTo(p), wide = px * (o.card.image ? o.card.aspect : 1.4);
         if (px < 24) return;
         p.project(camera); if (p.z > 1 || Math.abs(p.x) > 1 || Math.abs(p.y) > 1) return;
         const x = (p.x + 1) / 2 * w, y = (1 - p.y) / 2 * h, r = { x0: x - wide / 2 - 5, x1: x + wide / 2 + 5, y0: y - px / 2 - 5, y1: y + px / 2 + 5 };
         if (taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0)) return;
-        taken.push(r); o.showT = 1;
-        if (!o.asked) { o.asked = true; cards.request(o.s, (i, entry) => { if (i === 0) cards.give(o.card, entry); }); }
+        taken.push(r); shown.add(o.pic.source); o.showT = 1;
+        if (!o.asked) { o.asked = true; cards.request([o.pic], (i, entry) => cards.give(o.card, entry)); }
       };
       const first = selected && M.storyById[selected]._gobj;
       if (first && first.card) place(first);
@@ -704,11 +705,11 @@
       }
       rail.prevSph = sp;
     }
-    function nearestStory() {
+    function nearestStory(betterOnly) {
       const w = canvas.clientWidth, h = canvas.clientHeight, cx = w / 2 - viewShift, cy = h / 2;
       let best = null, bs = Infinity;
       storyObjs.forEach(o => {
-        if (o.target < 0.2 || occluded(o.pos)) return;
+        if (o.target < 0.2 || (betterOnly && o.s._tier > 1) || occluded(o.pos)) return;
         const p = o.pos.clone().project(camera);
         if (p.z > 1 || p.z < -1 || Math.abs(p.x) > 1.05 || Math.abs(p.y) > 1.05) return;
         const sc = Math.hypot((p.x + 1) / 2 * w - cx, (1 - p.y) / 2 * h - cy) + 6 * camera.position.distanceTo(o.pos);
@@ -726,7 +727,7 @@
     // ================= labels =================
     const pv = new THREE.Vector3();
     function rectOf(o, w, h, cx, cy) {
-      pv.copy(o.position).project(camera);
+      o.getWorldPosition(pv).project(camera);
       const x = (pv.x + 1) / 2 * canvas.clientWidth, y = (1 - pv.y) / 2 * canvas.clientHeight, x0 = x - w * cx, y0 = y - h * cy;
       return { x0, x1: x0 + w, y0, y1: y0 + h };
     }
@@ -799,7 +800,7 @@
         E.lbl.visible = ts > 0.6;
         E.lbl.center.set(narrow ? 1 : 0, 0.5);
       });
-      regionLabels.forEach(o => { const f = o.userData.dir.dot(camDir); o.visible = f > 0.12; o.element.style.opacity = Math.min(1, (f - 0.12) * 3).toFixed(2); });
+      regionLabels.forEach(o => { const f = o.userData.dir.dot(camDir); o.visible = f > 0.35; o.element.style.opacity = Math.min(1, (f - 0.35) * 5).toFixed(2); });
       placeLabels.forEach(o => { o.visible = o.userData.dir.dot(camDir) > 0.5 && camera.position.distanceTo(o.position) < 21; });
       declutter();
       // the ring's name rides its near side

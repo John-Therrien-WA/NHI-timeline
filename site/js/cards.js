@@ -1,5 +1,5 @@
 /* Picture cards: a story's photograph standing in for its sphere in the corridor and above its marker
-   on the globe. A story with `images` shows its first picture (the place at the time preferred,
+   on the globe. A story with `images` shows its first picture (the one marked `lead`, else the place at the time preferred,
    then a person picture, then an object, then the place today) as a camera-facing card with a thin frame in the kind's
    colour; a well-attested story with more pictures fans one or two smaller ones beside it. The
    textures are loaded lazily, when a view asks for a story that has come near, and downscaled
@@ -20,7 +20,7 @@
 
     function pictures(s) {
       if (!Array.isArray(s.images) || !s.images.length) return [];
-      return s.images.slice().sort((a, b) => (KIND_RANK[a.kind] ?? 9) - (KIND_RANK[b.kind] ?? 9)).slice(0, FAN[s._tier]);
+      return s.images.slice().sort((a, b) => (b.lead === true) - (a.lead === true) || (KIND_RANK[a.kind] ?? 9) - (KIND_RANK[b.kind] ?? 9)).slice(0, FAN[s._tier]);
     }
 
     function load(file, cb) {
@@ -52,16 +52,10 @@
       img.src = file;
     }
 
-    /* Ask for a story's pictures once; onReady(list) gets [{ tex, aspect, image }] in picture order as
-       soon as the first one is drawn and again as each further one arrives. */
-    function request(s, onReady) {
-      const pics = pictures(s);
-      if (!pics.length) return;
-      const got = new Array(pics.length).fill(null);
-      pics.forEach((image, i) => load(image.file, (res) => {
-        got[i] = { tex: res.tex, aspect: res.aspect, image };
-        onReady(got.filter(Boolean));
-      }));
+    /* Ask for a story's pictures once; onEach(i, { tex, aspect, image }) gets each as it arrives, with its own
+       place in picture order, so a slow picture never takes a neighbour's card. */
+    function request(s, onEach) {
+      pictures(s).forEach((image, i) => load(image.file, res => onEach(i, { tex: res.tex, aspect: res.aspect, image })));
     }
 
     function frameTexture() {
@@ -78,12 +72,12 @@
       const pic = new THREE.Sprite(new THREE.SpriteMaterial({ map: null, transparent: true, depthWrite: false }));
       const frame = new THREE.Sprite(new THREE.SpriteMaterial({ map: frameTexture(), color: kc.clone(), transparent: true, depthWrite: false }));
       pic.visible = frame.visible = false;
-      pic.renderOrder = 6; frame.renderOrder = 5;
+      pic.renderOrder = 6; frame.renderOrder = 5; pic.material.fog = frame.material.fog = false;
       return { pic, frame, aspect: 1, image: null };
     }
 
     function setCard(c, h, op) {
-      const w = h * c.aspect, pad = h * 0.045;
+      const w = h * c.aspect, pad = h * 0.018;
       c.pic.scale.set(w, h, 1); c.frame.scale.set(w + 2 * pad, h + 2 * pad, 1);
       c.pic.material.opacity = op; c.frame.material.opacity = op * 0.85;
       c.pic.visible = c.frame.visible = op > 0.01;

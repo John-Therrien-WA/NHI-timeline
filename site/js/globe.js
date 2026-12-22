@@ -1,7 +1,9 @@
 /* The globe: each region a circular patch on a sphere, sized by how many stories it holds, not by its
    geography; height above a patch is time, with one shell per era, thicker where more stories fall.
-   Flatten collapses the altitude and paints time as colour. A story with pictures carries its first
-   one as a card above its marker. NHI.globe(C, addons) builds the view. */
+   the stories that name no place circle the globe as a ring, in order of time, instead of posing as a
+   region. Every story is a star of one batch (NHI.stars); stems, and the links of the story pointed at,
+   are one line set each. Flatten collapses the altitude and paints time as colour. A story with pictures
+   carries its first one as a card above its star where there is room on the screen for it. NHI.globe(C, addons) builds the view. */
 (function () {
   "use strict";
   const NHI = window.NHI = window.NHI || {};
@@ -16,7 +18,8 @@
     const FLOOR_SHELL = 4;        // the floor added to each era's story count for its shell thickness
     const MARGIN = 0.016;         // angular gap between touching patches (rad)
     const ERAS = D.eras, Y0 = ERAS[0].from, Y1 = ERAS[ERAS.length - 1].to;
-    const WARN = 0xff4d4d, NEUTRAL = 0x9fb3c8, HL = 0xffd27a;
+    const WARN = new THREE.Color(0xff4d4d), LINK = new THREE.Color(0xb9caff);
+    const RING_IN = R + H + 2.3, RING_W = 2.6, RING_TILT = 0.3;   // the ring of the stories that name no place
     const isNum = x => typeof x === "number" && isFinite(x);
     const ease = C.ease;
     function fail(msg) { throw new Error("globe: " + msg); }
@@ -49,7 +52,6 @@
     // ================= the cartogram: regions as touching circular patches =================
     const regionNames = [];
     D.places.forEach(p => { if (!regionNames.includes(p.region) && M.regionCounts.has(p.region)) regionNames.push(p.region); });
-    if (M.regionCounts.has(M.UNPLACED)) regionNames.push(M.UNPLACED);
     const REGIONS = regionNames.map(name => {
       const stories = D.stories.filter(s => M.regionOf(s) === name);
       const places = D.places.filter(p => p.region === name);
@@ -58,7 +60,6 @@
     REGIONS.forEach(r => {
       const geo = r.places.filter(p => isNum(p.lat));
       if (r.name === "Off Earth") r.anchor = llDir(78, -10);
-      else if (r.name === M.UNPLACED) r.anchor = llDir(-12, 78);
       else if (geo.length) { const m = [0, 0, 0]; geo.forEach(p => { const v = llDir(p.lat, p.lon); m[0] += v[0]; m[1] += v[1]; m[2] += v[2]; }); r.anchor = norm3(m); }
       else fail("region " + r.name + " has no place with coordinates to anchor it");
       r.geoCenter = r.anchor;
@@ -68,8 +69,8 @@
       REGIONS.forEach(r => { r.theta = Math.acos(1 - 2 * cover * r.w / W); r.c = norm3(r.anchor.map((v, k) => v + (M.hash(r.name + k) - 0.5) * 0.02)); });
       const N = REGIONS.length;
       let maxOv = 0;
-      for (let it = 0; it < 2200; it++) {
-        const phase = it < 500 ? "spread" : (it < 1700 ? "gather" : "clean");
+      for (let it = 0; it < 900; it++) {
+        const phase = it < 220 ? "spread" : (it < 620 ? "gather" : "clean");
         maxOv = 0;
         for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) {
           const A = REGIONS[i], B = REGIONS[j];
@@ -88,21 +89,17 @@
       return maxOv;
     }
     let COVER = 0.9, packOv = 1;
-    for (; COVER > 0.4; COVER -= 0.01) { packOv = relax(COVER); if (packOv < 0.0015) break; }
+    for (; COVER > 0.4; COVER -= 0.03) { packOv = relax(COVER); if (packOv < 0.0015) break; }
     if (packOv >= 0.0015) fail("the region patches could not be packed without overlap (residual " + packOv.toFixed(4) + " rad)");
 
     // places inside each patch: local offsets rescaled to the patch, then spread apart
     const storyCountByPlace = new Map();
     D.stories.forEach(s => { if (s.place) storyCountByPlace.set(s.place, (storyCountByPlace.get(s.place) || 0) + 1); });
     const SPIRAL = 0.026;
-    const placeDir = new Map(), unplacedGroups = new Map();
+    const placeDir = new Map();
     REGIONS.forEach(r => {
       let pts;
-      if (r.name === M.UNPLACED) {
-        r.stories.forEach(s => { const k = M.unplacedKey(s); if (!unplacedGroups.has(k)) unplacedGroups.set(k, []); unplacedGroups.get(k).push(s); });
-        const keys = Array.from(unplacedGroups.keys()).sort((a, b) => unplacedGroups.get(b).length - unplacedGroups.get(a).length || (a < b ? -1 : 1));
-        pts = keys.map((k, i) => ({ key: "u:" + k, rho: i === 0 ? 0 : 0.9 * Math.sqrt(i / keys.length), beta: i * 2.39996323, n: unplacedGroups.get(k).length, label: k }));
-      } else if (r.name === "Off Earth") {
+      if (r.name === "Off Earth") {
         pts = r.places.map((p, i) => ({ key: p.id, rho: r.places.length > 1 ? 0.5 : 0, beta: i * 2 * Math.PI / r.places.length, n: storyCountByPlace.get(p.id) || 0 }));
       } else {
         const raw = r.places.map(p => Object.assign({ key: p.id, n: storyCountByPlace.get(p.id) || 0 }, polarOf(r.geoCenter, llDir(p.lat, p.lon))));
@@ -150,8 +147,10 @@
 
     // each story's direction and altitude
     const groupsByKey = new Map();
+    const adrift = D.stories.filter(s => M.regionOf(s) === M.UNPLACED).sort((a, b) => (a.years ? a.years.from : 9999) - (b.years ? b.years.from : 9999) || M.hash(a.id) - M.hash(b.id));
     D.stories.forEach(s => {
-      const key = s.place || "u:" + M.unplacedKey(s);
+      if (M.regionOf(s) === M.UNPLACED) return;
+      const key = s.place;
       if (!placeDir.has(key)) fail("story " + s.id + " has no slot on the globe (" + key + ")");
       if (!groupsByKey.has(key)) groupsByKey.set(key, []);
       groupsByKey.get(key).push(s);
@@ -160,6 +159,11 @@
       list.sort((a, b) => a._tier - b._tier || b._score - a._score || (a.id < b.id ? -1 : 1));
       const c = placeDir.get(key).d;
       list.forEach((s, i) => { s._dir = i === 0 ? c : offsetDir(c, SPIRAL * Math.sqrt(i + 0.3), i * 2.39996323); });
+    });
+    const tilt = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0.35).normalize(), RING_TILT);
+    adrift.forEach((s, i) => {   // once around the ring is the whole of time, the undated last
+      const a = i / adrift.length * 2 * Math.PI, v = new THREE.Vector3(Math.sin(a), 0.035 * (M.hash(s.id + "h") - 0.5), Math.cos(a)).normalize().applyQuaternion(tilt);
+      s._dir = [v.x, v.y, v.z]; s._ring = RING_IN + RING_W * (s._tier === 0 ? 0.12 * M.hash(s.id + "r") : s._tier === 1 ? 0.1 + 0.15 * M.hash(s.id + "r") : 0.25 + 0.75 * M.hash(s.id + "r"));
     });
     D.stories.forEach(s => {
       if (s.years) { s._alt = altOfYear(s.years.from); s._alt2 = altOfYear(s.years.to); s._tf = timeFrac(s.years.from); }
@@ -170,7 +174,7 @@
     const canvas = C.canvas;
     const labelRenderer = new CSS2DRenderer({ element: document.getElementById("glabels") });
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x060a11);
+    scene.background = new THREE.Color(0x05070f);
     const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 800);
     const controls = new OrbitControls(camera, canvas);
     controls.enableDamping = true; controls.dampingFactor = 0.08; controls.enablePan = false;
@@ -302,143 +306,102 @@
       scene.add(new THREE.Points(new THREE.BufferGeometry().setFromPoints(markers), new THREE.PointsMaterial({ color: 0x8fb0d4, size: 0.1, transparent: true, opacity: 0.75, depthWrite: false })));
     }
 
-    // story sprites: softness, size and brightness follow the tier first and the score second
-    const SOFT_LEVELS = 6;
-    function drawSprite(g, S, soft) {
-      g.clearRect(0, 0, S, S);
-      const c = S / 2, r0 = c * (0.42 - 0.38 * soft), r1 = c * (0.5 + 0.48 * soft);
-      const grd = g.createRadialGradient(c, c, 0, c, c, c);
-      grd.addColorStop(0, "rgba(255,255,255,1)");
-      grd.addColorStop(r0 / c, "rgba(255,255,255," + (0.95 - 0.35 * soft) + ")");
-      grd.addColorStop(Math.min(0.999, r1 / c), "rgba(255,255,255,0)");
-      grd.addColorStop(1, "rgba(255,255,255,0)");
-      g.fillStyle = grd; g.fillRect(0, 0, S, S);
-      if (soft < 0.35) {
-        g.beginPath(); g.arc(c, c, c * 0.44, 0, Math.PI * 2);
-        g.lineWidth = Math.max(1, S * 0.03); g.strokeStyle = "rgba(255,255,255," + (0.9 - soft * 2) + ")"; g.stroke();
-        const core = g.createRadialGradient(c, c, 0, c, c, c * 0.18);
-        core.addColorStop(0, "rgba(255,255,255,1)"); core.addColorStop(1, "rgba(255,255,255,0)");
-        g.fillStyle = core; g.fillRect(0, 0, S, S);
-      }
-    }
-    function canvasTex(draw, S) { const c = document.createElement("canvas"); c.width = c.height = S || 128; draw(c.getContext("2d"), c.width); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
-    const spriteTex = Array.from({ length: SOFT_LEVELS }, (_, i) => canvasTex((g, S) => drawSprite(g, S, i / (SOFT_LEVELS - 1))));
-    const glowTex = canvasTex(g => {
-      const r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-      r.addColorStop(0, "rgba(255,255,255,0.9)"); r.addColorStop(0.25, "rgba(255,255,255,0.3)"); r.addColorStop(0.6, "rgba(255,255,255,0.06)"); r.addColorStop(1, "rgba(255,255,255,0)");
-      g.fillStyle = r; g.fillRect(0, 0, 128, 128);
-    });
-    const ringTex = canvasTex(g => { g.strokeStyle = "#fff"; g.lineWidth = 7; g.beginPath(); g.arc(64, 64, 52, 0, Math.PI * 2); g.stroke(); });
-    // the tier sets the floor: a well-attested story is always crisp and large, a told-once story soft and small
-    const looks = [{ soft: 0.05, size: 0.95, bright: 1.0 }, { soft: 0.45, size: 0.62, bright: 0.82 }, { soft: 0.85, size: 0.4, bright: 0.58 }];
-    function sizeOf(s) { const L = looks[s._tier]; return L.size * (0.65 + 0.6 * s._str); }
-    // a story with pictures carries its first one as a card above its marker, asked for when the
-    // story faces the camera, sized with the tier; the marker stays as the card's foot
-    const cards = NHI.cards(THREE);
-    function cardHeight(s) { return (s._tier === 0 ? 1.35 : s._tier === 1 ? 1.0 : 0.72) * (0.75 + 0.25 * s._str); }
-    function lineMat(color, opacity) { return new THREE.LineBasicMaterial({ color, transparent: true, opacity, depthWrite: false }); }
-    const storyObjs = D.stories.map(s => {
+    // the stories: one batch of stars, one line set for the stems of the better told, one for the links in view
+    function sizeOf(s) { return s._tier === 0 ? 0.36 + 0.3 * s._str : s._tier === 1 ? 0.27 + 0.2 * s._str : 0.1 + 0.1 * s._str; }
+    const cards = NHI.cards(THREE), MAX_CARDS = 26;
+    function cardHeight(s) { return (s._tier === 0 ? 1.7 : s._tier === 1 ? 1.25 : 0.9) * (0.75 + 0.25 * s._str); }
+    const stars = NHI.stars(THREE, D.stories.length); stars.near(1); scene.add(stars.points); stars.points.renderOrder = 4;
+    const storyObjs = D.stories.map((s, i) => {
       const kc = new THREE.Color(M.KIND_COLORS[s.kind]);
       const tc = s._tf == null ? UNDATED_COL.clone() : rampColor(s._tf, new THREE.Color());
-      const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: spriteTex[0], color: kc.clone(), transparent: true, depthWrite: false }));
-      sprite.renderOrder = 4; scene.add(sprite);
-      const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: kc.clone(), blending: THREE.AdditiveBlending, transparent: true, depthWrite: false }));
-      glow.renderOrder = 3; scene.add(glow);
-      const ring = new THREE.Sprite(new THREE.SpriteMaterial({ map: ringTex, color: 0xffffff, transparent: true, depthWrite: false, depthTest: false }));
-      ring.visible = false; ring.renderOrder = 10; scene.add(ring);
-      const stem = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), lineMat(kc.clone().multiplyScalar(0.8), 1));
-      scene.add(stem);
-      const span = s.years && s._alt2 > s._alt + 0.02 ? new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), lineMat(kc.clone(), 1)) : null;
-      if (span) scene.add(span);
-      const pics = cards.pictures(s), card = pics.length ? cards.card(kc) : null;
-      if (card) { scene.add(card.pic); scene.add(card.frame); card.pic.renderOrder = 6; card.frame.renderOrder = 5; }
-      const o = { s, sprite, glow, ring, stem, span, kc, tc, col: new THREE.Color(), base: {}, f: 1, target: 1, pos: new THREE.Vector3(), dir: V(s._dir),
-        card, asked: false, cardH: 0 };
+      const card = cards.pictures(s).length ? cards.card(kc) : null;
+      if (card) { scene.add(card.pic); scene.add(card.frame); }
+      const o = { s, i, kc, tc, col: new THREE.Color(), f: 1, target: 1, big: 1, bigT: 1, pos: new THREE.Vector3(), dir: V(s._dir), stem: -1, card, asked: false, cardH: 0, show: 0, showT: 0 };
       s._gobj = o;
       return o;
     });
-    function cardTop(o) { return o.pos.clone().addScaledVector(o.dir, o.cardH * 0.55 + 0.12); }
-    function styleStories() {
-      storyObjs.forEach(o => {
-        const s = o.s, L = looks[s._tier], t = s._str;
-        const soft = Math.min(1, Math.max(0, L.soft + 0.25 * (0.5 - t)));
-        o.sprite.material.map = spriteTex[Math.round(soft * (SOFT_LEVELS - 1))];
-        o.sprite.scale.setScalar(sizeOf(s));
-        o.glow.scale.setScalar(sizeOf(s) * (s._tier === 0 ? 4.5 : s._tier === 1 ? 3 : 2.2));
-        o.base = { op: Math.min(1, L.bright * (0.7 + 0.3 * t)), bright: L.bright * (0.75 + 0.25 * t),
-          glow: s._tier === 0 ? 0.35 + 0.4 * t : s._tier === 1 ? 0.1 + 0.15 * t : 0, stem: (s._tier === 0 ? 0.3 : 0.08) + 0.25 * t, span: 0.4 + 0.5 * t };
-        o.cardH = o.card ? cardHeight(s) : 0;
-      });
+    const pictured = storyObjs.filter(o => o.card).sort((a, b) => a.s._tier - b.s._tier || b.s._score - a.s._score);
+    const stemmed = storyObjs.filter(o => o.s._tier < 2 && !o.s._ring);
+    stemmed.forEach((o, i) => { o.stem = i; });
+    function lineSet(n) {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.BufferAttribute(new Float32Array(n * 6), 3).setUsage(THREE.DynamicDrawUsage));
+      g.setAttribute("color", new THREE.BufferAttribute(new Float32Array(n * 8), 4).setUsage(THREE.DynamicDrawUsage));
+      const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false }));
+      l.frustumCulled = false; scene.add(l);
+      return l;
     }
-
-    const linkObjs = M.links.map(l => {
-      const warn = l.relation === "contradicts";
-      const mat = warn ? new THREE.LineDashedMaterial({ color: WARN, dashSize: 0.3, gapSize: 0.18, transparent: true, opacity: 0.95, depthWrite: false })
-                       : new THREE.LineBasicMaterial({ color: NEUTRAL, transparent: true, opacity: 0.3, depthWrite: false });
-      const line = new THREE.Line(new THREE.BufferGeometry(), mat);
-      scene.add(line);
-      return { l, line, warn, baseOp: mat.opacity };
-    });
+    // a stem from the surface to the star, and on to the last year of a story that spans several
+    const stems = lineSet(stemmed.length * 2);
+    const LINK_STEPS = 32, LINK_MAX = 160, linkLines = lineSet(LINK_STEPS * LINK_MAX); linkLines.renderOrder = 3;
+    linkLines.geometry.setDrawRange(0, 0);
+    const selRing = new THREE.Mesh(new THREE.RingGeometry(1, 1.06, 64), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.95, depthTest: false, depthWrite: false, side: THREE.DoubleSide }));
+    selRing.visible = false; selRing.renderOrder = 10; scene.add(selRing);
+    const ringLabel = label("", "region ring", new THREE.Vector3(), "<span>No place named</span><small></small>");
+    ringLabel.element.querySelector("small").textContent = adrift.length.toLocaleString("en") + " stories, in order of time";
+    ringLabel.element.style.fontSize = "13px";
+    function cardTop(o) { return tmpC.copy(o.pos).addScaledVector(o.dir, o.cardH * 0.55 + 0.12); }
+    const tmpC = new THREE.Vector3();
+    let looksDirty = true;
+    function styleStories() { storyObjs.forEach(o => { o.cardH = o.card ? cardHeight(o.s) : 0; }); looksDirty = true; }
 
     // ================= state =================
     const state = { ts: 1, tsTarget: 1, win: [Y0, Y1], showUndated: true };
     let active = false, selected = null, focus = null;
-    function radiusOf(s, ts) { return R + LIFT * (0.55 + 0.45 * ts) + s._alt * ts; }
+    function radiusOf(s, ts) { return s._ring ? s._ring - (1 - ts) * (H - 0.6) : R + LIFT * (0.55 + 0.45 * ts) + s._alt * ts; }
     function placeAll() {
-      const ts = state.ts;
+      const ts = state.ts, sp = stems.geometry.attributes.position;
       storyObjs.forEach(o => {
-        const s = o.s, r = radiusOf(s, ts);
-        o.pos.copy(o.dir).multiplyScalar(r);
-        o.sprite.position.copy(o.pos); o.glow.position.copy(o.pos); o.ring.position.copy(o.pos);
+        const s = o.s;
+        o.pos.copy(o.dir).multiplyScalar(radiusOf(s, ts));
+        stars.set(o.i, o.pos.x, o.pos.y, o.pos.z);
         if (o.card) { o.card.pic.position.copy(cardTop(o)); o.card.frame.position.copy(o.card.pic.position).addScaledVector(o.dir, -0.01); }
-        const sp = o.stem.geometry.attributes.position;
-        sp.setXYZ(0, o.pos.x, o.pos.y, o.pos.z); sp.setXYZ(1, o.dir.x * (R + 0.01), o.dir.y * (R + 0.01), o.dir.z * (R + 0.01));
-        sp.needsUpdate = true; o.stem.geometry.computeBoundingSphere();
-        if (o.span) {
-          const pp = o.span.geometry.attributes.position, r2 = R + LIFT + s._alt2 * ts;
-          pp.setXYZ(0, o.pos.x, o.pos.y, o.pos.z); pp.setXYZ(1, o.dir.x * r2, o.dir.y * r2, o.dir.z * r2);
-          pp.needsUpdate = true; o.span.geometry.computeBoundingSphere();
+        if (o.stem >= 0) {
+          const k = o.stem * 4, d = o.dir, r0 = R + 0.01, r2 = R + LIFT + s._alt2 * ts;
+          sp.setXYZ(k, d.x * r0, d.y * r0, d.z * r0); sp.setXYZ(k + 1, o.pos.x, o.pos.y, o.pos.z);
+          sp.setXYZ(k + 2, o.pos.x, o.pos.y, o.pos.z); sp.setXYZ(k + 3, d.x * r2, d.y * r2, d.z * r2);
         }
         o.col.copy(o.kc).lerp(o.tc, 1 - ts);
       });
-      linkObjs.forEach(L => {
-        const A = M.storyById[L.l.a]._gobj, B = M.storyById[L.l.b]._gobj;
-        const ra = A.pos.length(), rb = B.pos.length(), ang = A.dir.angleTo(B.dir);
-        // arcs stay inside the shells: a lift that grows with the angle but tops out just above the present
+      sp.needsUpdate = true; looksDirty = true;
+      drawLinks();
+      shells.forEach(S => { S.m.scale.setScalar(Math.max(0.0001, ((R + LIFT + S.L.b) * ts + R * (1 - ts)) / (R + LIFT + S.L.b))); });
+    }
+    // the links of the story pointed at, or of the open one, as arcs over the globe
+    const la = new THREE.Vector3(), lb = new THREE.Vector3();
+    function drawLinks() {
+      const f0 = focus || selected, g = linkLines.geometry, lp = g.attributes.position, lc = g.attributes.color;
+      let k = 0;
+      if (f0) M.linksOf(f0).slice(0, LINK_MAX).forEach(r => {
+        const A = M.storyById[f0]._gobj, B = M.storyById[r.other]._gobj;
+        if (!M.isVisible(B.s)) return;
+        const ra = A.pos.length(), rb = B.pos.length(), ang = Math.max(1e-3, A.dir.angleTo(B.dir)), col = r.relation === "contradicts" ? WARN : LINK;
         const ceil = R + LIFT + (ALT_TOP + 0.8) * state.ts + 1.4 * (1 - state.ts);
         const bump = Math.min(0.45 + ang * R * 0.12, Math.max(0.35, ceil - Math.max(ra, rb)));
-        const pts = [], side = new THREE.Vector3().crossVectors(A.dir, new THREE.Vector3(0, 1, 0)).normalize();
-        for (let k = 0; k <= 48; k++) {
-          const u = k / 48;
-          let d;
-          if (ang > 1e-3) { const sa = Math.sin((1 - u) * ang) / Math.sin(ang), sb = Math.sin(u * ang) / Math.sin(ang); d = A.dir.clone().multiplyScalar(sa).add(B.dir.clone().multiplyScalar(sb)); }
-          else d = A.dir.clone().addScaledVector(side, Math.sin(Math.PI * u) * 0.04).normalize();
-          pts.push(d.normalize().multiplyScalar(ra + (rb - ra) * u + bump * Math.sin(Math.PI * u)));
+        const at = (u, out) => out.copy(A.dir).multiplyScalar(Math.sin((1 - u) * ang)).addScaledVector(B.dir, Math.sin(u * ang)).normalize().multiplyScalar(ra + (rb - ra) * u + bump * Math.sin(Math.PI * u));
+        for (let i = 0; i < LINK_STEPS; i++) {
+          at(i / LINK_STEPS, la); at((i + 1) / LINK_STEPS, lb);
+          lp.setXYZ(k, la.x, la.y, la.z); lp.setXYZ(k + 1, lb.x, lb.y, lb.z);
+          lc.setXYZW(k, col.r, col.g, col.b, 0.75); lc.setXYZW(k + 1, col.r, col.g, col.b, 0.75);
+          k += 2;
         }
-        L.line.geometry.dispose();
-        L.line.geometry = new THREE.BufferGeometry().setFromPoints(pts);
-        if (L.warn) L.line.computeLineDistances();
       });
-      shells.forEach(S => { S.m.scale.setScalar(Math.max(0.0001, ((R + LIFT + S.L.b) * ts + R * (1 - ts)) / (R + LIFT + S.L.b))); });
+      g.setDrawRange(0, k); lp.needsUpdate = lc.needsUpdate = true;
     }
     function inWindow(s) { if (!s.years) return state.showUndated; return s.years.to >= state.win[0] && s.years.from <= state.win[1]; }
     function layerInWindow(L) { if (L.from == null) return state.showUndated; return L.to >= state.win[0] && L.from <= state.win[1]; }
     const fullWindow = () => state.win[0] === Y0 && state.win[1] === Y1;
     function computeTargets() {
       const f0 = focus || selected;
-      const conn = f0 ? M.sharing(f0) : null;
-      const linked = f0 ? new Set(M.linksOf(f0).map(r => r.other)) : null;
+      const linked = new Set(f0 ? M.linksOf(f0).map(r => r.other) : []);
       storyObjs.forEach(o => {
-        const s = o.s;
+        const s = o.s, near = s.id === f0 || linked.has(s.id);
         let f = inWindow(s) ? 1 : 0.05;
         if (!M.isVisible(s)) f = 0;
-        if (f0 && s.id !== f0 && !conn.has(s.id) && !linked.has(s.id)) f *= 0.2;
-        o.target = f;
-        const isFocus = s.id === f0, isConn = !!f0 && (conn.has(s.id) || linked.has(s.id)), isSel = s.id === selected;
-        o.ring.visible = Boolean((isFocus || isSel || isConn) && f > 0.05);
-        o.ring.material.color.set(isFocus || isSel ? 0xffffff : HL);
-        o.ring.material.opacity = isFocus || isSel ? 0.95 : 0.7;
+        if (selected && !near && s.id !== selected) f *= 0.35;   // pointing only lifts; the rest steps back while a story is open
+        o.target = f; o.bigT = s.id === f0 ? 1.6 : near ? 1.35 : 1;
       });
+      drawLinks();
       const full = fullWindow();
       shells.forEach((S, i) => {
         const inW = layerInWindow(S.L);
@@ -454,31 +417,55 @@
     }
     function applyFades(dt) {
       const k = 1 - Math.exp(-dt * 9), ts = state.ts;
+      let moving = looksDirty; looksDirty = false;
       storyObjs.forEach(o => {
-        o.f += (o.target - o.f) * k;
-        const f = o.f, vis = f > 0.01;
-        o.sprite.visible = o.glow.visible = vis;
-        o.stem.visible = vis && ts > 0.05;
-        o.sprite.material.color.copy(o.col).multiplyScalar(o.base.bright);
-        o.sprite.material.opacity = o.base.op * f;
-        o.glow.material.color.copy(o.col);
-        o.glow.material.opacity = o.base.glow * f;
-        o.stem.material.opacity = o.base.stem * f * ts;
-        if (o.span) { o.span.visible = vis && ts > 0.3; o.span.material.opacity = o.base.span * f * ts; }
-        if (o.card) {
-          const facing = o.dir.dot(camDir);
-          if (!o.asked && vis && facing > 0.1) { o.asked = true; cards.request(o.s, got => { if (!o.card.image) cards.give(o.card, got[0]); }); }
-          cards.setCard(o.card, o.cardH, o.card.image && vis && facing > 0 ? Math.min(1, o.base.op * 0.4 + 0.6) * f : 0);
-        }
+        if (o.f === o.target && o.big === o.bigT) return;
+        o.f = Math.abs(o.target - o.f) < 0.004 ? o.target : o.f + (o.target - o.f) * k;
+        o.big = Math.abs(o.bigT - o.big) < 0.004 ? o.bigT : o.big + (o.bigT - o.big) * k; moving = true;
       });
-      const f0 = focus || selected;
-      linkObjs.forEach(L => {
-        const f = Math.min(M.storyById[L.l.a]._gobj.f, M.storyById[L.l.b]._gobj.f);
-        const lit = f0 && (L.l.a === f0 || L.l.b === f0);
-        L.line.visible = (lit && f > 0.01) || f > 0.02;
-        L.line.material.opacity = lit ? 0.95 : L.baseOp * f;
+      if (moving) {
+        const sc = stems.geometry.attributes.color;
+        storyObjs.forEach(o => {
+          const s = o.s, t = s._str;
+          stars.look(o.i, o.col, sizeOf(s) * o.big, o.f * (s._tier === 0 ? 1 : s._tier === 1 ? 0.9 : 0.45 + 0.3 * t), (s._tier === 0 ? 0.3 + 0.25 * t : s._tier === 1 ? 0.22 : 0.1) * o.big);
+          if (o.stem >= 0) {
+            const q = o.stem * 4, c = o.col, a = o.f * ts * (s._tier === 0 ? 0.22 + 0.2 * t : 0.12), b = a * 1.7;
+            sc.setXYZW(q, c.r, c.g, c.b, a * 0.3); sc.setXYZW(q + 1, c.r, c.g, c.b, a); sc.setXYZW(q + 2, c.r, c.g, c.b, b); sc.setXYZW(q + 3, c.r, c.g, c.b, b * 0.5);
+          }
+        });
+        sc.needsUpdate = true;
+      }
+      stars.flush();
+      chooseCards();
+      pictured.forEach(o => {
+        const want = o.showT * o.f; if (o.show === want && want === 0) return;
+        o.show = Math.abs(want - o.show) < 0.01 ? want : o.show + (want - o.show) * k;
+        cards.setCard(o.card, o.cardH, o.card.image ? o.show : 0);
       });
       shells.forEach(S => { S.op += (S.target - S.op) * k; S.m.material.uniforms.uOp.value = S.op * ts; S.m.visible = ts > 0.02; });
+    }
+    // which pictures the screen has room for: the strongest first, none over another, a few times a second
+    let cardTick = 0, cardRects = [];
+    function chooseCards() {
+      if (cardTick++ % 10) return;
+      const w = canvas.clientWidth, h = canvas.clientHeight, fovK = (h / 2) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)), taken = [];
+      regionLabels.forEach(o => { if (o.visible && o.element.style.opacity > 0.5) taken.push(rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5)); });
+      const names = taken.length;
+      const place = o => {
+        o.showT = 0;
+        if (taken.length - names >= MAX_CARDS || o.target < 0.3 || (o.dir.dot(camDir) < 0.15 && !o.s._ring) || occluded(o.pos)) return;
+        const p = cardTop(o), px = o.cardH * fovK / camera.position.distanceTo(p), wide = px * (o.card.image ? o.card.aspect : 1.4);
+        if (px < 24) return;
+        p.project(camera); if (p.z > 1 || Math.abs(p.x) > 1 || Math.abs(p.y) > 1) return;
+        const x = (p.x + 1) / 2 * w, y = (1 - p.y) / 2 * h, r = { x0: x - wide / 2 - 5, x1: x + wide / 2 + 5, y0: y - px / 2 - 5, y1: y + px / 2 + 5 };
+        if (taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0)) return;
+        taken.push(r); o.showT = 1;
+        if (!o.asked) { o.asked = true; cards.request(o.s, (i, entry) => { if (i === 0) cards.give(o.card, entry); }); }
+      };
+      const first = selected && M.storyById[selected]._gobj;
+      if (first && first.card) place(first);
+      pictured.forEach(o => { if (o !== first) place(o); });
+      cardRects = taken.slice(names);
     }
 
     // ================= camera =================
@@ -488,7 +475,7 @@
     function homeCam() {
       const d = V(NA.c), f = frameAt(NA.c);
       const dir = d.clone().addScaledVector(V(f.north), 0.35).normalize();
-      const fit = (R + LIFT + H + 0.6) / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2) * 0.8) * Math.max(1, 1.1 / camera.aspect);
+      const fit = (RING_IN + RING_W * 0.6) / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2) * 0.92) * Math.max(1, 1.1 / camera.aspect);
       return { pos: dir.multiplyScalar(fit), target: new THREE.Vector3() };
     }
     function flyToRegion(r) {
@@ -500,6 +487,7 @@
       const o = M.storyById[sid]._gobj;
       const dist = Math.max(o.pos.length() + 8, Math.min(camera.position.length(), o.pos.length() + 16));
       const p = o.pos.clone().normalize().multiplyScalar(dist);
+      if (o.s._ring) p.y += dist * 0.28;
       if (instant) { fly = null; controls.target.set(0, 0, 0); camera.position.copy(p); return; }
       flyCam(p, new THREE.Vector3(), 950);
     }
@@ -531,16 +519,16 @@
         if (p.z > 1 || p.z < -1) return;
         const sx = (p.x + 1) / 2 * w, sy = (1 - p.y) / 2 * h;
         const dist = camera.position.distanceTo(o.pos);
-        let reach = Math.max(8, sizeOf(o.s) * 0.5 * fovK / dist + 3);
+        let reach = Math.max(o.s._tier < 2 ? 11 : 7, sizeOf(o.s) * 0.5 * fovK / dist + 3);
         let d = Math.hypot(sx - clientX, sy - clientY);
-        if (o.card && o.card.image) {   // the card above the marker is part of the target
+        if (o.card && o.show > 0.4) {   // the card above the marker is part of the target
           const q = cardTop(o).project(camera), qx = (q.x + 1) / 2 * w, qy = (1 - q.y) / 2 * h;
           const half = o.cardH * 0.5 * fovK / dist;
           const dx = Math.max(0, Math.abs(qx - clientX) - half * o.card.aspect), dy = Math.max(0, Math.abs(qy - clientY) - half);
           const dc = Math.hypot(dx, dy);
           if (dc < d) { d = dc; reach = Math.max(reach, 8); }
         }
-        if (d <= reach) { const sc = d / reach + dist * 0.004; if (sc < bestScore) { bestScore = sc; best = o.s.id; } }
+        if (d <= reach) { const sc = d / reach + dist * 0.004 + (o.s._tier < 2 ? 0 : 0.35); if (sc < bestScore) { bestScore = sc; best = o.s.id; } }
       });
       return best;
     }
@@ -569,6 +557,8 @@
       let lo = +winA.value, hi = +winB.value;
       if (lo > hi) { const m = lo; lo = hi; hi = m; winA.value = lo; winB.value = hi; }
       state.win = [lo, hi];
+      const dual = document.getElementById("win"), at = y => ((y - Y0) / (Y1 - Y0) * 100).toFixed(2) + "%";
+      dual.style.setProperty("--a", at(lo)); dual.style.setProperty("--b", at(hi));
       document.getElementById("yr-a").textContent = lo; document.getElementById("yr-b").textContent = hi;
       document.querySelectorAll("#eras button").forEach(btn => btn.classList.toggle("on", +btn.dataset.from === lo && +btn.dataset.to === hi));
       computeTargets();
@@ -742,7 +732,7 @@
     }
     const placeSorted = placeLabels.slice().sort((a, b) => b.userData.n - a.userData.n);
     function declutter() {
-      const taken = [];
+      const taken = cardRects.slice();
       const hit = r => taken.some(t => r.x0 < t.x1 && r.x1 > t.x0 && r.y0 < t.y1 && r.y1 > t.y0);
       regionLabels.forEach(o => { if (o.visible) taken.push(rectOf(o, o.element.offsetWidth || 80, o.element.offsetHeight || 28, 0.5, 0.5)); });
       placeSorted.forEach(o => { if (!o.visible) return; const r = rectOf(o, o.userData.w, 14, 0.5, -0.4); if (hit(r)) o.visible = false; else taken.push(r); });
@@ -751,28 +741,29 @@
       const out = [], fovK = (h / 2) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
       storyObjs.forEach(o => {
         const s = o.s, sel = s.id === selected;
-        if (o.f < 0.5 || s.id === C.hoverSid()) return;
+        if ((o.f < 0.5 && !sel) || s.id === C.hoverSid()) return;
         const dist = camera.position.distanceTo(o.pos);
-        const reach = M.TIERS[s._tier].labelAt * 0.6;
+        const reach = [40, 22, 10][s._tier];
         if (!sel && dist > reach) return;
         if (occluded(o.pos)) return;
         let x, y;
-        if (o.card && o.card.pic.visible) {   // the label hangs under the card on screen, as in the corridor
+        if (o.card && o.show > 0.4 && o.card.image) {   // the label hangs under the card on screen, as in the corridor
           pv.copy(cardTop(o)).project(camera);
           if (pv.z > 1 || Math.abs(pv.x) > 0.95 || Math.abs(pv.y) > 0.92) return;
-          x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + o.cardH * 0.5 * fovK / camera.position.distanceTo(o.pos) + 14;
+          x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + o.cardH * 0.5 * fovK / camera.position.distanceTo(o.pos) + 5;
         } else {
           pv.copy(o.pos).project(camera);
           if (pv.z > 1 || Math.abs(pv.x) > 0.95 || Math.abs(pv.y) > 0.92) return;
-          x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h;
+          x = (pv.x + 1) / 2 * w; y = (1 - pv.y) / 2 * h + sizeOf(s) * 0.5 * fovK / dist + 5;
         }
+        if (y > h - 175 || y < 60) return;
         out.push({ id: s.id, x, y, rank: (sel ? 100 : 0) + (3 - s._tier) * 10 + s._str * 5 - dist * 0.02 });
       });
       return out;
     }
 
     // ================= frame =================
-    const camDir = new THREE.Vector3();
+    const camDir = new THREE.Vector3(), tiltBack = tilt.clone().invert();
     let lastTs = -1;
     function frame(dt, now) {
       if (fly) {
@@ -803,7 +794,7 @@
         E.line.material.opacity = (E.line.userData.base != null ? E.line.userData.base : 0.5) * ts;
         E.line.visible = ts > 0.05;
         const rm = (R + LIFT + (E.L.a + E.L.b) / 2), rmm = rm * Math.sqrt(Math.max(0, 1 - (rm * rm) / (dist * dist)));
-        const ang = THREE.MathUtils.degToRad(-38 + i * (78 / Math.max(1, LAYERS.length - 1)));
+        const ang = THREE.MathUtils.degToRad(4 + i * (62 / Math.max(1, LAYERS.length - 1)));
         E.lbl.position.set(Math.cos(ang) * rmm, Math.sin(ang) * rmm, rm * rm / dist);
         E.lbl.visible = ts > 0.6;
         E.lbl.center.set(narrow ? 1 : 0, 0.5);
@@ -811,14 +802,17 @@
       regionLabels.forEach(o => { const f = o.userData.dir.dot(camDir); o.visible = f > 0.12; o.element.style.opacity = Math.min(1, (f - 0.12) * 3).toFixed(2); });
       placeLabels.forEach(o => { o.visible = o.userData.dir.dot(camDir) > 0.5 && camera.position.distanceTo(o.position) < 21; });
       declutter();
-      const f0 = focus || selected;
-      storyObjs.forEach(o => { if (o.ring.visible) o.ring.scale.setScalar(Math.max(sizeOf(o.s) * 1.6, camera.position.distanceTo(o.pos) * (o.s.id === f0 ? 0.034 : 0.024))); });
+      // the ring's name rides its near side
+      pv.copy(camera.position).applyQuaternion(tiltBack); pv.y = 0; pv.normalize().applyQuaternion(tilt).multiplyScalar(RING_IN + RING_W + 1.9 - (1 - ts) * (H - 0.6));
+      ringLabel.position.copy(pv); ringLabel.visible = !selected && !rail.tween;
+      const so = selected && M.storyById[selected]._gobj; selRing.visible = !!so && !(so.show > 0.4);
+      if (selRing.visible) { selRing.position.copy(so.pos); selRing.quaternion.copy(camera.quaternion); selRing.scale.setScalar(Math.max(sizeOf(so.s) * 1.2, camera.position.distanceTo(so.pos) * 0.012)); }
       applyFades(dt);
       C.renderer.render(scene, camera);
       labelRenderer.render(scene, camera);
       C.placeLabels(labelCandidates(canvas.clientWidth, canvas.clientHeight));
     }
-    function resize(w, h) { camera.aspect = w / h; labelRenderer.setSize(w, h); applyViewOffset(); }
+    function resize(w, h) { camera.aspect = w / h; labelRenderer.setSize(w, h); applyViewOffset(); stars.resize(h, C.renderer.getPixelRatio(), camera.fov); }
 
     styleStories();
     { const c = homeCam(); camera.position.copy(c.pos); controls.target.copy(c.target); }

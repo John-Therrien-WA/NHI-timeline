@@ -17,25 +17,28 @@
 <div id="glabels" hidden></div>
 <div id="labels"></div>
 
+<div id="mapheads" hidden aria-hidden="true"></div>
+
 <div id="top" class="hud">
   <div id="title">
     <h1>NHI timeline</h1>
-    <p id="subtitle">Stories as told on the podcast American Alchemy, hosted by Jesse Michels. Stories, not facts.</p>
+    <p id="subtitle"></p>
   </div>
   <div class="seg" id="mode-seg" role="tablist" aria-label="View">
-    <button data-mode="corridor" class="on" title="Fly through time (M)">Corridor</button><button data-mode="globe" title="Regions on a globe, eras as shells (M)">Globe</button>
+    <button data-mode="corridor" class="on" title="Fly through time">Tunnel</button><button data-mode="map" title="The tunnel unrolled: time left to right, a lane per kind (O)">Map</button><button data-mode="globe" title="Regions on a globe, eras as shells (M)">Globe</button>
   </div>
-  <div id="search-wrap">
-    <input id="search" type="search" placeholder="Find a story, teller or place  ( / )" autocomplete="off" spellcheck="false" aria-label="Search stories">
-    <ul id="results" role="listbox"></ul>
-  </div>
-  <div id="buttons">
-    <button class="btn only-corridor" id="btn-start" title="Back to the entrance (R or Home)">Start</button>
-    <button class="btn only-corridor" id="btn-overview" title="See the whole corridor from the side (O)">Overview</button>
-    <button class="btn only-globe" id="b-flat" title="Collapse altitude: every story on the surface, time as colour (G)">Flatten</button>
-    <button class="btn only-globe" id="b-reset" title="Reset camera, window and flatten (R)">Reset</button>
-    <button class="btn" id="legend-toggle" title="Show or hide the legend and filters">Legend</button>
-    <button class="btn" id="btn-about" title="What this page is, how to read it, how to leave a note">About</button>
+  <div id="topright">
+    <div id="search-wrap">
+      <input id="search" type="search" placeholder="Find a story, person or place" autocomplete="off" spellcheck="false" aria-label="Search stories">
+      <kbd id="search-key">/</kbd>
+      <ul id="results" role="listbox"></ul>
+    </div>
+    <div id="buttons">
+      <button class="btn only-globe" id="b-flat" title="Collapse altitude: every story on the surface, time as colour (G)">Flatten</button>
+      <button class="btn" id="legend-toggle" title="How to read the page, and what to show">Filters</button>
+          <button class="btn" id="keys-show" title="Show the keys (K)">Keys</button>
+      <button class="btn" id="btn-about" title="What this page is, how to read it, how to leave a note">About</button>
+    </div>
   </div>
 </div>
 
@@ -47,12 +50,12 @@
       <tr><td><kbd>A</kbd> <kbd>D</kbd></td><td>strafe left, right</td></tr>
       <tr><td><kbd>Q</kbd> <kbd>E</kbd></td><td>rise, sink</td></tr>
       <tr><td><kbd>&larr;</kbd> <kbd>&rarr;</kbd> <kbd>&uarr;</kbd> <kbd>&darr;</kbd></td><td>turn, look up and down</td></tr>
-      <tr><td><kbd>Shift</kbd></td><td>double speed</td></tr>
+      <tr><td><kbd>Shift</kbd></td><td>faster</td></tr>
       <tr><td><kbd>Space</kbd></td><td>glide, or pause a flight</td></tr>
       <tr><td><kbd>R</kbd> <kbd>Home</kbd></td><td>back to the start</td></tr>
-      <tr><td><kbd>O</kbd> <kbd>C</kbd></td><td>overview; angle by kind or region</td></tr>
+      <tr><td><kbd>O</kbd> <kbd>C</kbd></td><td>map; sort by kind or region</td></tr>
       <tr><td><kbd>PgUp</kbd> <kbd>PgDn</kbd></td><td>previous, next era</td></tr>
-      <tr><td>scroll, drag</td><td>move along time; look</td></tr>
+      <tr><td>scroll, drag</td><td>move along time; look (map: zoom; move)</td></tr>
     </table>
     <table class="only-globe">
       <tr><td><kbd>&larr;</kbd> <kbd>&rarr;</kbd> <kbd>&uarr;</kbd> <kbd>&darr;</kbd></td><td>orbit</td></tr>
@@ -68,21 +71,20 @@
       <tr><td><kbd>[</kbd> <kbd>]</kbd> <kbd>,</kbd> <kbd>.</kbd></td><td>step back, forward (hold)</td></tr>
       <tr><td><kbd>Esc</kbd></td><td>back to free flight; close</td></tr>
       <tr><td colspan="2" class="kh">Page</td></tr>
-      <tr><td><kbd>M</kbd></td><td>corridor or globe</td></tr>
+      <tr><td><kbd>M</kbd></td><td>tunnel or globe</td></tr>
       <tr><td><kbd>/</kbd> <kbd>K</kbd></td><td>search; these keys</td></tr>
       <tr><td>click</td><td>open a story</td></tr>
     </table>
     <table class="only-touch">
       <tr><td>tap</td><td>open a story</td></tr>
-      <tr><td>drag</td><td>look around (corridor); orbit (globe)</td></tr>
-      <tr><td>two fingers</td><td>drag up, down to move along time (corridor); pinch to zoom (globe)</td></tr>
-      <tr><td>&#9650; &#9660;</td><td>hold to fly forward, back (corridor); zoom in, out (globe)</td></tr>
+      <tr><td>drag</td><td>look around (tunnel); orbit (globe)</td></tr>
+      <tr><td>two fingers</td><td>drag up, down to move along time (tunnel); pinch to zoom (globe)</td></tr>
+      <tr><td>&#9650; &#9660;</td><td>hold to fly forward, back (tunnel); zoom in, out (globe)</td></tr>
       <tr><td>Glide</td><td>fly on by itself; tap again to pause</td></tr>
       <tr><td>Rail</td><td>snap to the nearest story and ride a rail; the bar below steps and switches rails</td></tr>
-      <tr><td>Overview</td><td>the whole corridor from the side; tap a story there</td></tr>
+      <tr><td>Map</td><td>all of time on one sheet; tap a story there</td></tr>
     </table>
   </div>
-  <button class="btn" id="keys-show" title="Show the keys (K)">Keys</button>
 </div>
 
 <div id="legend-wrap" class="hud">
@@ -97,11 +99,11 @@
       <ul id="tiers" class="filters"></ul>
     </section>
     <section class="only-corridor">
-      <div class="hd"><h2>Angle</h2>
+      <div class="hd"><h2>Sorted by</h2>
         <div class="seg small" id="angle-seg"><button data-m="kind" class="on" title="Angle is the kind of story (C)">Kind</button><button data-m="region" title="Angle is the region (C)">Region</button></div>
       </div>
       <div class="row"><svg id="compass" width="84" height="84" viewBox="-42 -42 84 84" aria-hidden="true"></svg><p class="note" id="compass-note"></p></div>
-      <p class="note">Rings, centre out: well attested, told by several, told once. Inside a ring, nearer the centre is a higher score.</p>
+      <p class="note">In the tunnel, the better told a story is, the nearer the centre it flies. The field of small stars is the stories told once.</p>
     </section>
     <section class="only-globe">
       <p class="note">Each patch is a region, sized by how many stories it holds, not by its geography. Height above a patch is time: the shells are eras, thicker where more stories fall.</p>
@@ -123,16 +125,22 @@
 </div>
 
 <div id="bottom" class="hud">
-  <div class="only-corridor">
-    <div id="readout"><span id="year">Entrance</span><span id="era-name"></span><span id="status"></span></div>
-    <canvas id="minimap" aria-label="Map of the whole corridor; click to jump"></canvas>
+  <div id="barrow">
+    <div id="readout" class="only-corridor"><span id="year">Entrance</span><span id="era-name"></span><span id="status"></span></div>
+    <div id="chips" role="group" aria-label="Kinds of story: click to hide or show"></div>
+    <div id="stepper" role="group" aria-label="Step through the stories told by two or more people">
+      <button class="btn round only-corridor" id="btn-start" title="Back to the beginning (R)" aria-label="Back to the beginning">&#8676;</button>
+      <button class="btn round only-globe" id="b-reset" title="Reset camera, window and flatten (R)" aria-label="Reset the globe">&#8634;</button>
+      <button class="btn" id="step-prev" title="The story before ( [ )">&#8249; Previous</button>
+      <button class="btn" id="step-next" title="The next story ( ] )">Next story &#8250;</button>
+    </div>
   </div>
+  <canvas id="minimap" class="only-corridor" aria-label="All of time at a glance; click to go there"></canvas>
   <div class="only-globe" id="timebar">
     <span class="lbl">Time window</span>
     <div class="range">
       <span class="yr" id="yr-a"></span>
-      <input id="win-a" type="range" aria-label="Window start year">
-      <input id="win-b" type="range" aria-label="Window end year">
+      <span class="dual" id="win"><input id="win-a" type="range" aria-label="Window start year"><input id="win-b" type="range" aria-label="Window end year"></span>
       <span class="yr" id="yr-b"></span>
     </div>
     <div id="eras"></div>
@@ -155,7 +163,7 @@
 <div id="railhud" aria-live="polite">
   <div class="rh-top"><span class="rh-name"></span><span class="rh-pos"></span></div>
   <div class="rh-peek"><button class="rh-prev" data-ctl="rail-prev" title="Previous on the rail ( [ or , )"></button><button class="rh-next" data-ctl="rail-next" title="Next on the rail ( ] or . )"></button></div>
-  <div class="rh-rails"><span class="rh-stepkey"><kbd>[</kbd> <kbd>]</kbd> step</span><b data-r="time"><kbd>1</kbd> Time</b><b data-r="kind"><kbd>2</kbd> Kind</b><b data-r="strength"><kbd>3</kbd> Strength</b><b data-r="links"><kbd>4</kbd> Links</b><b class="rh-free" title="Leave the rail (Esc)"><kbd>Esc</kbd> free flight</b></div>
+  <div class="rh-rails"><span class="rh-stepkey"><kbd>[</kbd> <kbd>]</kbd> step</span><b data-r="time"><kbd>1</kbd> Time</b><b data-r="kind"><kbd>2</kbd> Kind</b><b data-r="strength"><kbd>3</kbd> Strength</b><b data-r="links"><kbd>4</kbd> Links</b><label class="rh-every"><input type="checkbox" id="rail-every"> also told once</label><b class="rh-free" title="Leave the rail (Esc)"><kbd>Esc</kbd> free flight</b></div>
   <div class="rh-note"></div>
 </div>
 
@@ -163,6 +171,15 @@
   <button class="btn" id="panel-close" title="Close (Esc)">Close</button>
   <div id="panel-body"></div>
 </aside>
+
+<div id="welcome" hidden>
+  <div id="welcome-card" role="dialog" aria-labelledby="welcome-h">
+    <h2 id="welcome-h">What people say about non‑human intelligence, in the order it is said to have happened</h2>
+    <p id="welcome-p"></p>
+    <p class="dimline">Stories as told, not facts. The brighter and nearer the centre, the more people tell it independently.</p>
+    <div class="wrow"><button class="btn primary" id="welcome-fly">Fly in</button><button class="btn" id="welcome-map">See it all on a map</button><button class="btn quiet" id="welcome-about">About this page</button></div>
+  </div>
+</div>
 
 <div id="about" hidden>
   <div id="about-card" role="dialog" aria-modal="true" aria-labelledby="about-h" tabindex="-1">
@@ -177,13 +194,13 @@
       <p>Each story is sized by how well it is attested, in three tiers:</p>
       <ul id="about-tiers"></ul>
       <p>The <b>score</b> is counted from the tellings: how many independent tellers, of what kind, with what documents. It is never judged by taste. A score of 1.0 means as well attested as the typical story here.</p>
-      <p>The <b>institutional trust</b> slider in the Legend sets how much weight an official record gets. Move it and the sizes change.</p>
-      <p><b>Lines</b> join stories about the same event, a variant of one, or one that corroborates or <span class="warn">contradicts</span> (red) another, or two that share a document. Pictures are of objects and places; a person's photograph appears only beside that person's own words.</p>
+      <p>The <b>institutional trust</b> slider under Filters sets how much weight an official record gets. Move it and the sizes change.</p>
+      <p><b>Lines</b> appear for the story you point at or open. They join stories about the same event, a variant of one, or one that corroborates or <span class="warn">contradicts</span> (red) another, or two that share a document. Pictures are of objects and places; a person's photograph appears only beside that person's own words.</p>
     </section>
     <section>
       <h3>How to move</h3>
-      <p class="no-touch"><b>Corridor:</b> fly through time with W and S; click a story to open it. <b>Globe:</b> press M to switch; regions are patches, eras are shells above them. The Keys panel has the rest, and / searches for a story, teller or place.</p>
-      <p class="only-touch"><b>Corridor:</b> drag to look around, two fingers up and down to move along time, or hold the arrows on the pad; tap a story to open it. <b>Globe:</b> switch at the top; regions are patches, eras are shells, drag to turn it and pinch to zoom. How to move has the rest, and the search box finds a story, teller or place.</p>
+      <p class="no-touch"><b>Tunnel:</b> scroll, or hold W and S, to fly through time; click a story to open it. <b>Map:</b> the same stories on one sheet, time left to right; drag and scroll. <b>Globe:</b> regions are patches, eras are shells above them, and the ring holds the stories that name no place. Previous and Next step through the stories told by two or more people. The Keys panel has the rest, and / searches for a story, teller or place.</p>
+      <p class="only-touch"><b>Tunnel:</b> drag to look around, two fingers up and down to move along time, or hold the arrows on the pad; tap a story to open it. <b>Globe:</b> switch at the top; regions are patches, eras are shells, drag to turn it and pinch to zoom. Help has the rest, and the search box finds a story, teller or place.</p>
     </section>
     <section>
       <h3>How to leave a note</h3>
@@ -213,6 +230,7 @@
 <script src="js/about.js"></script>
 <script src="js/panel.js"></script>
 <script src="js/cards.js"></script>
+<script src="js/stars.js"></script>
 <script src="js/corridor.js"></script>
 <script src="js/globe.js"></script>
 <script src="js/desktop.js"></script>

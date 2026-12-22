@@ -51,6 +51,23 @@
       return a;
     }
 
+    // the evidence in a sentence, counted from the profile
+    function evidenceLine(p) {
+      const n = p.independent_tellers, bits = [];
+      if (p.firsthand) bits.push(p.firsthand + " first-hand");
+      const off = p.official_records + p.official_conclusions; if (off) bits.push(off + " official");
+      const docs = p.documents + p.credited_documents;
+      return "Told by " + (n === 1 ? "one person" : n + " people independently") + (bits.length ? ", " + bits.join(" and ") : "") + (docs ? ", with " + docs + (docs === 1 ? " document" : " documents") : "") + (p.contradicted ? ". Another story contradicts it" : "") + ".";
+    }
+    // the first few, and a button for the rest
+    function firstFew(items, few, build, what) {
+      items.slice(0, few).forEach(x => body.appendChild(build(x)));
+      if (items.length <= few) return;
+      const more = el("button", { class: "btn small more", type: "button", "data-ctl": "more-" + what }, "Show all " + items.length);
+      more.addEventListener("click", () => { items.slice(few).forEach(x => body.insertBefore(build(x), more)); more.remove(); });
+      body.appendChild(more);
+    }
+
     function relRow(sid, note, warn) {
       const o = M.storyById[sid];
       const b = el("button", { class: "rel", type: "button", "data-story": sid });
@@ -155,6 +172,7 @@
       return wrap;
     }
 
+    let evOpen = false;
     function render(sid) {
       const s = M.storyById[sid];
       const keepScroll = body.dataset.sid === sid ? document.getElementById("panel").scrollTop : 0;
@@ -166,19 +184,18 @@
       if (s.notes_open) tag.appendChild(el("span", { class: "notebadge", title: "notes viewers left that are not yet read into the data" }, s.notes_open + (s.notes_open === 1 ? " open note" : " open notes")));
       body.appendChild(tag);
       body.appendChild(el("h2", null, s.title));
-      if (s.plain) body.appendChild(el("p", { class: "plain" }, s.plain));
-      if ((s.images || []).length) body.appendChild(imageStrip(s));
-      const dl = el("dl");
       const era = s.era ? M.eraById[s.era].era : null;
-      [["Years", M.yearsText(s.years)], ["Era", era ? era.name + " (" + era.from + " to " + era.to + ")" : "no era"], ["Place", M.placeText(s)], ["Region", M.regionOf(s)]]
-        .forEach(([k, v]) => { dl.appendChild(el("dt", null, k)); dl.appendChild(el("dd", null, v)); });
-      body.appendChild(dl);
-
-      body.appendChild(el("h3", null, "Evidence"));
-      body.appendChild(evidence(s));
+      body.appendChild(el("p", { class: "meta", title: era ? era.name + " (" + era.from + " to " + era.to + ")" : "no era" }, M.yearsText(s.years) + " · " + M.placeText(s)));
+      if ((s.images || []).length) body.appendChild(imageStrip(s));
+      if (s.plain) body.appendChild(el("p", { class: "plain" }, s.plain));
+      body.appendChild(el("p", { class: "evline" }, evidenceLine(s.profile)));
+      const fold = el("details", { class: "evfold" });
+      fold.open = evOpen; fold.addEventListener("toggle", () => { evOpen = fold.open; });
+      fold.appendChild(el("summary", { "data-ctl": "evidence-fold" }, "How it is scored: " + s._score.toFixed(1) + " times the typical story"));
+      fold.appendChild(evidence(s)); body.appendChild(fold);
 
       body.appendChild(el("h3", null, "Tellings (" + s.tellings.length + ")"));
-      s.tellings.forEach(t => body.appendChild(telling(s, t)));
+      firstFew(s.tellings, 4, t => telling(s, t), "tellings");
       const by = s.shared_teller_by || {}, ids = Object.keys(by);
       if (ids.length > 1) {
         const p = el("p", { class: "group-h" }, "Also told by these tellers: " + ids.map(id => M.personName(id) + " " + by[id] + (by[id] === 1 ? " story" : " stories")).join(", ") + ".");
@@ -212,7 +229,7 @@
       const rel = M.linksOf(sid);
       body.appendChild(el("h3", null, "Linked stories (" + rel.length + ")"));
       if (!rel.length) body.appendChild(el("div", { class: "empty" }, "No same-event, variant, corroborating, contradicting or shared-document link yet."));
-      rel.forEach(l => body.appendChild(relRow(l.other, l.relation.replace(/-/g, " "), l.relation === "contradicts")));
+      firstFew(rel, 8, l => relRow(l.other, l.relation.replace(/-/g, " "), l.relation === "contradicts"), "links");
 
       if (Array.isArray(s.discussion) && s.discussion.length) {
         body.appendChild(el("h3", null, "Back and forth (" + s.discussion.length + ")"));

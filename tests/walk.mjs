@@ -19,22 +19,31 @@ if (!out) throw new Error("walk.mjs: name the output folder");
 const { launchChrome } = await import(pathToFileURL(resolve(dir, "chrome.mjs")).href);
 
 const DESK = { width: 1440, height: 900 }, PHONE = { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
+const FIND = q => [["click", "#search"], ["type", q], ["wait", 300], ["key", "Enter"]];
 const STOPS = {
-  first:     { hash: "", steps: [] },
+  welcome:   { hash: "", steps: [] },
   entrance:  { hash: "nohint", steps: [] },
-  flight:    { hash: "nohint", steps: [["hold", "KeyW", 4000]], measure: true },
+  flight:    { hash: "nohint", steps: [["hold", "KeyW", 4000]], measure: "hold" },
   roswell:   { hash: "nohint&year=1947", steps: [["wait", 1500]], measure: true },
   modern:    { hash: "nohint&year=2017", steps: [["wait", 1500]], measure: true },
-  overview:  { hash: "nohint&overview", steps: [["wait", 1000]], measure: true },
+  map:       { hash: "nohint&mode=map", steps: [["wait", 1000]], measure: true },
+  unroll:    { hash: "nohint&year=1964", steps: [["key", "KeyO"], ["wait", 550]] },
+  mapzoom:   { hash: "nohint&mode=map", steps: [["hover", 620, 380], ["wheel", -900], ["wait", 2500]], measure: true },
+  mapstory:  { hash: "nohint&mode=map", steps: [...FIND("roswell"), ["wait", 3500]] },
+  region:    { hash: "nohint&year=1964", steps: [["key", "KeyC"], ["wait", 1800]] },
   hover:     { hash: "nohint&year=1964", steps: [["wait", 1500], ["hover", 720, 450]] },
   search:    { hash: "nohint", steps: [["click", "#search"], ["type", "roswell"], ["wait", 500]] },
-  story:     { hash: "nohint", steps: [["click", "#search"], ["type", "roswell"], ["wait", 300], ["key", "Enter"], ["wait", 4000]] },
-  rail:      { hash: "nohint&year=1947", steps: [["key", "Tab"], ["wait", 1500], ["key", "BracketRight"], ["wait", 1500]] },
+  story:     { hash: "nohint", steps: [...FIND("roswell"), ["wait", 4000]], measure: true },
+  rail:      { hash: "nohint&year=1947", steps: [["click", "#step-next"], ["wait", 1500], ["click", "#step-next"], ["wait", 2000]] },
+  filters:   { hash: "nohint&year=1964", steps: [["click", "#legend-toggle"], ["wait", 600]] },
+  trust:     { hash: "nohint&year=1964&trust=0.6", steps: [["wait", 800]] },
   globe:     { hash: "nohint&mode=globe", steps: [["wait", 2000]], measure: true },
   globeflat: { hash: "nohint&mode=globe", steps: [["wait", 1000], ["key", "KeyG"], ["wait", 2500]] },
+  globestory: { hash: "nohint&mode=globe", steps: [...FIND("roswell"), ["wait", 3000]], measure: true },
   about:     { hash: "about", steps: [] },
   phone:     { hash: "nohint", view: PHONE, steps: [["wait", 500]] },
-  phonestory: { hash: "nohint", view: PHONE, steps: [["click", "#search"], ["type", "roswell"], ["wait", 300], ["key", "Enter"], ["wait", 4000]] },
+  phonemap:  { hash: "nohint&mode=map", view: PHONE, steps: [["wait", 1000]] },
+  phonestory: { hash: "nohint", view: PHONE, steps: [...FIND("roswell"), ["wait", 4000]] },
 };
 
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png" };
@@ -54,15 +63,19 @@ for (const n of names) if (!STOPS[n]) throw new Error("walk.mjs: no stop " + n +
 await mkdir(out, { recursive: true });
 const report = {};
 let bad = 0;
-const browser = await launchChrome({ prefix: "nhi-walk-", args: ["--hide-scrollbars", "--enable-gpu", "--use-angle=metal", "--ignore-gpu-blocklist"] });
+const t0 = Date.now();
+const browser = await launchChrome({ prefix: "nhi-walk-", args: ["--hide-scrollbars", "--disable-background-timer-throttling", "--disable-renderer-backgrounding", "--disable-backgrounding-occluded-windows", "--enable-gpu", "--use-angle=metal", "--ignore-gpu-blocklist"] });
+console.log("Chrome up in " + (Date.now() - t0) + " ms");
 try {
-  for (const name of names) {
+  const visit = async name => {
     const S = STOPS[name], page = await browser.newPage(), errors = [];
     page.on("pageerror", e => errors.push(String(e.message || e)));
     await page.setViewport({ deviceScaleFactor: 1, ...(S.view || DESK) });
     // counts the draw calls of a frame, at the WebGL call itself
     await page.evaluateOnNewDocument(() => {
-      window.__draws = 0;
+      window.__draws = 0; window.__work = [];
+      const raf = window.requestAnimationFrame.bind(window);
+      window.requestAnimationFrame = f => raf(t => { const a = performance.now(); f(t); window.__work.push(performance.now() - a); if (window.__work.length > 4000) window.__work.splice(0, 2000); });
       for (const k of ["drawElements", "drawArrays", "drawElementsInstanced", "drawArraysInstanced"]) {
         const f = WebGL2RenderingContext.prototype[k];
         WebGL2RenderingContext.prototype[k] = function (...a) { window.__draws++; return f.apply(this, a); };
@@ -72,27 +85,29 @@ try {
     await page.goto(base + (S.hash ? "#" + S.hash : ""), { waitUntil: "load" });
     await page.waitForFunction(() => document.getElementById("loading").hidden, { timeout: 60000 });
     const row = report[name] = { loadMs: Date.now() - t0 };
-    await wait(2500);
+    await wait(1500);
     const run = async () => {
       for (const [op, a, b] of S.steps) {
         if (op === "wait") await wait(a);
         else if (op === "click") await page.click(a);
         else if (op === "key") await page.keyboard.press(a);
-        else if (op === "hold") { await page.keyboard.down(a); await wait(b); await page.screenshot({ path: join(out, name + ".png") }); await page.keyboard.up(a); }
+        else if (op === "hold") { await page.keyboard.down(a); await wait(b); if (S.measure === "hold") Object.assign(row, await measure()); await page.screenshot({ path: join(out, name + ".png") }); await page.keyboard.up(a); }
         else if (op === "type") await page.keyboard.type(a, { delay: 30 });
         else if (op === "hover") await page.mouse.move(a, b);
         else if (op === "wheel") await page.mouse.wheel({ deltaY: a });
         else throw new Error("walk.mjs: unknown step " + op);
       }
     };
-    await run();
-    if (S.measure) Object.assign(row, await page.evaluate(() => new Promise(done => {
-      const gaps = []; let last = performance.now(), d0 = window.__draws, n = 0;
-      (function f(t) { gaps.push(t - last); last = t; if (++n < 90) requestAnimationFrame(f); else {
+    const measure = () => page.evaluate(() => new Promise(done => {
+      const gaps = []; window.__work = []; let last = performance.now(), d0 = window.__draws, n = 0;
+      (function f(t) { gaps.push(t - last); last = t; if (++n < 60) requestAnimationFrame(f); else {
         gaps.shift(); gaps.sort((a, b) => a - b);
         const at = q => +gaps[Math.floor(q * (gaps.length - 1))].toFixed(1);
-        done({ frameMs: at(0.5), frameMs95: at(0.95), drawsPerFrame: Math.round((window.__draws - d0) / n) }); } })(last);
-    })));
+        const w = window.__work.filter(x => x > 0.05).sort((a, b) => a - b);
+        done({ workMs95: w.length ? +w[Math.floor(0.95 * (w.length - 1))].toFixed(1) : 0, frameMs: at(0.5), frameMs95: at(0.95), drawsPerFrame: Math.round((window.__draws - d0) / n) }); } })(last);
+    }));
+    await run();
+    if (S.measure === true) Object.assign(row, await measure());
     if (!S.steps.some(s => s[0] === "hold")) await page.screenshot({ path: join(out, name + ".png") });
     const f = await page.evaluate(() => getComputedStyle(document.getElementById("fatal")).display !== "none" ? document.getElementById("fatal-msg").textContent : null);
     if (f) errors.push(f);
@@ -100,7 +115,11 @@ try {
     row.gpu = await page.evaluate(() => { const g = document.createElement("canvas").getContext("webgl2"); const x = g && g.getExtension("WEBGL_debug_renderer_info"); return x ? g.getParameter(x.UNMASKED_RENDERER_WEBGL) : null; });
     await page.close();
     console.log(name, JSON.stringify(row));
-  }
-} finally { await browser.close(); server.close(); }
+  };
+  // the timed stops one by one, so nothing else shares the machine; then the rest, three at a time
+  for (const n of names.filter(n => STOPS[n].measure)) await visit(n);
+  const rest = names.filter(n => !STOPS[n].measure);
+  await Promise.all([0, 1, 2].map(async () => { while (rest.length) await visit(rest.shift()); }));
+} finally { const t = Date.now(); await browser.close(); console.log("Chrome closed in " + (Date.now() - t) + " ms"); server.close(); server.closeAllConnections(); }
 await writeFile(join(out, "walk.json"), JSON.stringify(report, null, 2) + "\n");
-process.exitCode = bad;
+process.exit(bad);

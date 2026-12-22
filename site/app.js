@@ -1,6 +1,6 @@
 /* NHI timeline, the 3D page. The controller: it loads the data, builds the model, owns the selection,
    the story panel, the rails, the filters, the institutional-trust knob, search, the keys and the hash,
-   and hands the drawing to one of two views, the corridor (default) and the globe.
+   and hands the drawing to one of two views, the corridor (the tunnel, and its map) and the globe.
    A classic script so the page also runs from disk; three.js comes in by dynamic import from the CDN. */
 (function () {
   "use strict";
@@ -115,10 +115,10 @@
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
     renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
 
-    let selected = null, hoverSid = null, previewSid = null, rail = null, view = null, globe = null, desk = null;
+    let selected = null, hoverSid = null, previewSid = null, rail = null, view = null, globe = null, desk = null, hello = null;
     const C = {
       THREE, D, M, canvas, renderer, el, damp, ease,
-      select, preview, hover, hoverSid: () => hoverSid, leaveRail, onRail: () => !!rail, usedOnce, placeLabels,
+      select, preview, hover, hoverSid: () => hoverSid, leaveRail, onRail: () => !!rail, usedOnce, placeLabels, onSub,
       touch: matchMedia("(pointer: coarse)").matches || hash.has("touch"),   // #touch forces the touch layer on a computer
     };
     const panel = NHI.panel(C);
@@ -126,19 +126,21 @@
     function getGlobe() { if (!globe) globe = NHI.globe(C, addons); return globe; }
 
     // ---------- labels and hover ----------
-    const labelsEl = $("labels"), labelPool = [];
-    for (let i = 0; i < 12; i++) { const l = el("div", { class: "label" }); l.style.display = "none"; labelsEl.appendChild(l); labelPool.push(l); }
+    const labelsEl = $("labels"), labelPool = [], CAP_W = 180, CAP_H = 42;   // the room a two-line caption keeps to itself
+    for (let i = 0; i < 12; i++) { const l = el("div", { class: "cap" }); l.style.display = "none"; labelsEl.appendChild(l); labelPool.push(l); }
     function placeLabels(cands) {
       cands.sort((a, b) => b.rank - a.rank);
       const placed = [];
       let k = 0;
       for (const c of cands) {
         if (k >= labelPool.length) break;
-        if (placed.some(p => Math.abs(p.x - c.x) < 170 && Math.abs(p.y - c.y) < 22)) continue;
+        if (placed.some(p => Math.abs(p.x - c.x) < CAP_W && Math.abs(p.y - c.y) < CAP_H)) continue;
         placed.push(c);
         const s = M.storyById[c.id], l = labelPool[k++];
-        l.className = "label t" + s._tier + (c.id === selected ? " sel" : "");
-        l.textContent = s.title; l.style.left = c.x + "px"; l.style.top = c.y + "px"; l.style.display = "block";
+        const cls = "cap t" + s._tier + (c.id === selected ? " sel" : "");
+        if (l.className !== cls) l.className = cls;
+        if (l.dataset.sid !== c.id) { l.dataset.sid = c.id; l.textContent = s.title; }
+        l.style.transform = "translate(" + c.x.toFixed(1) + "px," + c.y.toFixed(1) + "px) translateX(-50%)"; l.style.opacity = c.a == null ? 1 : c.a.toFixed(2); l.style.display = "-webkit-box";
       }
       for (; k < labelPool.length; k++) labelPool[k].style.display = "none";
     }
@@ -146,11 +148,10 @@
     function hover(sid, cx, cy) {
       if (sid !== hoverSid) { hoverSid = sid; canvas.classList.toggle("pointing", !!sid); view.setEmphasis(previewSid || hoverSid); }
       if (!sid) { hoverEl.style.display = "none"; return; }
-      const s = M.storyById[sid], shared = M.sharing(sid).size;
+      const s = M.storyById[sid];
       hoverEl.innerHTML = "";
       hoverEl.appendChild(el("b", null, s.title));
-      hoverEl.appendChild(el("span", null, M.KIND_NAMES[s.kind] + " · " + M.yearsText(s.years) + " · " + M.TIERS[s._tier].name + ", score " + s._score.toFixed(2) +
-        " · " + (shared ? "shares a voice or source with " + shared + (shared === 1 ? " story" : " stories") : "shares no voice or source")));
+      hoverEl.appendChild(el("span", null, M.KIND_NAMES[s.kind] + " · " + M.yearsText(s.years) + " · " + M.TIERS[s._tier].name + (M.linksOf(sid).length ? " · linked to " + M.linksOf(sid).length + (M.linksOf(sid).length === 1 ? " story" : " stories") : "")));
       hoverEl.style.display = "block";
       hoverEl.style.left = Math.min(cx, window.innerWidth - 180) + "px"; hoverEl.style.top = (cy - 8) + "px";
     }
@@ -160,7 +161,7 @@
     function writeHash() {
       const h = new URLSearchParams();
       if (selected) h.set("story", selected);
-      if (view.name === "globe") h.set("mode", "globe");
+      if (view.name === "globe") h.set("mode", "globe"); else if (view.sub() === "map") h.set("mode", "map");
       if (rail) h.set("rail", rail.type);
       if (Math.abs(M.trust.value - M.trust.def) > 1e-9) h.set("trust", M.trust.value.toFixed(2));
       try { history.replaceState(null, "", h.toString() ? "#" + h.toString().replace(/=(&|$)/g, "$1") : location.pathname + location.search); } catch (e) { /* some browsers refuse on file: */ }
@@ -194,7 +195,7 @@
       opts = opts || {};
       if (!sid) { closePanel(); return; }
       selected = sid;
-      usedOnce();
+      usedOnce(); if (hello) hello.close();
       revealStory(sid);
       panel.render(sid);
       document.body.classList.add("panel-open");
@@ -218,7 +219,7 @@
       const s = M.storyById[sid];
       if (M.isVisible(s)) return;
       M.hidden.kind.delete(s.kind); M.hidden.region.delete(M.regionOf(s)); M.hidden.tier.delete(s._tierId);
-      buildFilters(); view.applyVisibility();
+      buildFilters(); markChips(); view.applyVisibility();
     }
     function filterRow(ul, set, key, label, count, mark) {
       const li = el("li", { title: "Click to hide or show " + label, "data-ctl": ul.id + "-" + String(key).toLowerCase().replace(/[^a-z0-9]+/g, "-") });
@@ -228,7 +229,7 @@
       if (set.has(key)) li.classList.add("off");
       li.addEventListener("click", () => {
         if (set.has(key)) set.delete(key); else set.add(key);
-        li.classList.toggle("off", set.has(key));
+        li.classList.toggle("off", set.has(key)); markChips();
         view.applyVisibility();
         if (rail) renderRailHud();
       });
@@ -248,9 +249,25 @@
       const rl = $("regions"); rl.innerHTML = "";
       M.regionKeys.forEach(r => filterRow(rl, M.hidden.region, r, r, M.regionCounts.get(r), el("span", { class: "sw reg" })));
     }
-    buildFilters();
-    $("legend-toggle").addEventListener("click", () => { document.body.classList.toggle("legend-hidden"); $("legend-toggle").classList.toggle("on", !document.body.classList.contains("legend-hidden")); });
-    if (window.innerWidth < 760) document.body.classList.add("legend-hidden");
+    // the kinds as a row of chips in the bar at the foot: the colour key, and a filter by one click
+    const chips = $("chips");
+    const markChips = () => [...chips.children].forEach(c => { const off = M.hidden.kind.has(c.dataset.kind); c.classList.toggle("off", off); c.setAttribute("aria-pressed", String(!off)); });
+    M.KINDS.filter(k => M.kindCounts[k]).forEach(k => {
+      const b = el("button", { class: "chip", type: "button", "data-kind": k, "data-ctl": "chip-" + k, title: M.kindCounts[k].toLocaleString("en") + " stories. Click to hide or show; double-click to show only these." }), sw = el("i");
+      sw.style.background = M.KIND_COLORS[k]; b.appendChild(sw); b.appendChild(document.createTextNode(M.KIND_NAMES[k]));
+      const after = () => { buildFilters(); markChips(); view.applyVisibility(); if (rail) renderRailHud(); };
+      b.addEventListener("click", () => { if (!M.hidden.kind.delete(k)) M.hidden.kind.add(k); after(); });
+      b.addEventListener("dblclick", () => {
+        const only = M.KINDS.every(x => x === k || M.hidden.kind.has(x) || !M.kindCounts[x]);
+        M.hidden.kind.clear(); if (!only) M.KINDS.forEach(x => { if (x !== k) M.hidden.kind.add(x); }); after();
+      });
+      chips.appendChild(b);
+    });
+    buildFilters(); markChips();
+    $("legend-toggle").addEventListener("click", () => { const h = document.body.classList.toggle("legend-hidden"); try { localStorage.setItem("nhi-legend", h ? "0" : "1"); } catch (e) { /* no storage: folded next time */ } $("legend-toggle").classList.toggle("on", !document.body.classList.contains("legend-hidden")); });
+    let legendWanted = false;
+    try { legendWanted = localStorage.getItem("nhi-legend") === "1"; } catch (e) { legendWanted = false; }
+    document.body.classList.toggle("legend-hidden", !legendWanted || window.innerWidth < 760);
     $("legend-toggle").classList.toggle("on", !document.body.classList.contains("legend-hidden"));
 
     // ---------- the institutional-trust knob ----------
@@ -280,8 +297,10 @@
         .forEach(x => { if (!rel.has(x.other)) rel.set(x.other, x.relation); });
       return { list: [...rel.keys()], rel };
     }
+    let everyStory = false;
+    $("rail-every").addEventListener("change", e => { everyStory = e.target.checked; if (rail) renderRailHud(); });
     function railList() {
-      const s = M.storyById[rail.sid], keep = x => M.isVisible(x) || x.id === rail.sid;
+      const s = M.storyById[rail.sid], keep = x => x.id === rail.sid || (M.isVisible(x) && (everyStory || x._tier < 2));   // told-once stories only when asked for
       if (rail.type === "time") return M.byTime.filter(keep).map(x => x.id);
       if (rail.type === "kind") return M.byTime.filter(x => x.kind === s.kind && keep(x)).map(x => x.id);
       if (rail.type === "strength") return M.byStrength.filter(keep).map(x => x.id);
@@ -320,6 +339,10 @@
       if (j < 0 || j >= list.length) { railNote(dir > 0 ? "End of the " + RAIL_NAMES[rail.type] + " rail." : "Start of the " + RAIL_NAMES[rail.type] + " rail."); clearHold(); return; }
       railMoveTo(list[j]);
     }
+    // Previous and Next in the bar: along the rail, or onto it from wherever the reader is
+    function stepButton(dir) { usedOnce(); if (rail) { railStep(dir); return; } if (selected) { goRail("time", selected); railStep(dir); } else snap("time"); }
+    $("step-prev").addEventListener("click", () => stepButton(-1));
+    $("step-next").addEventListener("click", () => stepButton(1));
     function snap(type) {
       const sid = (!rail && selected) && type ? selected : view.nearestStory();
       if (sid) goRail(type || (rail ? rail.type : "time"), sid);
@@ -347,7 +370,7 @@
       if (!rail) return;
       const s = M.storyById[rail.sid], list = railList(), i = list.indexOf(rail.sid);
       const name = rail.type === "kind" ? "Kind: " + M.KIND_NAMES[s.kind] : rail.type === "links" ? "Links of " + shortTitle(M.storyById[rail.links.list[0]].title)
-        : rail.type === "strength" ? "Strength, best attested first" : "Time, in order";
+        : rail.type === "strength" ? "By strength, best attested first" : "In order of time";
       railHud.querySelector(".rh-name").textContent = name;
       railHud.querySelector(".rh-pos").textContent = (i + 1) + " of " + list.length;
       const peek = (j, cls) => {
@@ -423,46 +446,57 @@
       else if (e.key === "Escape") { e.preventDefault(); if (searchEl.value) { searchEl.value = ""; renderResults(); } else searchEl.blur(); }
     });
 
-    // ---------- the keys overlay: shown once per visit, folded after first use, K toggles ----------
+    // ---------- the keys overlay: folded until asked for, K toggles ----------
     const keysWrap = $("keys-wrap");
-    let usedYet = false, seen = false;
-    try { seen = sessionStorage.getItem("nhi-keys-seen") === "1"; sessionStorage.setItem("nhi-keys-seen", "1"); } catch (e) { seen = false; }
-    const setKeysCollapsed = c => keysWrap.classList.toggle("collapsed", c);
-    function usedOnce() { if (usedYet) return; usedYet = true; setTimeout(() => setKeysCollapsed(true), 4000); }
-    // a touch device gets the guidance open at the start whatever its width: there is no key to discover
-    setKeysCollapsed(seen || hash.has("nohint") || (window.innerWidth < 760 && !C.touch));
-    if (C.touch) { keysWrap.querySelector("#keys h2").textContent = "How to move"; $("keys-show").textContent = "How to move"; $("keys-show").title = "Show how to move"; }
+    let usedYet = false;
+    const setKeysCollapsed = c => { keysWrap.classList.toggle("collapsed", c); $("keys-show").classList.toggle("on", !c); };
+    function usedOnce() { if (usedYet) return; usedYet = true; if (hello) hello.close(); }
+    setKeysCollapsed(true);
+    if (C.touch) { keysWrap.querySelector("#keys h2").textContent = "How to move"; $("keys-show").textContent = "Help"; $("search").placeholder = "Find a story"; $("keys-show").title = "Show how to move"; }
     $("keys-hide").addEventListener("click", () => setKeysCollapsed(true));
-    $("keys-show").addEventListener("click", () => setKeysCollapsed(false));
+    $("keys-show").addEventListener("click", () => setKeysCollapsed(!keysWrap.classList.contains("collapsed")));
 
-    // ---------- the About overlay: first visit, the About button, #about forces it open, #nohint keeps it closed ----------
+    // ---------- the welcome card on a first visit; the About overlay behind its button; #about opens it, #nohint keeps both closed ----------
     for (const flag of ["about", "nohint"]) if (hash.has(flag) && hash.get(flag) !== "") throw new Error("the link gives #" + flag + " the value " + JSON.stringify(hash.get(flag)) + "; it is a flag and takes none.");
     if (hash.has("about") && hash.has("nohint")) throw new Error("the link asks for both #about (the About overlay open) and #nohint (closed); give one.");
     const aboutBox = NHI.about(C, {
-      start: hash.has("about") ? "open" : hash.has("nohint") ? "closed" : "first",
+      start: hash.has("about") ? "open" : "closed",
       where: () => view.name + (location.hash ? " " + location.hash : ""),
       onOpen: () => { if (view) view.blur(); clearHold(); },   // a key held when it opens is let go
     });
 
-    // ---------- modes ----------
+    hello = NHI.welcome(C, {
+      show: !hash.has("about") && !hash.has("nohint") && !hash.has("story"),
+      fly: () => { setMode("corridor"); corridor.glide(); }, map: () => setMode("map"), about: () => aboutBox.open(),
+    });
+
+    // ---------- modes: "corridor" (the tunnel), "map" (the corridor's own second face) and "globe" ----------
+    function onSub() {
+      if (!view) return;
+      const at = view.name === "globe" ? "globe" : view.sub() === "map" ? "map" : "corridor";
+      document.querySelectorAll("#mode-seg button").forEach(b => { b.classList.toggle("on", b.dataset.mode === at); b.setAttribute("aria-selected", String(b.dataset.mode === at)); });
+      document.body.classList.toggle("on-map", at === "map");
+      $("subtitle").textContent = { corridor: "Told on the podcast American Alchemy. Stories, not facts.", map: "All of time on one sheet, a lane for each kind of story.", globe: "Where the stories are set. The ring holds those that name no place." }[at];
+      writeHash();
+      if (desk) desk.refresh();
+    }
     function setMode(name, instant) {
+      if (name === "map" || (name === "corridor" && view === corridor)) {
+        if (view !== corridor) setMode("corridor", true);
+        corridor.setSub(name === "map" ? "map" : "tunnel"); return;
+      }
       const next = name === "globe" ? getGlobe() : corridor;
       if (view === next) return;
       if (view) { view.deactivate(); hover(null); }
       view = next;
       document.body.classList.toggle("mode-corridor", name !== "globe");
       document.body.classList.toggle("mode-globe", name === "globe");
-      document.querySelectorAll("#mode-seg button").forEach(b => b.classList.toggle("on", b.dataset.mode === name));
-      $("subtitle").textContent = name === "globe"
-        ? "Stories as told on the podcast American Alchemy, hosted by Jesse Michels. Regions sized by how many stories they hold, eras as shells above them. Stories, not facts."
-        : "Stories as told on the podcast American Alchemy, hosted by Jesse Michels. Time runs ahead of you, stretched where many stories are told. The better attested, the nearer the centre and the brighter. Stories, not facts.";
       resize();
       view.activate();
       view.applyVisibility(); view.restyle(); view.setSelected(selected); view.setEmphasis(null);
       if (rail) view.railArrive(rail.sid, true);
       else if (selected) view.flyTo(selected, instant !== false);
-      writeHash();
-      if (desk) desk.refresh();
+      onSub();
     }
     document.querySelectorAll("#mode-seg button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
 
@@ -472,6 +506,7 @@
     function onKey(e) {
       // the About overlay holds the keys: Escape closes it (from its note box too), every other key stays with the overlay's own controls
       if (aboutBox.isOpen()) { if (e.code === "Escape") aboutBox.close(); return; }
+      if (hello.isOpen() && e.code === "Escape") { hello.close(); return; }
       if (isTyping(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.target && e.target.type === "range" && /^Arrow/.test(e.code)) return;   // a focused slider keeps its arrows
       const c = e.code;
@@ -511,10 +546,10 @@
       if (!Number.isFinite(t) || t < M.trust.min || t > M.trust.max) throw new Error("the link asks for institutional trust " + JSON.stringify(hash.get("trust")) + "; expected " + M.trust.min + " to " + M.trust.max + ".");
     }
     const startMode = hash.get("mode") || "corridor";
-    if (startMode !== "corridor" && startMode !== "globe") throw new Error("the link asks for mode " + JSON.stringify(startMode) + "; expected corridor or globe.");
+    if (!["corridor", "map", "globe"].includes(startMode)) throw new Error("the link asks for mode " + JSON.stringify(startMode) + "; expected corridor, map or globe.");
     const panelEl = $("panel"); panelEl.style.transition = "none";
     requestAnimationFrame(() => requestAnimationFrame(() => { panelEl.style.transition = ""; }));
-    setMode(startMode);
+    setMode(startMode === "globe" ? "globe" : "corridor");
     view.applyHash(hash);
     setTrust(hash.has("trust") ? parseFloat(hash.get("trust")) : M.trust.def);
     if (hash.has("story")) {
@@ -530,12 +565,13 @@
       const sid = selected || view.nearestStory();
       if (sid) goRail(r, sid, true);
     }
+    onSub();
     $("subtitle").title = D.stories.length + " stories, corpus of " + (D.corpus_date || "no date") + ", built " + (D.built || "unknown");
     $("loading").hidden = true;
 
     // ---------- the installed desktop app's menu (js/desktop.js; nothing happens without claude) ----------
     desk = NHI.desktop.attach({
-      key: code => onKey(fakeKey(code)), setMode, mode: () => view.name, story: () => selected,
+      key: code => onKey(fakeKey(code)), setMode, mode: () => view.name === "corridor" && view.sub() === "map" ? "map" : view.name, story: () => selected,
       step: dir => { railStep(dir); usedOnce(); }, legend: () => $("legend-toggle").click(), about: () => aboutBox.open(),
       resetTrust: () => { setTrust(M.trust.def); writeHash(); }, back: () => trailGo(-1), forward: () => trailGo(1),
     });

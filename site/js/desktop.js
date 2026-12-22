@@ -88,19 +88,19 @@
   }
 
   /* The page's commands for the kit's menu and keys. cmd: { key(code) a page key as if pressed, setMode(name), mode()
-     the view's name, step(dir) along the rail, legend(), about(), resetTrust(), back(), forward(), story() the open
+     "corridor", "map" or "globe", step(dir) along the rail, legend(), about(), resetTrust(), back(), forward(), story() the open
      story's id or null, copyLink() }. Every key holds Command or Control: the page's plain keys stay the page's own
-     (js/app.js), and the set's keys (Shift-Cmd-R reload, Cmd-1 and Cmd-2 for the views) mean here what they mean in
+     (js/app.js), and the set's keys (Shift-Cmd-R reload, Cmd-1 to Cmd-3 for the views) mean here what they mean in
      every app. */
   function commands(cmd) {
     const globe = () => cmd.mode() === "globe";
     const press = code => () => cmd.key(code);
     return [
-      { id: "view.corridor", title: "Corridor", key: "CmdOrCtrl+1", menu: "View", run: () => cmd.setMode("corridor"), radio: { group: "view", on: () => !globe() } },
-      { id: "view.globe", title: "Globe", key: "CmdOrCtrl+2", menu: "View", run: () => cmd.setMode("globe"), radio: { group: "view", on: globe } },
+      { id: "view.corridor", title: "Tunnel", key: "CmdOrCtrl+1", menu: "View", run: () => cmd.setMode("corridor"), radio: { group: "view", on: () => cmd.mode() === "corridor" } },
+      { id: "view.map", title: "Map", key: "CmdOrCtrl+2", menu: "View", run: () => cmd.setMode("map"), radio: { group: "view", on: () => cmd.mode() === "map" } },
+      { id: "view.globe", title: "Globe", key: "CmdOrCtrl+3", menu: "View", run: () => cmd.setMode("globe"), radio: { group: "view", on: globe } },
       { id: "view.reset", title: () => globe() ? "Reset the Globe" : "Back to the Entrance", key: "CmdOrCtrl+Alt+R", menu: "View", run: press("KeyR") },
-      { id: "view.overview", title: "Overview", key: "CmdOrCtrl+Shift+O", menu: "View", run: press("KeyO"), enabled: () => !globe() },
-      { id: "view.angle", title: "Angle by Kind or Region", key: "CmdOrCtrl+Shift+A", menu: "View", run: press("KeyC"), enabled: () => !globe() },
+      { id: "view.angle", title: "Sort by Kind or Region", key: "CmdOrCtrl+Shift+A", menu: "View", run: press("KeyC"), enabled: () => !globe() },
       { id: "view.flatten", title: "Flatten", key: "CmdOrCtrl+Shift+G", menu: "View", run: press("KeyG"), enabled: globe },
       { id: "era.previous", title: "Previous Era", key: "CmdOrCtrl+Shift+Left", menu: "View", run: () => cmd.key(globe() ? "KeyQ" : "PageUp") },
       { id: "era.next", title: "Next Era", key: "CmdOrCtrl+Shift+Right", menu: "View", run: () => cmd.key(globe() ? "KeyE" : "PageDown") },

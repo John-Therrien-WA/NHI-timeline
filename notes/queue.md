@@ -1,12 +1,12 @@
 # The queue
 
-Every American Alchemy video (the channel `@JesseMichels`, listed with `yt-dlp --flat-playlist` on 18 October 2026: 192 public listings) sorted into the NHI corpus and the rest. The corpus is every video about UFOs, non-human intelligence, disclosure, the programs and people around them, and the adjacent strands the show treats as the same subject (lost civilisations and the pyramids, consciousness, remote viewing, psionics). A members-only, ad-free or early-release twin of a public video is skipped: the public one is the episode. John's favourites go to the front when he names them; otherwise the order is oldest first. A row's state is `done` when `pipeline.captions` has run on it (its episode file exists), `to run` until then; the date comes from the episode file.
+Every American Alchemy video (the channel `@JesseMichels`, listed with `yt-dlp --flat-playlist` on 18 October 2026: 192 public listings, and the eleven public videos since, to 17 December 2026) sorted into the NHI corpus and the rest. The corpus is every video about UFOs, non-human intelligence, disclosure, the programs and people around them, and the adjacent strands the show treats as the same subject (lost civilisations and the pyramids, consciousness, remote viewing, psionics). A members-only, ad-free or early-release twin of a public video is skipped: the public one is the episode. John's favourites go to the front when he names them; otherwise the order is oldest first. A row's state is `done` when `pipeline.captions` has run on it (its episode file exists), `to run` until then; the date comes from the episode file.
 
 ## John's favourites
 
 (none named yet)
 
-## The corpus: 126 videos, 126 done, 0 to run
+## The corpus: 137 videos, 134 done, 3 to run
 
 | Date | Title | Video id | Length | State | Note |
 |---|---|---|---|---|---|
@@ -136,6 +136,17 @@ Every American Alchemy video (the channel `@JesseMichels`, listed with `yt-dlp -
 | 2026-09-29 | 16 Alien Bodies Crashed HERE… And We Just Found PROOF | `OZ_oCpKYQJ0` | 1:51 | done |  |
 | 2026-10-07 | Secretary Of Energy Breaks Silence on UFOs | `1F7DHbSbgbQ` | 1:49 | done | Members-only on 2026-10-08; podcast feed date (stationlm.com). |
 | 2026-10-14 | “AI Is ALIEN Technology!” -Whistleblower Reveals TRUTH | `h6zMVkncTsE` | 2:53 | done |  |
+| 2026-10-31 | Meet The Scientist That Says The Sun Is Alive (And Monitoring Earth!) | `uvRzhb2Pef4` | 2:17 | to run | Rupert Sheldrake. YouTube asks for a sign-in; no captions yet. |
+| 2026-11-06 | Japan’s Defense Minister BREAKS SILENCE On UFOs | `U3bNSUiCvPg` | 1:00 | done | Five Japanese lawmakers; the UAP caucus. |
+| 2026-11-11 | Founder Of Israeli Space Force Says We Have Agreement With Aliens | `jMJDFndJAwc` | 1:40 | done | Jonathan Caplan KC; the palace, MJ-12, Haim Eshed. |
+| 2026-11-16 | Lifelong Abductee Reveals Alien AGENDA! | `4zd4LhS1WpM` | 2:55 | done | Steve Aspin. |
+| 2026-11-24 | The Japanese Monk That Stole NASA’s UFO Footage! [BANNED FROM THE U.S.] | `NO-z5BaM61U` | 1:35 | done | Takano Josen, Cosmo Isle Hakui. |
+| 2026-11-30 | PROOF Of The Afterlife (Caught On Camera!) | `PKAzN4fgrMs` | 1:51 | done | Tara Swart; signs after her husband's death. |
+| 2026-12-05 | There’s a UFO Buried Underneath THIS House In Estonia! | `WRNngby7hk8` | 1:25 | done | Mart Sander; Object M in Merivälja. |
+| 2026-12-12 | President’s Journal Confirms: 300-Person Spacecraft & "People on Venus" | `M6tnYsvAD8g` | 2:14 | done | Jason Samosa; the World Commerce Corporation. |
+| 2026-12-17 | The White House Staffer Who Channeled Aliens (Then Vanished) | `wE_hmeP-Q30` | 2:16 | done | Greg Mallozzi; Valerie Ransone. |
+| after 2026-10-14 | (title not read yet) | `QjU7FfTcACE` | 2:37 | to run | YouTube asks for a sign-in; no captions yet. |
+| after 2026-10-14 | (title not read yet) | `wuVIWaU2k_A` |  | to run | YouTube asks for a sign-in; no captions yet. |
 
 ## Not in the corpus: 18 videos
 

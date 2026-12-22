@@ -1,8 +1,11 @@
 {
   "id": "boac-stratocruiser-flying-saucer-sighting-reported-by-captai",
   "title": "BOAC Stratocruiser flying saucer sighting reported by Captain Howard",
-  "era": null,
-  "years": null,
+  "era": "cold-war-early",
+  "years": {
+    "from": 1954,
+    "to": 1954
+  },
   "place": null,
   "place_text": "Flight from New York",
   "coordinates": null,
@@ -14,7 +17,7 @@
       "from_s": 322.0,
       "to_s": 334.0,
       "teller": "jonathan-caplan",
-      "quote": "And there was a case involving a plane\ncoming from New York. And\nflying saucer had\nsighted by the passengers and the pilot\non that plane.",
+      "quote": "And there was a case involving a plane coming from New York. And flying saucer had sighted by the passengers and the pilot on that plane.",
       "kind": "secondhand",
       "cites": [
         "captain-howard"
@@ -26,7 +29,7 @@
       "from_s": 347.0,
       "to_s": 356.0,
       "teller": "captain-howard",
-      "quote": "10 of us, the entire crew and some of\nthe passengers watched this object\nfor 18 minutes.",
+      "quote": "10 of us, the entire crew and some of the passengers watched this object for 18 minutes.",
       "kind": "firsthand",
       "cites": [],
       "documents": [],

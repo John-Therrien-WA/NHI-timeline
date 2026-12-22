@@ -1,9 +1,12 @@
 {
   "id": "todd-rider-s-case-for-a-german-fission-bomb-test",
   "title": "Todd Rider's case for a German fission bomb test",
-  "era": null,
-  "years": null,
-  "place": "united-states",
+  "era": "pre-1947",
+  "years": {
+    "from": 1945,
+    "to": 1945
+  },
+  "place": null,
   "place_text": "Germany",
   "coordinates": null,
   "kind": "program",
@@ -14,7 +17,7 @@
       "from_s": 4599.0,
       "to_s": 4606.0,
       "teller": "todd-rider",
-      "quote": "Germany [1:16:41] successfully tested one or more fission [1:16:43] bombs at the end of the war.",
+      "quote": "Germany successfully tested one or more fission bombs at the end of the war.",
       "kind": "researcher",
       "cites": [],
       "documents": []

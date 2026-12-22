@@ -1,6 +1,6 @@
 {
   "id": "duell-s-diary-records-meeting-the-president-on-the-mj-12-bri-1950",
-  "title": "Duell's diary records meeting the president on the MJ-12 briefing day",
+  "title": "Dulles's diary records meeting the president on the MJ-12 briefing day",
   "era": "cold-war-early",
   "years": {
     "from": 1950,
@@ -49,6 +49,29 @@
           "from": 1940,
           "to": 1959
         },
+        "place_text": "United States",
+        "story_kind": "document"
+      }
+    },
+    {
+      "episode": "jMJDFndJAwc",
+      "from_s": 1939.0,
+      "to_s": 1949.0,
+      "teller": "jesse-michels",
+      "quote": "I believe Dulles also his diary came out, you know, only a few years ago or something and there was an entry there that was consistent with the majestic 12 document.",
+      "kind": "host",
+      "cites": [
+        "dulles"
+      ],
+      "documents": [
+        "dulles-diary",
+        "mj12-documents"
+      ],
+      "difference": "Names no date, only that an entry is consistent with the Majestic 12 document.",
+      "link_reason": "Both say Allen Dulles's released diary holds an entry that matches a date in the MJ-12 papers.",
+      "as_told": {
+        "title": "Dulles diary entry said to match an MJ-12 document",
+        "years": null,
         "place_text": "United States",
         "story_kind": "document"
       }
@@ -152,10 +175,14 @@
     ],
     "episodes": [
       "Y7PLeu5rTv4",
-      "bVhSPH2A5Vw"
+      "bVhSPH2A5Vw",
+      "jMJDFndJAwc"
     ]
   },
   "attestation": 0.6,
   "tier": "told-once",
-  "plain": "The diary of Allen Dulles, who ran the CIA in the 1950s and was released with the JFK files in 2022, has the words \"meeting with the president\" on the very day that the MJ-12 papers say Eisenhower was briefed. The MJ-12 papers are documents of disputed origin that describe a secret committee of officials handling UFOs. Michels brings this up himself, and on another episode, crediting the UFO researcher Richard Dolan, he goes further: the papers somehow knew about meetings and Dulles diary entries that no other source did. If so, whoever wrote the papers had inside knowledge of the president's calendar. A diary line about meeting the president says nothing about what the meeting was about, so it fits the papers' date without showing what was discussed."
+  "plain": "The diary of Allen Dulles, who ran the CIA in the 1950s and was released with the JFK files in 2022, has the words \"meeting with the president\" on the very day that the MJ-12 papers say Eisenhower was briefed. The MJ-12 papers are documents of disputed origin that describe a secret committee of officials handling UFOs. Michels brings this up himself, and on another episode, crediting the UFO researcher Richard Dolan, he goes further: the papers somehow knew about meetings and Dulles diary entries that no other source did. If so, whoever wrote the papers had inside knowledge of the president's calendar. A diary line about meeting the president says nothing about what the meeting was about, so it fits the papers' date without showing what was discussed.",
+  "aliases": [
+    "dulles-diary-entry-said-to-match-an-mj-12-document"
+  ]
 }

@@ -18,27 +18,27 @@
   "median_floor": 0.5,
   "median_attestation": 0.5,
   "tiers": {
-    "well-attested": 364,
+    "well-attested": 362,
     "told-by-several": 154,
     "told-once": 6128
   },
   "counts": {
-    "stories": 6646,
-    "tellings": 9567,
-    "independent_tellers": 7298,
+    "stories": 6644,
+    "tellings": 9566,
+    "independent_tellers": 7294,
     "repetitions": 352,
-    "documents": 2419,
+    "documents": 2416,
     "contradicted": 0,
     "by_kind": {
       "cosmology": 128,
       "crash-retrieval": 228,
-      "document": 915,
+      "document": 914,
       "encounter": 622,
       "place-lore": 483,
       "program": 997,
       "reverse-engineering": 156,
       "sighting": 497,
-      "testimony": 1787,
+      "testimony": 1786,
       "theory": 833
     }
   },
@@ -44578,7 +44578,8 @@
         ],
         "episodes": [
           "Y7PLeu5rTv4",
-          "bVhSPH2A5Vw"
+          "bVhSPH2A5Vw",
+          "jMJDFndJAwc"
         ]
       }
     },
@@ -44709,32 +44710,6 @@
         ],
         "episodes": [
           "C4rSj5Aum7w"
-        ]
-      }
-    },
-    "dulles-diary-entry-said-to-match-an-mj-12-document": {
-      "attestation": 0.6,
-      "score": 1.2,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 2,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "jMJDFndJAwc"
         ]
       }
     },
@@ -78659,12 +78634,12 @@
       }
     },
     "january-whistle-event-gets-zero-results-february-whistle-plu-2025": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -78677,8 +78652,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "skywatcher",
-          "unnamed-speaker-in-skywatcher-clip"
+          "skywatcher"
         ],
         "episodes": [
           "wE_hmeP-Q30",
@@ -79508,32 +79482,6 @@
         ],
         "episodes": [
           "KGD1nuM4MR8"
-        ]
-      }
-    },
-    "jesse-s-father-opens-up-after-lewy-body-dementia-diagnosis": {
-      "attestation": 1.25,
-      "score": 2.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "PKAzN4fgrMs"
         ]
       }
     },
@@ -157521,12 +157469,12 @@
       }
     },
     "three-flying-saucers-over-a-church-at-de-queen-elementary-1961": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -157539,7 +157487,6 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "anthony",
           "mario-woods"
         ],
         "episodes": [

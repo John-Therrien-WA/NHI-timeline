@@ -1,8 +1,11 @@
 {
   "id": "kammlerstab-and-skoda-as-an-ss-nuclear-research-site",
   "title": "Kammlerstab and Skoda as an SS nuclear research site",
-  "era": null,
-  "years": null,
+  "era": "pre-1947",
+  "years": {
+    "from": 1940,
+    "to": 1945
+  },
   "place": null,
   "place_text": "Pilsen, Czechoslovakia",
   "coordinates": null,

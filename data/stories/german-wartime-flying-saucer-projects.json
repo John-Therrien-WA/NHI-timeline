@@ -1,8 +1,11 @@
 {
   "id": "german-wartime-flying-saucer-projects",
   "title": "German wartime flying saucer projects",
-  "era": null,
-  "years": null,
+  "era": "pre-1947",
+  "years": {
+    "from": 1940,
+    "to": 1945
+  },
   "place": null,
   "place_text": "Czechoslovakia, Poland and Germany",
   "coordinates": null,
@@ -14,7 +17,7 @@
       "from_s": 4614.0,
       "to_s": 4621.0,
       "teller": "jesse-michels",
-      "quote": "he [1:16:57] had people working on saucer objects, [1:16:59] flying saucers.",
+      "quote": "he had people working on saucer objects, flying saucers.",
       "kind": "host",
       "cites": [
         "richard-miethe",

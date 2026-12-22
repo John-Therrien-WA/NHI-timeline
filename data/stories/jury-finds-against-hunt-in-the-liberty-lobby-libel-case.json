@@ -1,8 +1,11 @@
 {
   "id": "jury-finds-against-hunt-in-the-liberty-lobby-libel-case",
   "title": "Jury finds against Hunt in the Liberty Lobby libel case",
-  "era": null,
-  "years": null,
+  "era": "cold-war-late",
+  "years": {
+    "from": 1985,
+    "to": 1985
+  },
   "place": "united-states",
   "place_text": "United States",
   "coordinates": null,
@@ -14,7 +17,7 @@
       "from_s": 3394.0,
       "to_s": 3402.0,
       "teller": "jonathan-caplan",
-      "quote": "who sat to hear a libel action which\nHunt brought against a newspaper called\nLiberty Lobby for saying he was involved\nfound against Hunt.",
+      "quote": "who sat to hear a libel action which Hunt brought against a newspaper called Liberty Lobby for saying he was involved found against Hunt.",
       "kind": "researcher",
       "cites": [
         "e-howard-hunt"

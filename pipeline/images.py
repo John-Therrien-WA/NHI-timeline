@@ -6,19 +6,22 @@
 An image is a file `site/images/<owner>/<n>.jpg` (or `.png` when the source is a PNG with
 transparency) and a sidecar `data/images/<owner>/<n>.json`, the owner a story id, an alias of one,
 or a person id, `n` = 1, 2, ... A story's images are objects and places (`object`, `place-then`,
-`place-now`), free-licensed or credited fair use, or a `person` picture: a free-licensed photograph
+`place-now`) and artworks of the story's subject (`artwork`: a painting, engraving, relief, sculpture or
+illumination), free-licensed or credited fair use, or a `person` picture: a free-licensed photograph
 showing someone the story is about, named in `person` (their person id when they are in data/people,
 else their name), allowed only when two or more independent tellers tell the story or the person shown
 tells it themselves (read from data/scores.json), so a face never stands beside one other person's
 claim about them. A person's own image is a `headshot`, free-licensed only, and the page shows it only
 beside that person's own tellings, never as a story's picture. One picture of a story may carry
-`"lead": true`: the one a person chose to stand first, whatever its kind.
+`"lead": true`: the one a person chose to stand first, whatever its kind. A story's picture that is not of
+the very thing, place, document or subject of the story carries `"stand_in": true`: it stands in for it, is
+free-licensed only, is never a `person` picture, and says so in its caption with the words "stands in for".
 Free images are at most 1200 px on the long side, fair-use ones at most 480 px.
 
 The manifest is a JSON list of `{ "owner", "kind", "image_url", "source", "licence", "licence_kind",
-"credit", "caption", "date"?, "person"?, "lead"? }`. Every entry is checked before anything is downloaded: an owner that
+"credit", "caption", "date"?, "person"?, "lead"?, "stand_in"? }`. Every entry is checked before anything is downloaded: an owner that
 resolves to no story, alias or person, a kind that does not fit the owner, a fair-use headshot or
-person picture, a person picture the story's tellers do not allow, an
+person picture, a person picture the story's tellers do not allow, a stand-in that breaks a rule above, an
 `image_url` or `source` that is not http(s), or a missing or unknown field stops the run. An entry
 whose `image_url` already has a sidecar under the owner (or under the story's id or aliases) is
 `kept`; the others are downloaded (urllib, with a descriptive User-Agent), resized and converted
@@ -62,14 +65,16 @@ from pathlib import Path
 
 from .common import DATE, HTTP, PICTURE_DATE_RULE, REPO, Root, load_json, rel, save_json, text_field
 
-STORY_IMAGE_KINDS = ("object", "place-then", "place-now", "person")
+STORY_IMAGE_KINDS = ("object", "place-then", "place-now", "person", "artwork")
 PERSON_IMAGE_KINDS = ("headshot",)
 LICENCE_KINDS = ("free", "fair-use")
-SIDECAR_KEYS = ("file", "kind", "caption", "source", "image_url", "licence", "licence_kind", "credit", "date", "person", "lead", "fetched")
-SIDECAR_OPTIONAL = ("date", "person", "lead")
-MANIFEST_KEYS = ("owner", "kind", "image_url", "source", "licence", "licence_kind", "credit", "caption", "date", "person", "lead")
-MANIFEST_OPTIONAL = ("date", "person", "lead")
+SIDECAR_KEYS = ("file", "kind", "caption", "source", "image_url", "licence", "licence_kind", "credit", "date", "person", "lead", "stand_in", "fetched")
+SIDECAR_OPTIONAL = ("date", "person", "lead", "stand_in")
+MANIFEST_KEYS = ("owner", "kind", "image_url", "source", "licence", "licence_kind", "credit", "caption", "date", "person", "lead", "stand_in")
+MANIFEST_OPTIONAL = ("date", "person", "lead", "stand_in")
 BLOCK_KEYS = ("file", "kind", "caption", "credit", "licence", "licence_kind", "source", "date", "person")
+BLOCK_FLAGS = ("lead", "stand_in")  # in a block only when true
+STAND_IN_WORDS = "stands in for"  # what a stand-in's caption says, in any case
 MAX_PX = {"free": 1200, "fair-use": 480}
 USER_AGENT = "NHI-timeline/0.1 (research; contact via github John-Therrien-WA)"
 DAY = re.compile(r"\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
@@ -208,7 +213,7 @@ def dimensions(data: bytes) -> tuple[int, int] | None:
 
 def fields_problems(where: str, e: dict, keys: tuple, optional: tuple, owner_type: str | None) -> list[str]:
     """The fields a sidecar and a manifest entry share: kind, caption, source, image_url, licence,
-    licence_kind, credit and the optional date."""
+    licence_kind, credit and the optional date, person, lead and stand_in."""
     out: list[str] = []
     for k in sorted(set(e) - set(keys)):
         out.append(f"{where}: unknown field {k!r} (the fields are {', '.join(keys)})")
@@ -243,6 +248,17 @@ def fields_problems(where: str, e: dict, keys: tuple, optional: tuple, owner_typ
             out.append(f"{where}: lead is true or left out, not {e['lead']!r}")
         if owner_type == "person":
             out.append(f"{where}: lead belongs to a story's picture, not a headshot")
+    if "stand_in" in e:
+        if e["stand_in"] is not True:
+            out.append(f"{where}: stand_in is true or left out, not {e['stand_in']!r}")
+        if owner_type == "person":
+            out.append(f"{where}: stand_in belongs to a story's picture, not a headshot")
+        if e.get("kind") == "person":
+            out.append(f"{where}: a stand-in is never a person picture")
+        if e.get("licence_kind") == "fair-use":
+            out.append(f"{where}: a stand-in must be free-licensed, never fair use")
+        if text_field(e.get("caption")) and STAND_IN_WORDS not in e["caption"].lower():
+            out.append(f"{where}: a stand-in's caption says so with the words {STAND_IN_WORDS!r}")
     return out
 
 
@@ -352,8 +368,9 @@ def site_image_files(root: Root) -> list[str]:
 
 
 def block(sc: dict) -> dict:
-    """The image as the page gets it; `lead` is there only on the picture chosen to stand first."""
-    return {**{k: sc.get(k) for k in BLOCK_KEYS}, **({"lead": True} if sc.get("lead") is True else {})}
+    """The image as the page gets it; `lead` is there only on the picture chosen to stand first, `stand_in` only
+    on a stand-in."""
+    return {**{k: sc.get(k) for k in BLOCK_KEYS}, **{k: True for k in BLOCK_FLAGS if sc.get(k) is True}}
 
 
 def blocks(root: Root, stories: dict, story_alias: dict[str, str], people: dict) -> tuple[dict[str, list[dict]], dict[str, dict]]:

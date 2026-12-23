@@ -1,6 +1,6 @@
 /* Picture cards: a story's photograph standing in for its star in the corridor and above its marker
-   on the globe. A story with `images` shows its first picture (the one marked `lead`, else the place at the time preferred,
-   then a person picture, then an object, then the place today) as a camera-facing card with a thin frame in the kind's
+   on the globe. A story with `images` shows its first picture (the one marked `lead`, else a picture of the thing itself before a
+   stand-in, and among those the place at the time, then a person picture, an object, an artwork, the place today) as a camera-facing card with a thin frame in the kind's
    colour; a well-attested story with more pictures fans one or two smaller ones beside it. The
    textures are loaded lazily, when a view asks for a story that has come near, and downscaled
    through a canvas to CARD_PX on the long side, so a phone is never asked for the full image
@@ -11,7 +11,7 @@
 (function () {
   const NHI = window.NHI = window.NHI || {};
   const CARD_PX = 384;
-  const KIND_RANK = { "place-then": 0, person: 1, object: 2, "place-now": 3 };
+  const KIND_RANK = { "place-then": 0, person: 1, object: 2, artwork: 3, "place-now": 4 };
   const FAN = [3, 2, 1];                  // pictures shown per tier (well-attested, told-by-several, told-once)
 
   NHI.cards = function (THREE) {
@@ -21,7 +21,7 @@
 
     function ranked(s) {
       if (!Array.isArray(s.images)) return [];
-      return s.images.slice().sort((a, b) => (b.lead === true) - (a.lead === true) || (KIND_RANK[a.kind] ?? 9) - (KIND_RANK[b.kind] ?? 9));
+      return s.images.slice().sort((a, b) => (b.lead === true) - (a.lead === true) || (a.stand_in === true) - (b.stand_in === true) || (KIND_RANK[a.kind] ?? 9) - (KIND_RANK[b.kind] ?? 9));
     }
     function pictures(s) { return ranked(s).slice(0, FAN[s._tier]); }
 

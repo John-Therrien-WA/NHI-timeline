@@ -85,10 +85,12 @@ every other person's is null. The fixture has no `bad/` folder, so the refusals 
 temporary copy one at a time and removed again (`check.image_refusal_problems`): a fair-use
 headshot, a headshot as a story's picture, an object owned by a person, an owner that is nothing, an
 unknown field, a missing licence, a source that is not http(s), a missing file, a file that is no
-image, a file at another path, a fair-use image above 480 px and a file no sidecar claims must each
-be named. `check.image_lead_problems` gives the surviving vault story two pictures of its own, the second
+image, a file at another path, a fair-use image above 480 px, a file no sidecar claims, and a stand-in
+whose caption lacks "stands in for", that is fair use, of kind `person` or on a headshot, or whose
+`stand_in` is false must each be named. `check.image_lead_problems` gives the surviving vault story two pictures of its own, the second
 marked `lead`: it must come first in the story's block, before the first and the alias's, and a second lead
-under the alias, a `lead` that is not true and a lead on a headshot must be refused. `check.image_ingest_problems` runs `images.ingest` offline with a downloader that serves
+under the alias, a `lead` that is not true and a lead on a headshot must be refused. `check.image_stand_in_problems` ingests an `artwork` and a stand-in for the vault story: both pass,
+and the stand-in alone carries `stand_in` in its sidecar and in the story's block. `check.image_ingest_problems` runs `images.ingest` offline with a downloader that serves
 the fixture's JPEG: a new image lands under the story id with its sidecar, an image URL the alias
 directory holds is kept, a second run fetches nothing, a failed download stops the run or is listed
 under `keep_going`, and a bad manifest is refused before anything is fetched. Inside it

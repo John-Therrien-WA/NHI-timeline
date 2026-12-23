@@ -1,6 +1,6 @@
 /* The story panel: what is told, by whom, where to hear it, how well it is attested at the reader's
    institutional trust, what it is linked to, the back and forth about it, and a box for notes.
-   A story's photographs (objects and places) sit under the plain telling; a teller's headshot sits only
+   A story's pictures (objects, places, people it is about, artworks) sit under the plain telling, a stand-in labelled as one; a teller's headshot sits only
    beside that teller's own tellings, never as the story's picture.
    NHI.panel(C) returns { render(sid) }. */
 (function () {
@@ -19,7 +19,8 @@
     const swatch = (color, cls) => { const s = el("span", { class: cls || "sw" }); s.style.background = color; return s; };
     const num = (label, value) => { const n = el("span", { class: "num" }); n.appendChild(document.createTextNode(label + " ")); n.appendChild(el("b", null, value)); return n; };
 
-    const IMAGE_KINDS = { "object": "object", "place-then": "the place then", "place-now": "the place today" };
+    const IMAGE_KINDS = { "object": "object", "place-then": "the place then", "place-now": "the place today", "artwork": "artwork" };
+    const STAND_IN_KINDS = { "object": "object", "place-then": "a place at the time", "place-now": "a place today", "artwork": "artwork" };
     const creditText = x => x.credit + ", " + x.licence + (x.licence_kind === "fair-use" ? ", fair use" : "");
     const headshotOf = id => (D.people[id] && D.people[id].image) || null;
 
@@ -31,8 +32,8 @@
         open.appendChild(el("img", { src: x.file, alt: x.caption, loading: "lazy" }));
         fig.appendChild(open);
         const cap = el("figcaption");
-        const kindText = x.kind === "person" ? (D.people[x.person] ? D.people[x.person].name : x.person) : IMAGE_KINDS[x.kind];
-        cap.appendChild(el("span", { class: "ik" }, kindText + (x.date ? ", " + x.date : "")));
+        const kindText = x.kind === "person" ? (D.people[x.person] ? D.people[x.person].name : x.person) : x.stand_in ? "stand-in, " + STAND_IN_KINDS[x.kind] : IMAGE_KINDS[x.kind];
+        cap.appendChild(el("span", { class: "ik" + (x.stand_in ? " standin" : "") }, kindText + (x.date ? ", " + x.date : "")));
         cap.appendChild(document.createTextNode(" " + x.caption));
         fig.appendChild(cap);
         const cr = el("div", { class: "credit" });

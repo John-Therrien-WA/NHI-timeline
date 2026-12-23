@@ -16,8 +16,8 @@ a known `kind`, a `by` and a `text`, a `source` that is an http(s) URL or an `ep
 data/episodes with an h:mm:ss `time`, and only the schema's fields (role and date from their lists
 and formats); every data/notes/<id>.json names a story or an alias and holds entries with `by`,
 `date`, `text` and a `status` of open, folded or dropped; every image sidecar under data/images is
-well formed, its owner a story, an alias or a person, its kind fitting the owner, no headshot fair
-use, its file the JPEG or PNG it names under site/ within the size its licence allows, and every file
+well formed, its owner a story, an alias or a person, its kind fitting the owner, no headshot or
+stand-in fair use, a stand-in's caption saying that it stands in, its file the JPEG or PNG it names under site/ within the size its licence allows, and every file
 under site/images has a sidecar (`images.problems`); data/clips.json, when present, is well formed
 (`clips.ledger_problems`), and a telling that carries `replay_of` or `teller_was` is exactly what the
 ledger makes of it (`replay_of` an episode in data/episodes or `{"outside": true}`, inside an
@@ -770,6 +770,7 @@ def expectations(root: Root) -> list[str]:
             out.append(f"expect: person {pid} has aliases {people_built.get(pid, {}).get('aliases')} in site/data.json, expected {e['aliases']}")
     out += image_refusal_problems(root)
     out += image_lead_problems(root)
+    out += image_stand_in_problems(root)
     out += image_ingest_problems(root)
     out += person_fold_refusal_problems()
     out += document_fold_expectations(root, exp)
@@ -835,6 +836,7 @@ def image_refusal_problems(root: Root) -> list[str]:
     survivor = alias[vault]  # the vault's directory is an alias; its survivor must not hold the same image_url
     lantern = "the-lantern-over-the-harbour-of-nowhere-1958"  # told by bo-fixture alone; survivor by two tellers
     person_sc = {**story_sc, "kind": "person", "person": "Someone Fixture"}
+    stand_in = {**story_sc, "caption": "A fictional crate. It stands in for the one in the vault.", "stand_in": True}
     cases = [  # (what, owner dir, n, sidecar or None, site file bytes or None, ext, the words the problem must carry, None when it must pass)
         ("a fair-use headshot", "bo-fixture", 2, {**good, "licence_kind": "fair-use"}, png, "png", "never fair use"),
         ("a headshot as a story's picture", vault, 2, {**good, "file": f"images/{vault}/2.png"}, png, "png", "does not fit a story owner"),
@@ -856,6 +858,11 @@ def image_refusal_problems(root: Root) -> list[str]:
         ("a person picture beside one other teller's story", lantern, 2, {**person_sc}, png, "png", "needs two or more independent tellers"),
         ("a person picture beside a story two tellers tell", survivor, 2, {**person_sc}, png, "png", None),
         ("a person picture beside the person's own story", lantern, 2, {**person_sc, "person": "bo-fixture"}, png, "png", None),
+        ("a stand-in whose caption does not say so", survivor, 2, {**stand_in, "caption": "A fictional crate."}, png, "png", "with the words 'stands in for'"),
+        ("a fair-use stand-in", survivor, 2, {**stand_in, "licence_kind": "fair-use"}, png, "png", "a stand-in must be free-licensed"),
+        ("a stand-in of kind person", survivor, 2, {**stand_in, "kind": "person", "person": "Someone Fixture"}, png, "png", "never a person picture"),
+        ("a stand-in headshot", "bo-fixture", 2, {**stand_in, "kind": "headshot"}, png, "png", "stand_in belongs to a story's picture"),
+        ("a stand_in of false", survivor, 2, {**stand_in, "stand_in": False}, png, "png", "stand_in is true or left out"),
     ]
     out: list[str] = []
     for what, owner_dir, n, sc, data, ext, words in cases:
@@ -929,6 +936,39 @@ def image_lead_problems(root: Root) -> list[str]:
     finally:
         save_json(root.data / "images" / vault / "1.json", held)
         for d in (root.data / "images" / survivor, root.site / "images" / survivor):
+            shutil.rmtree(d, ignore_errors=True)
+    return out
+
+
+def image_stand_in_problems(root: Root) -> list[str]:
+    """An `artwork` and a stand-in go through `images.ingest`, pass `images.problems` and reach the story's block,
+    the stand-in alone carrying `stand_in` there and in its sidecar."""
+    vault = "a-vault-under-mount-fictus-1971"
+    stories, alias, people = _image_context(root)
+    jpeg = (root.site / "images" / "the-vault-beneath-mount-fictus-1971" / "1.jpg").read_bytes()
+    base = {"owner": vault, "source": "https://example.org/fixture/artwork", "licence": "Public domain (fixture)",
+            "licence_kind": "free", "credit": "Fixture Survey Office"}
+    entries = [{**base, "kind": "artwork", "image_url": "https://example.org/fixture/engraving.jpg",
+                "caption": "A fictional engraving of the vault."},
+               {**base, "kind": "object", "image_url": "https://example.org/fixture/other-crate.jpg",
+                "caption": "A fictional crate of the same type. It Stands in for the one in the vault.", "stand_in": True}]
+    want = [("artwork", None), ("object", True)]
+    out: list[str] = []
+    try:
+        with mock.patch.object(images, "DOWNLOAD_PAUSE_S", 0):
+            images.ingest(root, entries, fetch=lambda url: jpeg, echo=lambda line: None)
+        if got := images.problems(root, stories, alias, people):
+            out.append(f"expect: images.problems refused an artwork or a stand-in: {got}")
+        got = [(sc["kind"], sc.get("stand_in")) for _, sc in images.load_sidecars(root)[vault]]
+        if got != want:
+            out.append(f"expect: images.ingest wrote the sidecars {got}, expected {want}")
+        got = [(b["kind"], b.get("stand_in")) for b in images.blocks(root, stories, alias, people)[0][vault]][:2]
+        if got != want:
+            out.append(f"expect: images.blocks gave {got}, expected {want}")
+    except SystemExit as x:
+        out.append(f"expect: images.ingest refused an artwork and a stand-in: {x}")
+    finally:
+        for d in (root.data / "images" / vault, root.site / "images" / vault):
             shutil.rmtree(d, ignore_errors=True)
     return out
 

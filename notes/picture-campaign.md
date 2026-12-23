@@ -1,55 +1,54 @@
 # Picture campaign
 
-The aim: every story carries at least one photograph, a well-attested story several, so the page can show a picture as the story's card instead of a bare sphere. The campaign runs as waves of `scout` agents, each given a batch of stories and this brief, each returning a manifest that `pipeline/images.py` ingests. The rules below are the project's (`CLAUDE.md` Principles, `schema.md` Images); the brief restates them for an agent that has read neither.
+The aim: every story carries at least one picture, a stand-in where nothing closer exists, a well-attested story several, so the page can show a picture as the story's card instead of a bare sphere. The campaign runs as waves of `scout` agents, each given a batch of stories and this brief, each returning a pick and an alternate per story; the writer makes the manifest `pipeline/images.py` ingests from the picks, an alternate taking the place of a pick that fails. The rules below are the project's (`CLAUDE.md` Principles, `schema.md` Images); the brief restates them for an agent that has read neither.
 
 ## Scout brief
 
-You find photographs for a batch of stories about non-human intelligence and disclosure. The stories are what someone said happened; nothing you return may assert that a story is true. You cannot write files: your whole answer is the manifest text and a short list of the stories you found nothing for.
+NHI-timeline shows stories people have told about non-human intelligence, each with who told it. The page never claims a story is true. Stories without a picture get lost on it, so every one gets a picture. Every story in your batch must come back with a picture. "Nothing found" is not an answer; the ladder below always ends somewhere good.
 
-**Read first**: the batch file named in your prompt. Each entry has `id`, `title`, `kind`, `years`, `place_text`, `claims`, `summary` and often `plain` (a plain-language telling). The `plain` text tells you what the story is about; the title alone often does not.
+You write no files. Your final message is the manifest (form below), nothing else but the closing lines asked for.
 
-**What a picture may be**: an object or a place, or, for a story two or more tellers tell or one the person shown tells themselves, a person picture.
-- `object`: a thing the story is about or that stands for it: a document's cover or first page, an aircraft or ship type named in the story, a building, a craft model, an instrument, a map, a newspaper page, a book cover (a book cover or press image is fair use).
-- `place-then`: the place at the time of the story (preferred): an airfield in the 1950s for a 1952 story, a base as it was built, a town in that decade.
-- `place-now`: the place today, the last resort, only when nothing closer exists.
-- `person`: a free-licensed photograph of someone the story is about (a hearing, the person at the place or with the aircraft named), with an extra field `"person"`: their person id when the batch names them as a teller, else their name. Only for a story whose batch entry (`independent_tellers`, `tellers`, from `data/scores.json`) shows two or more independent tellers, or names the person shown as its teller; never fair use. `images.py` refuses the rest.
-A frame of a video counts by its licence like any photograph: a frame of a public-domain hearing recording is free, a frame of a podcast is the show's and is not returned. A photograph of a person or a crowd close enough to show faces is refused for any other story. A picture that would put a real person's face next to one other person's claim about them is the one thing the project forbids.
+### Read first
+1. Your batch file (named in your prompt): `id`, `title`, `years`, `place_text`, `claims`, `summary`, `plain`, `independent_tellers`, `tellers`. `plain` says what the story is about; go by it, not the title.
+2. The used-sources list (named in your prompt): the source pages of the pictures already on the timeline, the `source` of every sidecar under `data/images/`. Do not return any of them.
 
-**Licence**: `free` is preferred: public domain, CC0, CC BY, CC BY-SA, a US government work (US Air Force, Navy, NASA, NARA, Library of Congress, ODNI, Congress). Wikimedia Commons is the first place to look; Flickr Commons, NASA, NARA, the Library of Congress and government sites are others. `fair-use` is allowed for a news photo, a book cover, a document scan or a press image when nothing free exists: it is kept at thumbnail size and flagged; give the holder as credit and the page it is on as source. Copy the licence text as the source states it (a Commons file page states it under "Licensing"). Never guess a licence: a file whose licence you cannot see is not returned.
+### The ladder: take the highest rung that gives a good picture
+1. The very thing: the object, craft, building, instrument, or the event itself.
+2. The document: its first page, cover, a patent drawing, a newspaper page, a manuscript leaf, a hearing room.
+3. The named place, at the time if possible, else today.
+4. A person the story is about (rules below).
+5. An artwork of the story's subject: an engraving, painting, relief, manuscript illumination, old map. Natural for scripture, myth and ancient history.
+6. A stand-in: an object of the same type (the same model of truck, radar, helmet, missile capsule, telephone, laboratory instrument), a landscape of the same region, a period scene. Pick the one concrete, visual detail in the telling that a reader would remember (a pilot's glove, a tray of soil, a dog whistle, a chessboard, a casino at night) and find a fine photograph of that thing.
+Prefer a striking, legible picture to a dull exact one when both are honest: it is seen as a small card in a dark 3D scene, so one clear subject beats a crowded view, a logo or a page of small print. Never a generic starry sky, a stock "alien" or a UFO drawing.
 
-**How to search**: Wikimedia Commons first, through its own pages, which WebFetch reads:
-- search: `https://commons.wikimedia.org/w/index.php?search=<words>&ns6=1` (file namespace), or the API `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=<words>&srnamespace=6&srlimit=20&format=json`
-- a file's licence, author and date: `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url|mime&titles=File:<name>&format=json` (the `extmetadata` fields `LicenseShortName`, `License`, `Artist`, `DateTimeOriginal`, `ImageDescription`)
-- the English Wikipedia article on the event, place, base, ship, document or programme: its images are Commons files, named in the page.
-WebSearch is a shared, limited resource: your prompt says how many calls the batch may spend (none unless it says so), for a story whose subject you cannot name without it. A story set at a named base, town, ship, aircraft, agency or document nearly always has a free Commons picture of that base, town, ship, aircraft type, building or document; look for the specific first, then the type (a B-52 for a story about one, the Pentagon for a Pentagon office), then the place.
+### One picture each, all different
+For each story return a `pick` and an `alternate`, two different photographs. No photograph may appear twice anywhere in your answer. Stories in your batch belong together, so plan the whole set first: give each its own object, spot or angle.
 
-**Minimum effort**: every story gets at least two Commons searches of its own before it goes under "nothing found": one on the named place, object or document, one on the type or the wider place (the base for a building on it, the town for a street, the aircraft type for one aircraft), and the "nothing found" line says what the two searches were. A search run for one story does not count for another, even in a cluster of stories about the same subject. A batch of 25 stories takes 40 to 80 fetches; a batch finished in fewer than 25 is under-searched and the writer sends it back. Work through the batch in order, one story at a time, and do not skip a story because an earlier one took long.
+### Hard rules
+- **Honest captions.** One or two plain sentences: what the photograph shows and when, then how it relates to the story ("the account is told of ..."). Never state that the story happened. A picture that is not of the very thing, place, document, person or subject of the story is a stand-in: set `"stand_in": true` and say in the caption what it really shows and that it stands in, using the words "stands in for". An artwork of the story's own subject is not a stand-in; a later artist's picture says who made it and when. No em dashes.
+- **Stand-ins are free-licensed only, never show an identifiable face, and are never kind `person`.**
+- **People.** Kind `person` needs a free licence and `independent_tellers` of 2 or more, or the person shown among `tellers`; put their person id in `person` (a file name in `data/people/`, without `.json`; if they have none, their name). Only someone the story itself is about, and only where the story does not accuse them of a crime or wrongdoing. For any other kind, no recognisable living person's face.
+- **Never**: the scene, victim or grave of a death, or a photograph taken in connection with one (several stories concern deaths: use the person's field of work, a document or an instrument); an AI-generated, digitally faked or altered image, or a claimed UFO or alien photograph presented as real (Commons has some: read the file's description and categories); an image of a real person in a made-up situation.
+- **Licence.** `free`: public domain, CC0, CC BY, CC BY-SA, US government work. `fair-use` only on rungs 1 and 2 when nothing free exists (a book cover, a document scan, a press image of the very object). Copy the licence as the source states it; a file whose licence you did not see is not returned.
+- **Format.** JPEG or PNG (not SVG, TIFF, PDF, WebP), at least about 600 px on the long side, no borders of text or watermarks. A file you have not opened the description page or imageinfo of is not returned: file names from memory are often wrong.
 
-**One file, several stories**: a photograph that fits several stories of the batch (the same town for three accounts set there, the same hearing for two claims made at it) is returned once per story, one entry per owner with its own caption. Variety beats repetition when it is an improvement: a story with its own object or spot (a drilling rig for a drilling account on a ranch, the gate for an account at the gate) gets that rather than the general view the others share.
+### Searching
+Wikimedia Commons first, through WebFetch:
+- search: `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=<words>&srnamespace=6&srlimit=20&format=json`, or `https://commons.wikimedia.org/w/index.php?search=<words>&ns6=1`
+- licence, author, date, size: `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url|mime|size&titles=File:<name>&format=json` (several titles joined with `|`)
+- the images of the Wikipedia article on the subject; Commons categories.
+Then NASA, NARA, Library of Congress, DVIDS, government sites, Google Patents, archive.org. WebSearch is a shared, limited resource: your prompt says how many calls the batch may spend (none unless it says so), for a story whose subject you cannot name or place otherwise. If a site throttles you, go on with another story and come back.
+You cannot see pixels: judge a picture by its description, title and categories, and say `"doubt"` where you are unsure what it looks like.
 
-**Not returned**: a picture of a disaster, a death or a victim beside a claim about it (a tsunami's devastation next to a claimed premonition of it; the scene of a death). A place a story does not itself name: the batch entry's own text (`plain`, `summary`, `place_text`, `claims`) names the place or object, never a related article's.
-
-**Manifest**: a JSON list, one entry per picture, exactly these fields:
-```json
-[
-  {
-    "owner": "<story id from the batch>",
-    "kind": "object" | "place-then" | "place-now" | "person",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/<File name without the File: prefix, spaces as underscores>?width=1280",
-    "source": "https://commons.wikimedia.org/wiki/File:<File name>",
-    "licence": "<the licence as the source states it>",
-    "licence_kind": "free" | "fair-use",
-    "credit": "<author or holder as the source states it>",
-    "caption": "<one sentence: what the photograph shows and when, and how it relates to the story, with no claim that the story is true>",
-    "date": "<YYYY, YYYY-MM or YYYY-MM-DD when the source gives it; omit the field otherwise>"
-  }
-]
-```
-For a Commons file, `image_url` is always the `Special:FilePath/...?width=1280` form (`?width=480` for fair use), and `source` the `File:` page. `credit` is the file page's Artist field as it stands, or its Source field when Artist is empty (a US government work names the agency there); never your own wording, and a file with neither is not returned. For another host, `image_url` is the direct JPEG or PNG and `source` the page it is on. A file that is not a JPEG or PNG (a PDF, a TIFF, an SVG) is not returned. The caption is in the project's voice: plain, factual, the year named, "the 1967 account is told from a facility of this kind" rather than "where the UFO disabled the missiles".
-
-**How many**: for a well-attested story up to three pictures (an object and a place-then are the best pair), for a told-by-several story one, two when both are strong, for a told-once story (the batch entry's `tier`) at most one, and only a specific object or place the story names. Quality over count: a story whose subject has no picture (a theory, a conversation, a claim with no place or object) is listed under "nothing found" with a short reason, not given a generic picture of the sky. A picture of a named object or place from another decade is fine when the caption says so.
-
-**Answer**: the manifest as one fenced JSON block, then "Nothing found:" with the ids and one line each, then "Searches used: N" (WebSearch calls). No other text.
+### Answer
+One fenced JSON block, a list with one object per story in batch order:
+{"story": "<id>", "pick": {E}, "alternate": {E}, "doubt": "<optional, one line>"}
+where E is
+{"owner": "<story id>", "kind": "object" | "place-then" | "place-now" | "person" | "artwork", "image_url": "...", "source": "...", "licence": "...", "licence_kind": "free" | "fair-use", "credit": "...", "caption": "...", "date": "YYYY or YYYY-MM or YYYY-MM-DD, only when the source gives it", "person": "only for kind person", "stand_in": true (only for a stand-in, else left out)}
+`object` covers documents, craft, buildings and instruments. `artwork` is a painting, engraving, relief, sculpture or illumination that depicts the story's subject.
+For a Commons file `image_url` is `https://commons.wikimedia.org/wiki/Special:FilePath/<File_name_with_underscores>?width=1280` (`?width=480` for fair use) and `source` is `https://commons.wikimedia.org/wiki/File:<File_name>`; percent-encode special characters. For another host, `image_url` is the direct file and `source` the page it is on. `credit` is the Artist field as it stands, else the Source field.
+A range or a decade goes into the caption in words, never into `date`.
+After the block, two lines: `Stand-ins: N of M`, and `WebSearch calls: N`.
 
 ## State
 

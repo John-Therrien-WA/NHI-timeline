@@ -246,6 +246,7 @@ body.panel-open #panel { transform: none; }
 .imgstrip.one img { height: auto; max-height: 280px; }
 .imgstrip figcaption { padding: 6px 9px 2px; font-size: 12px; color: #c4cbe0; }
 .imgstrip .ik { color: var(--dim); text-transform: uppercase; letter-spacing: 0.05em; font-size: 10.5px; }
+.imgstrip .ik.standin { color: var(--hl); }
 .imgstrip .credit { padding: 0 9px 7px; font-size: 11px; }
 .imgstrip .credit a { color: var(--dim); }
 .imgstrip .fair .credit a { color: var(--hl); }

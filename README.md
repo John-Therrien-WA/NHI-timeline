@@ -51,7 +51,7 @@ The images stage downloads with a descriptive User-Agent and resizes in memory w
 stops the run with its name (`CLAUDE.md`, Working here, says what to do); the run is
 idempotent, so the images already added are kept. Its manifest is a
 JSON list of `{ "owner", "kind", "image_url", "source", "licence", "licence_kind", "credit",
-"caption", "date"? }` (`schema.md`, Images); an image already held is kept, so a manifest can be run
+"caption", "date"?, "person"?, "lead"?, "stand_in"? }` (`schema.md`, Images); an image already held is kept, so a manifest can be run
 again.
 
 To publish the page: it is a private artifact (its URL is `app.json`'s `artifact`,

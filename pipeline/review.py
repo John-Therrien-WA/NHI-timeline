@@ -126,7 +126,7 @@ def upfirst(s: str) -> str:
 
 def figure(d: Data, b: dict, where: str, cls: str = "pic") -> str:
     meta = [f"Credit: {esc(b['credit'])}.", f"Licence: {esc(b['licence'])} ({esc(b['licence_kind'])})."]
-    extra = [esc(b["kind"])] + ([esc(b["date"])] if b.get("date") else []) + ([f"shows {esc(b['person'])}"] if b.get("person") else [])
+    extra = (["stand-in"] if b.get("stand_in") else []) + [esc(b["kind"])] + ([esc(b["date"])] if b.get("date") else []) + ([f"shows {esc(b['person'])}"] if b.get("person") else [])
     return (f'<figure class="{cls}"><img src="{d.data_uri(b, where)}" alt="{esc(b["caption"])}" loading="lazy">'
             f'<figcaption><span class="cap">{esc(b["caption"])}</span> '
             f'<span class="meta">{" ".join(meta)} {upfirst(", ".join(extra))}. {link(b.get("source"), "Source")}</span></figcaption></figure>')

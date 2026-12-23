@@ -11,14 +11,14 @@
   "tellings": [
     {
       "episode": "yAvD5UTziTo",
-      "from_s": 11148.0,
+      "from_s": 11151.0,
       "to_s": 11162.0,
       "teller": "john-blitch",
-      "quote": "what did they do with\nTerry and Toby split them reassign them\nyou can't talk to each other what what\ndo they do with with Mario woods and\nMichael Johnson same thing",
+      "quote": "split them reassign them you can't talk to each other what what do they do with with Mario woods and Michael Johnson same thing",
       "kind": "researcher",
       "cites": [
         "terry",
-        "toby",
+        "terry-lovelace-s-partner",
         "mario-woods",
         "michael-johnson"
       ],
@@ -51,5 +51,6 @@
   },
   "attestation": 0.25,
   "tier": "told-once",
-  "plain": "When two servicemen have a strange encounter together, the US military is said to separate them, send them to different posts and tell them not to talk to each other. John Blitch, a scientist who worked for DARPA, the Pentagon's advanced research agency, and who says he was himself abducted by an alien, tells Michels this happened to two men he calls Terry and Toby, and that it was the \"same thing\" with another pair, Mario Woods and Michael Johnson. He is summarising other people's cases here, and the point of the comparison is that it would suggest a standard way of keeping witnesses quiet."
+  "plain": "When two servicemen have a strange encounter together, the US military is said to separate them, send them to different posts and tell them not to talk to each other. John Blitch, a scientist who worked for DARPA, the Pentagon's advanced research agency, and who says he was himself abducted by an alien, tells Michels this happened to a man he calls Terry and his partner, and that it was the \"same thing\" with another pair, Mario Woods and Michael Johnson. He is summarising other people's cases here, and the point of the comparison is that it would suggest a standard way of keeping witnesses quiet.",
+  "plain_by": "hand"
 }

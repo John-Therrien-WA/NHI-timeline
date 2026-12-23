@@ -21,17 +21,17 @@
     },
     {
       "episode": "wT5-hXWIkzM",
-      "from_s": 1767.0,
+      "from_s": 1769.0,
       "to_s": 1778.0,
       "teller": "jesse-michels",
-      "quote": "I have a mentor named John Valentino who helped run the Princeton parapsychology lab pair under Bob John",
+      "quote": "who helped run the Princeton parapsychology lab pair under Bob John",
       "kind": "secondhand",
       "cites": [
-        "john-valentino",
+        "anonymous-friend-who-helped-run-the-pear",
         "bob-john"
       ],
       "documents": [],
-      "difference": "Names the mentor as John Valentino, working under Bob Jahn, and stresses the effect of the observer's coherence rather than the rebound effect.",
+      "difference": "Says the mentor worked under Bob Jahn, and stresses the effect of the observer's coherence rather than the rebound effect.",
       "link_reason": "Both describe the random event generator experiments at Princeton's PEAR lab run by the host's mentor, as Michels relays them.",
       "as_told": {
         "title": "Princeton PEAR lab random event generator and the observer's coherence",
@@ -108,5 +108,6 @@
   },
   "attestation": 0.5,
   "tier": "told-once",
-  "plain": "A Princeton lab that studied anomalies, known as PEAR, ran experiments on whether people's minds could nudge random event generators, machines that put out random numbers, and found what Michels calls a \"rebound effect.\" Michels tells this from a mentor, John Valentino, who he says helped run the lab under Bob Jahn. In other episodes he calls it a \"skewing effect\" backed by plenty of evidence, or puts the stress on how focused, or coherent, the observer is. If true, it would mean the mind can affect physical events."
+  "plain": "A Princeton lab that studied anomalies, known as PEAR, ran experiments on whether people's minds could nudge random event generators, machines that put out random numbers, and found what Michels calls a \"rebound effect.\" Michels tells this from a mentor who he says helped run the lab under Bob Jahn. In other episodes he calls it a \"skewing effect\" backed by plenty of evidence, or puts the stress on how focused, or coherent, the observer is. If true, it would mean the mind can affect physical events.",
+  "plain_by": "hand"
 }

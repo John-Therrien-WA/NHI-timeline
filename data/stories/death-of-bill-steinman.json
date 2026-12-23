@@ -4,7 +4,7 @@
   "era": null,
   "years": null,
   "place": null,
-  "place_text": "near Goodyear, Arizona",
+  "place_text": "Arizona",
   "coordinates": null,
   "kind": "testimony",
   "claims": [],
@@ -12,12 +12,12 @@
     {
       "episode": "OZ_oCpKYQJ0",
       "from_s": 5259.0,
-      "to_s": 5265.0,
+      "to_s": 5264.0,
       "teller": "scott-ramsey",
-      "quote": "He died in January a couple years ago. Massive heart attack. Sheila was in the kitchen.",
+      "quote": "He died in January a couple years ago. Massive heart attack.",
       "kind": "secondhand",
       "cites": [
-        "sheila-steinman"
+        "bill-steinman-s-wife"
       ],
       "documents": []
     }
@@ -48,5 +48,6 @@
   },
   "attestation": 0.5,
   "tier": "told-once",
-  "plain": "A man named Bill Steinman died of a massive heart attack one January a few years back, near Goodyear, Arizona, while Sheila Steinman was in the kitchen. Scott Ramsey, a researcher of a claimed crash with alien bodies, tells Michels this as what Sheila Steinman told him."
+  "plain": "A man named Bill Steinman died of a massive heart attack one January a few years back at home in Arizona. Scott Ramsey, a researcher of a claimed crash with alien bodies, tells Michels this as what the widow told him.",
+  "plain_by": "hand"
 }

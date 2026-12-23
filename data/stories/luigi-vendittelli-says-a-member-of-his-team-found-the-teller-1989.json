@@ -1,0 +1,58 @@
+{
+  "id": "luigi-vendittelli-says-a-member-of-his-team-found-the-teller-1989",
+  "title": "Luigi Vendittelli says a member of his team found the teller tape for the documentary",
+  "era": "cold-war-late",
+  "years": {
+    "from": 1989,
+    "to": 1989
+  },
+  "place": "las-vegas-nv",
+  "place_text": "Las Vegas, Nevada",
+  "coordinates": null,
+  "kind": "document",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "d9tdJ2SkBKQ",
+      "from_s": 11753.0,
+      "to_s": 11757.0,
+      "teller": "luigi-vendittelli",
+      "quote": "We wouldn't have found the teller tape if it wasn't",
+      "kind": "firsthand",
+      "cites": [
+        "a-member-of-luigi-vendittelli-s-team"
+      ],
+      "documents": [
+        "teller-tape"
+      ]
+    }
+  ],
+  "related": [],
+  "tags": [],
+  "score": 2.5,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 1,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 0,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "firsthand",
+    "tellers": [
+      "luigi-vendittelli"
+    ],
+    "episodes": [
+      "d9tdJ2SkBKQ"
+    ]
+  },
+  "attestation": 1.25,
+  "tier": "told-once",
+  "plain": "A key piece of evidence for a documentary about Bob Lazar, the man at the center of a well-known 1989 Las Vegas UFO story, was a recording called the teller tape, and it surfaced only because a woman on the team found it. The researcher Luigi Vendittelli, who worked on the project, tells Michels they \"wouldn't have found the teller tape\" without her.",
+  "plain_by": "hand"
+}

@@ -14,13 +14,13 @@
   "tellings": [
     {
       "episode": "rjUdn6FklAU",
-      "from_s": 196.0,
+      "from_s": 199.0,
       "to_s": 211.0,
       "teller": "jesse-michels",
-      "quote": "a fan of the show, shout out Jason Miller, hit us up with a Facebook page, a page just sitting there, and lo and behold, it was for a 70some yearear-old Michael Johnson living in South Carolina",
+      "quote": "hit us up with a Facebook page, a page just sitting there, and lo and behold, it was for a 70some yearear-old Michael Johnson living in South Carolina",
       "kind": "host",
       "cites": [
-        "jason-miller"
+        "a-fan-of-the-show"
       ],
       "documents": [
         "michael-johnson-facebook-page"
@@ -53,5 +53,6 @@
   },
   "attestation": 0.35,
   "tier": "told-once",
-  "plain": "While trying to find Air Force veterans who say they were taken by aliens about 50 years ago, Michels' team was sent a Facebook page by a fan named Jason Miller, and it belonged to a man in his seventies named Michael Johnson living in South Carolina. Michels tells this himself in the episode where the veterans meet again. In his telling, that page is how the reunion came about."
+  "plain": "While trying to find Air Force veterans who say they were taken by aliens about 50 years ago, Michels' team was sent a Facebook page by a fan of the show, and it belonged to a man in his seventies named Michael Johnson living in South Carolina. Michels tells this himself in the episode where the veterans meet again. In his telling, that page is how the reunion came about.",
+  "plain_by": "hand"
 }

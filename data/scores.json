@@ -1,5 +1,5 @@
 {
-  "computed": "2026-12-22",
+  "computed": "2026-12-23",
   "weights": {
     "firsthand": 1.0,
     "official": 0.8,
@@ -20,12 +20,12 @@
   "tiers": {
     "well-attested": 367,
     "told-by-several": 154,
-    "told-once": 6123
+    "told-once": 6122
   },
   "counts": {
-    "stories": 6644,
-    "tellings": 9586,
-    "independent_tellers": 7302,
+    "stories": 6643,
+    "tellings": 9585,
+    "independent_tellers": 7301,
     "repetitions": 352,
     "documents": 2422,
     "contradicted": 0,
@@ -38,7 +38,7 @@
       "program": 997,
       "reverse-engineering": 156,
       "sighting": 497,
-      "testimony": 1786,
+      "testimony": 1785,
       "theory": 833
     }
   },
@@ -88672,32 +88672,6 @@
           "LpLFWdsIU7M",
           "ScE9FaDy-mE",
           "rjUdn6FklAU"
-        ]
-      }
-    },
-    "lawrence-krauss-inviting-joe-rogan-to-epstein-island": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "kurt-metzger"
-        ],
-        "episodes": [
-          "51N8OxqZIWY"
         ]
       }
     },

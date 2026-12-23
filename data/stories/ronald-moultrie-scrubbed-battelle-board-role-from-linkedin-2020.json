@@ -1,6 +1,6 @@
 {
   "id": "ronald-moultrie-scrubbed-battelle-board-role-from-linkedin-2020",
-  "title": "UAPGerb says Ronald Moultrie deleted his Battelle board role from LinkedIn",
+  "title": "Michels, citing UAPGerb, says Ronald Moultrie deleted his Battelle board role from LinkedIn",
   "era": "disclosure",
   "years": {
     "from": 2020,
@@ -16,12 +16,11 @@
       "episode": "u7g5Sn1DJF4",
       "from_s": 8339.0,
       "to_s": 8352.0,
-      "teller": "uapgerb",
+      "teller": "jesse-michels",
       "quote": "Ronald Moltry uh you know the basically created the opaces under which Arrow was created also uh was board director of Battel Memorial Institute and and deleted that off his LinkedIn.",
-      "kind": "researcher",
+      "kind": "host",
       "cites": [
-        "ronald-moultrie",
-        "jesse-michels"
+        "uapgerb"
       ],
       "documents": [
         "ronald-moultrie-linkedin-profile"
@@ -56,7 +55,7 @@
     }
   ],
   "tags": [],
-  "score": 1.0,
+  "score": 0.7,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -64,21 +63,22 @@
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 1,
-    "host": 0,
+    "researcher": 0,
+    "host": 1,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "researcher",
+    "strongest_kind": "host",
     "tellers": [
-      "uapgerb"
+      "jesse-michels"
     ],
     "episodes": [
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.35,
   "tier": "told-once",
-  "plain": "Ronald Moultrie, a former top Pentagon intelligence official under whose authority AARO, the Pentagon's current office for investigating UFO reports, was set up, is said to have also sat on the board of the Battelle Memorial Institute, a large private research organisation that works for the government, and to have deleted that role from his LinkedIn profile. The online researcher UAPGerb points this out to Michels from his own digging, naming no other source than the profile itself. He raises it because it would tie the man behind the official investigation to a contractor some suspect of secret work."
+  "plain": "Michels says that Ronald Moultrie, a former top Pentagon intelligence official under whom AARO, the Pentagon's office for investigating UFO reports, was set up, was also on the board of the Battelle Memorial Institute, a large private research organisation that works for the government, and that he deleted that role from his LinkedIn profile. He credits this to a video by the online researcher UAPGerb, who is his guest and agrees. It is raised because it would tie the man behind the official investigation to a contractor some suspect of secret work.",
+  "plain_by": "hand"
 }

@@ -18,7 +18,7 @@
       "to_s": 5465.0,
       "teller": "daniel-sheehan",
       "quote": "Well, it was Bailey. It was Bailey himself because Bailey, it turns out, was on index 4 for the agency.",
-      "kind": "firsthand",
+      "kind": "secondhand",
       "cites": [
         "f-lee-bailey",
         "james-mccord"
@@ -60,21 +60,21 @@
     }
   ],
   "tags": [],
-  "score": 2.0,
+  "score": 1.0,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 1,
+    "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "firsthand",
+    "strongest_kind": "secondhand",
     "tellers": [
       "daniel-sheehan"
     ],
@@ -83,7 +83,8 @@
       "C4rSj5Aum7w"
     ]
   },
-  "attestation": 1.0,
+  "attestation": 0.5,
   "tier": "told-once",
-  "plain": "In 1973, when James McCord, one of the men arrested in the Watergate break-in, was in legal trouble, the famous defence lawyer F. Lee Bailey was secretly on what the lawyer Dan Sheehan calls the CIA's \"index 4\", according to Sheehan. In one telling, Sheehan says he learned this first-hand at the time; in another, he credits two people he names as Andy Toney and William Johnstone Taylor, and adds that Bailey was one of four lawyers the CIA kept on retainer. If true, it would mean the CIA had its own man close to McCord's defence."
+  "plain": "In 1973, when James McCord, one of the men arrested in the Watergate break-in, was in legal trouble, the famous defence lawyer F. Lee Bailey was secretly on what the lawyer Dan Sheehan calls the CIA's \"index 4\", according to Sheehan. Sheehan, who worked on the case with Bailey, says it only came out later: \"none of us knew it in the office.\" In another telling he credits two people he names as Andy Toney and William Johnstone Taylor, and adds that Bailey was one of four lawyers the CIA kept on retainer. If true, it would mean the CIA had its own man close to McCord's defence.",
+  "plain_by": "hand"
 }

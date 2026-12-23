@@ -16,9 +16,9 @@
       "episode": "C4rSj5Aum7w",
       "from_s": 4877.0,
       "to_s": 4882.0,
-      "teller": "jesse-michels",
+      "teller": "daniel-sheehan",
       "quote": "And he tried to place the call. He asked for the telephone call to Nag Nags Head.",
-      "kind": "host",
+      "kind": "researcher",
       "cites": [
         "lee-harvey-oswald"
       ],
@@ -38,7 +38,7 @@
     }
   ],
   "tags": [],
-  "score": 0.2,
+  "score": 0.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -46,21 +46,22 @@
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 0,
-    "host": 1,
+    "researcher": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "researcher",
     "tellers": [
-      "jesse-michels"
+      "daniel-sheehan"
     ],
     "episodes": [
       "C4rSj5Aum7w"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 0.25,
   "tier": "told-once",
-  "plain": "In Dallas in 1963, around the time of the Kennedy assassination, Lee Harvey Oswald is said to have asked to place a telephone call to Nags Head and tried to get it through. Michels tells this himself, citing no source beyond Oswald's own request, in an episode with the lawyer Danny Sheehan that links UFOs to the Kennedy killing. He raises it as a clue to whom Oswald might have been connected with."
+  "plain": "In Dallas in 1963, after his arrest for the Kennedy assassination, Lee Harvey Oswald is said to have asked to place a telephone call to Nags Head and tried to get it through. The lawyer Danny Sheehan tells Michels this in an episode that links UFOs to the Kennedy killing. He calls Nags Head \"the whole operation where he was dipped\", and takes the call as a sign that Oswald was no stranger to the people behind the killing.",
+  "plain_by": "hand"
 }

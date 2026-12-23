@@ -13,11 +13,10 @@
       "episode": "1f16VvXaSSE",
       "from_s": 2405.0,
       "to_s": 2422.0,
-      "teller": "jesse-michels",
+      "teller": "walter-kirn",
       "quote": "and I said to him who among all the people in society is keeping this secret who sits a top the Pyramid of classified information he said Dick Cheney",
       "kind": "secondhand",
       "cites": [
-        "walter-kirn",
         "david-grusch",
         "dick-cheney"
       ],
@@ -97,24 +96,23 @@
   ],
   "related": [],
   "tags": [],
-  "score": 2.0,
+  "score": 1.0,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 2,
+    "secondhand": 1,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
-    "repetitions": 0,
+    "repetitions": 2,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
-      "jesse-michels",
-      "uapgerb"
+      "walter-kirn"
     ],
     "episodes": [
       "1f16VvXaSSE",
@@ -123,7 +121,8 @@
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 1.0,
-  "tier": "told-by-several",
-  "plain": "The former vice president Dick Cheney is said to have sat at the top of the pyramid of UFO secrecy, as gatekeeper of the long-running secret UFO programmes. The chain is second hand: the journalist Walter Kirn says the whistleblower David Grusch told him so, after Michels introduced the two. Michels tells it several times, once recalling asking who \"sits atop the pyramid of classified information\" and being told \"Dick Cheney\", and once hedging that Grusch suggested \"someone like\" Cheney. An online researcher who goes by UAPGerb adds that Cheney held the role \"for quite a while\", up to about 2009. If true, it would put the secret in the hands of one of the most powerful men in government."
+  "attestation": 0.5,
+  "tier": "told-once",
+  "plain": "The former vice president Dick Cheney is said to have sat at the top of the pyramid of UFO secrecy, as gatekeeper of the long-running secret UFO programmes. The chain is second hand: the journalist Walter Kirn says the whistleblower David Grusch told him so, after Michels introduced the two. Michels tells it several times. Once he plays Kirn recalling how he asked Grusch who \"sits a top the Pyramid of classified information\" and was told \"Dick Cheney\"; once he hedges that Grusch suggested \"someone like\" Cheney. An online researcher who goes by UAPGerb repeats Kirn's account, that Cheney was head of the pyramid \"for quite a while\", and calls it \"highly likely probably true\". If true, it would put the secret in the hands of one of the most powerful men in government.",
+  "plain_by": "hand"
 }

@@ -1,6 +1,6 @@
 {
   "id": "missing-and-dead-scientists-loureiro-gilmore-mccasland",
-  "title": "Missing and dead scientists: Loureiro, Gilmore, McCasland",
+  "title": "Missing and dead scientists: Loureiro, Grillmair, McCasland",
   "era": null,
   "years": null,
   "place": null,
@@ -18,7 +18,7 @@
       "kind": "host",
       "cites": [
         "nuno-loureiro",
-        "carl-gilmore",
+        "carl-grillmair",
         "neil-mccasland"
       ],
       "documents": []
@@ -50,5 +50,6 @@
   },
   "attestation": 0.1,
   "tier": "told-once",
-  "plain": "People are said to be talking about a run of cases in which scientists and others close to sensitive research have died or gone missing. Michels raises it himself, pointing to a physicist named Nuno Loureiro, who he says \"basically ran MIT's plasma fusion lab\", and the same set of cases includes Carl Gilmore, tied to Caltech, and Neil McCasland, tied to Wright-Patterson, an Air Force base in Ohio. If the cases were connected, it would suggest that some kinds of knowledge are dangerous to hold."
+  "plain": "People are said to be talking about a run of cases in which scientists and others close to sensitive research have died or gone missing. Michels raises it himself, pointing to a physicist named Nuno Loureiro, who he says \"basically ran MIT's plasma fusion lab\", and the same set of cases includes Carl Grillmair, an astronomer at Caltech, and Neil McCasland, tied to Wright-Patterson, an Air Force base in Ohio. He calls each case \"extremely significant\" on its own, but says he cannot say with confidence that such cases have become more frequent.",
+  "plain_by": "hand"
 }

@@ -18,16 +18,16 @@
   "median_floor": 0.5,
   "median_attestation": 0.5,
   "tiers": {
-    "well-attested": 367,
-    "told-by-several": 154,
-    "told-once": 6122
+    "well-attested": 351,
+    "told-by-several": 152,
+    "told-once": 6140
   },
   "counts": {
     "stories": 6643,
     "tellings": 9585,
-    "independent_tellers": 7301,
-    "repetitions": 352,
-    "documents": 2422,
+    "independent_tellers": 7282,
+    "repetitions": 354,
+    "documents": 2421,
     "contradicted": 0,
     "by_kind": {
       "cosmology": 128,
@@ -966,7 +966,7 @@
         "contradicted": false,
         "strongest_kind": "official",
         "tellers": [
-          "bob-maguire",
+          "bob-mcgwier",
           "jesse-michels",
           "john-brandenburg",
           "karl-nell"
@@ -1241,7 +1241,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -1609,7 +1609,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -5960,7 +5960,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -6774,7 +6774,7 @@
         "contradicted": false,
         "strongest_kind": "host",
         "tellers": [
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -7386,7 +7386,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -8681,7 +8681,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -8707,7 +8707,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -10123,7 +10123,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -10149,7 +10149,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -10201,7 +10201,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -12177,7 +12177,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -13639,7 +13639,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -14276,7 +14276,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -14781,26 +14781,25 @@
       }
     },
     "autopsy-on-a-soldier-likely-wounded-by-an-alien-being-1996": {
-      "attestation": 1.5,
-      "score": 3.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 1,
+        "secondhand": 0,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
-        "repetitions": 0,
+        "repetitions": 1,
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu",
-          "jesse-michels"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -14982,7 +14981,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan",
+          "jeremy-riss",
           "jesse-michels"
         ],
         "episodes": [
@@ -15334,7 +15333,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -15360,7 +15359,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -15386,7 +15385,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -15412,7 +15411,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -16923,7 +16922,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -18466,7 +18465,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -18754,7 +18753,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -19344,32 +19343,6 @@
         ],
         "episodes": [
           "1sxmSMzqnmA"
-        ]
-      }
-    },
-    "bill-richardson-siphoning-us-nuclear-secrets-1990": {
-      "attestation": 0.1,
-      "score": 0.2,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "d9tdJ2SkBKQ"
         ]
       }
     },
@@ -21198,7 +21171,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -21534,26 +21507,25 @@
       }
     },
     "bob-maguire-measures-his-girlfriend-s-implant-with-an-rf-det": {
-      "attestation": 1.1,
-      "score": 2.2,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
         "researcher": 0,
-        "host": 1,
+        "host": 0,
         "documents": 0,
         "credited_documents": 0,
-        "repetitions": 0,
+        "repetitions": 1,
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-mcgwier",
-          "jesse-michels"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ",
@@ -22511,7 +22483,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -24352,7 +24324,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -24745,7 +24717,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -25591,7 +25563,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -25625,25 +25597,24 @@
       }
     },
     "c-d-jackson-released-the-zapruder-film-with-frames-missing-1963": {
-      "attestation": 0.6,
-      "score": 1.2,
-      "tier": "well-attested",
+      "attestation": 0.35,
+      "score": 0.7,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 1,
+        "researcher": 0,
         "host": 1,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "researcher",
+        "strongest_kind": "host",
         "tellers": [
-          "jeremy-riss",
           "jesse-michels"
         ],
         "episodes": [
@@ -26036,7 +26007,7 @@
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
-        "repetitions": 2,
+        "repetitions": 1,
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
@@ -26492,12 +26463,12 @@
       }
     },
     "caretaker-tom-lewis-collapses-during-drilling-as-the-1-6-ghz-2025": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -26510,8 +26481,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "brandon-fugal",
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -26889,7 +26859,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu",
+          "armando-fortunato",
           "carlos-de-souza"
         ],
         "episodes": [
@@ -27866,7 +27836,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire",
+          "bob-mcgwier",
           "eric-weinstein"
         ],
         "episodes": [
@@ -28590,7 +28560,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -28643,7 +28613,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -28695,7 +28665,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -28955,7 +28925,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -29319,7 +29289,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -29855,32 +29825,6 @@
         "episodes": [
           "fyX8V1XXmQM",
           "kRO5jOa06Qw"
-        ]
-      }
-    },
-    "chris-mellon-says-disclosure-green-light-continued-after-cli-2016": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "grant-cameron"
-        ],
-        "episodes": [
-          "fpUa3xJN64Q"
         ]
       }
     },
@@ -30587,7 +30531,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -31206,26 +31150,25 @@
       }
     },
     "cigar-shaped-object-in-distress-seen-by-farmers-over-varginh-1996": {
-      "attestation": 1.25,
-      "score": 2.5,
-      "tier": "well-attested",
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 2,
+        "secondhand": 1,
         "researcher": 0,
         "host": 0,
         "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
+        "credited_documents": 0,
+        "repetitions": 1,
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ahmed-foratu",
-          "james-fox"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc",
@@ -32613,7 +32556,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -35381,7 +35324,7 @@
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
-        "repetitions": 5,
+        "repetitions": 4,
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
@@ -35506,7 +35449,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -37162,7 +37105,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -39044,7 +38987,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -39230,7 +39173,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -39860,7 +39803,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -40950,26 +40893,25 @@
       }
     },
     "dick-cheney-at-the-top-of-the-secrecy-pyramid": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-by-several",
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 2,
+        "secondhand": 1,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
-        "repetitions": 0,
+        "repetitions": 2,
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "jesse-michels",
-          "uapgerb"
+          "walter-kirn"
         ],
         "episodes": [
           "1f16VvXaSSE",
@@ -42393,7 +42335,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -43874,7 +43816,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -44056,7 +43998,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -48355,7 +48297,7 @@
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
-        "repetitions": 2,
+        "repetitions": 1,
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
@@ -49081,6 +49023,32 @@
         ],
         "episodes": [
           "M6tnYsvAD8g"
+        ]
+      }
+    },
+    "epstein-near-los-alamos-richardson-and-us-nuclear-secrets-1990": {
+      "attestation": 0.1,
+      "score": 0.2,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 1,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "host",
+        "tellers": [
+          "jesse-michels"
+        ],
+        "episodes": [
+          "d9tdJ2SkBKQ"
         ]
       }
     },
@@ -50658,7 +50626,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -51349,23 +51317,23 @@
       }
     },
     "f-lee-bailey-on-the-cia-s-index-4-during-the-mccord-case-1973": {
-      "attestation": 1.0,
-      "score": 2.0,
+      "attestation": 0.5,
+      "score": 1.0,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
-        "firsthand": 1,
+        "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 0,
+        "secondhand": 1,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "firsthand",
+        "strongest_kind": "secondhand",
         "tellers": [
           "daniel-sheehan"
         ],
@@ -52089,32 +52057,6 @@
         ]
       }
     },
-    "father-s-racehorse-fixing-overheard-as-a-child-1970": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "bob-lazar"
-        ],
-        "episodes": [
-          "d9tdJ2SkBKQ"
-        ]
-      }
-    },
     "father-s-ship-crew-sees-an-object-leave-the-water": {
       "attestation": 0.5,
       "score": 1.0,
@@ -52693,7 +52635,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -56220,7 +56162,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -57033,7 +56975,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -57349,7 +57291,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -57765,7 +57707,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -61603,7 +61545,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -62237,7 +62179,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -62375,17 +62317,17 @@
       }
     },
     "gordon-cooper-visits-puharich-s-ossining-lab-1970": {
-      "attestation": 0.75,
-      "score": 1.5,
-      "tier": "well-attested",
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
@@ -62393,8 +62335,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "greg-malatzi",
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -63423,6 +63364,32 @@
         ]
       }
     },
+    "grant-cameron-told-disclosure-green-light-continued-after-cl-2016": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "grant-cameron"
+        ],
+        "episodes": [
+          "fpUa3xJN64Q"
+        ]
+      }
+    },
     "grant-files-47-foias-at-midnight-on-january-20-2026": {
       "attestation": 1.25,
       "score": 2.5,
@@ -63598,7 +63565,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -63936,7 +63903,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -65017,7 +64984,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -65122,7 +65089,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -66641,7 +66608,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -68908,7 +68875,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -72538,7 +72505,7 @@
         "contradicted": false,
         "strongest_kind": "official",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -73530,7 +73497,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -74302,12 +74269,12 @@
       }
     },
     "implant-tracking-patent": {
-      "attestation": 2.5,
-      "score": 5.0,
-      "tier": "well-attested",
+      "attestation": 1.5,
+      "score": 3.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -74320,7 +74287,6 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire",
           "bob-mcgwier"
         ],
         "episodes": [
@@ -77081,7 +77047,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -77162,8 +77128,8 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jesse-michels",
-          "unnamed-guest"
+          "greg-malatzi",
+          "jesse-michels"
         ],
         "episodes": [
           "2-GeTxXi670",
@@ -77536,7 +77502,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -77614,7 +77580,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -78549,7 +78515,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -78601,7 +78567,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -80191,7 +80157,7 @@
         "strongest_kind": "secondhand",
         "tellers": [
           "jason-simosa",
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0",
@@ -82307,7 +82273,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -83834,7 +83800,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -83913,7 +83879,7 @@
         "strongest_kind": "firsthand",
         "tellers": [
           "jesse-michels",
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "C_Na1tI5qpw",
@@ -85168,7 +85134,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -85485,7 +85451,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kurt-metzger"
+          "unidentified-guest"
         ],
         "episodes": [
           "51N8OxqZIWY"
@@ -86299,7 +86265,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -87305,17 +87271,17 @@
       }
     },
     "lab-nine-tapes-of-remote-viewing-targets-like-the-kremlin-1970": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "well-attested",
+      "attestation": 0.75,
+      "score": 1.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 2,
@@ -87323,8 +87289,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "greg-malatzi",
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -88294,7 +88259,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -89484,7 +89449,7 @@
         "contradicted": false,
         "strongest_kind": "host",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -90745,7 +90710,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -90875,7 +90840,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -91126,7 +91091,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -94549,7 +94514,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -97461,32 +97426,6 @@
         ]
       }
     },
-    "mary-k-sturdivant-as-lockheed-insider-who-helped-kill-kona-b-2006": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "uapgerb"
-        ],
-        "episodes": [
-          "u7g5Sn1DJF4"
-        ]
-      }
-    },
     "mary-magdalene-lands-at-marseille-merovingian-bloodline": {
       "attestation": 0.25,
       "score": 0.5,
@@ -99300,7 +99239,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -99568,12 +99507,12 @@
       }
     },
     "meeting-the-virgin-mary-in-a-paris-hotel-on-a-cia-work-trip-1998": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -99586,7 +99525,6 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson",
           "rolf-mowatt-larssen"
         ],
         "episodes": [
@@ -100268,7 +100206,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -100357,12 +100295,12 @@
       }
     },
     "metal-bb-blown-out-of-nose-1964": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -100375,8 +100313,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "richard-barth",
-          "unidentified-speaker"
+          "richard-barth"
         ],
         "episodes": [
           "Qe8br8yYEDM"
@@ -102827,7 +102764,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -103587,7 +103524,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -104452,7 +104389,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -104478,7 +104415,7 @@
         "contradicted": false,
         "strongest_kind": "host",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -104712,7 +104649,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -105420,8 +105357,8 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "unidentified-woman-in-the-video-billed-a",
-          "unnamed-guest"
+          "greg-malatzi",
+          "unidentified-woman-in-the-video-billed-a"
         ],
         "episodes": [
           "2-GeTxXi670",
@@ -106232,7 +106169,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -106312,7 +106249,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -107024,7 +106961,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -110141,7 +110078,7 @@
         "strongest_kind": "secondhand",
         "tellers": [
           "jesse-michels",
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -111804,7 +111741,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -112430,7 +112367,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kurt-metzger"
+          "unidentified-guest"
         ],
         "episodes": [
           "51N8OxqZIWY"
@@ -112755,7 +112692,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence",
+          "brandon-fugal",
           "jesse-michels"
         ],
         "episodes": [
@@ -113619,7 +113556,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -113809,17 +113746,17 @@
       }
     },
     "oliver-reiser-s-tone-theory-and-letters-with-puharich-1960": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "well-attested",
+      "attestation": 0.75,
+      "score": 1.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 2,
@@ -113827,8 +113764,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "greg-malatzi",
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670",
@@ -114671,7 +114607,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire",
+          "bob-mcgwier",
           "jesse-michels"
         ],
         "episodes": [
@@ -115153,17 +115089,17 @@
       }
     },
     "osap-at-skinwalker-ranch-and-the-hitchhiker-effect-2007": {
-      "attestation": 2.6,
-      "score": 5.2,
+      "attestation": 2.35,
+      "score": 4.7,
       "tier": "well-attested",
       "profile": {
-        "independent_tellers": 4,
+        "independent_tellers": 3,
         "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 1,
-        "researcher": 1,
+        "researcher": 0,
         "host": 1,
         "documents": 0,
         "credited_documents": 3,
@@ -115172,7 +115108,6 @@
         "strongest_kind": "firsthand",
         "tellers": [
           "brandon-fugal",
-          "breaks-silence",
           "jesse-michels",
           "tim-gallaudet"
         ],
@@ -115416,7 +115351,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -115476,8 +115411,8 @@
       }
     },
     "oswald-s-attempted-call-to-nags-head-1963": {
-      "attestation": 0.1,
-      "score": 0.2,
+      "attestation": 0.25,
+      "score": 0.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -115486,15 +115421,15 @@
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
+        "researcher": 1,
+        "host": 0,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "host",
+        "strongest_kind": "researcher",
         "tellers": [
-          "jesse-michels"
+          "daniel-sheehan"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -116207,7 +116142,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -117157,12 +117092,12 @@
       }
     },
     "paralysis-a-shimmering-object-golden-symbols-and-a-download": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -117175,8 +117110,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "deep-prasad",
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -118077,7 +118011,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu",
+          "armando-fortunato",
           "dr-armando"
         ],
         "episodes": [
@@ -119108,7 +119042,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -120604,7 +120538,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -122289,7 +122223,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -124345,7 +124279,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -125447,7 +125381,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125577,7 +125511,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125759,7 +125693,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125785,7 +125719,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125811,7 +125745,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125837,7 +125771,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125863,7 +125797,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125889,7 +125823,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -125941,7 +125875,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -126132,7 +126066,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -126315,7 +126249,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -126819,7 +126753,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -126845,7 +126779,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -127850,7 +127784,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -127928,8 +127862,8 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "jesse-michels",
-          "unnamed-guest"
+          "greg-malatzi",
+          "jesse-michels"
         ],
         "episodes": [
           "2-GeTxXi670",
@@ -128453,7 +128387,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -129541,7 +129475,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -129619,7 +129553,7 @@
         "contradicted": false,
         "strongest_kind": "official",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -131270,7 +131204,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -131693,7 +131627,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -132472,6 +132406,32 @@
         ],
         "episodes": [
           "2Xxmguz0GEQ"
+        ]
+      }
+    },
+    "riders-at-lazar-s-home-deciding-who-wins-a-race-1970": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "bob-lazar"
+        ],
+        "episodes": [
+          "d9tdJ2SkBKQ"
         ]
       }
     },
@@ -134506,8 +134466,8 @@
       }
     },
     "ronald-moultrie-scrubbed-battelle-board-role-from-linkedin-2020": {
-      "attestation": 0.5,
-      "score": 1.0,
+      "attestation": 0.35,
+      "score": 0.7,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -134516,15 +134476,15 @@
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
+        "researcher": 0,
+        "host": 1,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "researcher",
+        "strongest_kind": "host",
         "tellers": [
-          "uapgerb"
+          "jesse-michels"
         ],
         "episodes": [
           "u7g5Sn1DJF4"
@@ -135911,7 +135871,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -136776,7 +136736,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -136802,7 +136762,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -136856,7 +136816,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -137068,7 +137028,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -137094,7 +137054,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ",
@@ -137200,7 +137160,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -138336,7 +138296,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -139188,7 +139148,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -140182,7 +140142,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -142675,12 +142635,12 @@
       }
     },
     "silver-disc-above-the-mesa-darts-away-2016": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -142693,8 +142653,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "brandon-fugal",
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "7W7iOt57fOo",
@@ -144165,7 +144124,7 @@
         "strongest_kind": "secondhand",
         "tellers": [
           "jesse-michels",
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0",
@@ -145240,7 +145199,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -145292,7 +145251,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -146861,7 +146820,7 @@
         "strongest_kind": "firsthand",
         "tellers": [
           "jesse-michels",
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "C_Na1tI5qpw",
@@ -147174,7 +147133,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -147400,7 +147359,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -148713,6 +148672,32 @@
         ],
         "episodes": [
           "EzPmG_7WhXc"
+        ]
+      }
+    },
+    "strieber-thought-of-stealing-the-craft": {
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
+        "tellers": [
+          "grant-cameron"
+        ],
+        "episodes": [
+          "fpUa3xJN64Q"
         ]
       }
     },
@@ -150827,7 +150812,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -151354,7 +151339,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -151362,17 +151347,17 @@
       }
     },
     "tapes-of-puharich-meditating-in-the-king-s-chamber-1970": {
-      "attestation": 0.75,
-      "score": 1.5,
-      "tier": "well-attested",
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
@@ -151380,8 +151365,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "greg-malatzi",
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -151564,7 +151548,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -151642,7 +151626,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -152929,32 +152913,6 @@
         ]
       }
     },
-    "terry-lovelace-and-partner-toby-never-recovered-1977": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "mario-woods"
-        ],
-        "episodes": [
-          "73YBwFvcmF8"
-        ]
-      }
-    },
     "terry-lovelace-hears-a-being-s-voice-telepathically": {
       "attestation": 0.5,
       "score": 1.0,
@@ -153004,6 +152962,32 @@
         ],
         "episodes": [
           "yAvD5UTziTo"
+        ]
+      }
+    },
+    "terry-lovelace-s-partner-after-their-1977-incident-1977": {
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
+        "tellers": [
+          "mario-woods"
+        ],
+        "episodes": [
+          "73YBwFvcmF8"
         ]
       }
     },
@@ -154266,7 +154250,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -155419,7 +155403,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ahmed-foratu"
+          "armando-fortunato"
         ],
         "episodes": [
           "UkKwa4jU0fc"
@@ -155711,7 +155695,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -155764,7 +155748,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -156656,7 +156640,7 @@
         "contradicted": false,
         "strongest_kind": "official",
         "tellers": [
-          "russian-republic"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -157413,7 +157397,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -158693,12 +158677,12 @@
       }
     },
     "time-travel-to-14th-century-mount-athos-1991": {
-      "attestation": 2.0,
-      "score": 4.0,
-      "tier": "well-attested",
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 2,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
@@ -158711,7 +158695,6 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson",
           "rolf-mowatt-larssen"
         ],
         "episodes": [
@@ -158872,7 +158855,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "ralph-larson"
+          "rolf-mowatt-larssen"
         ],
         "episodes": [
           "ATJwqp5twAg"
@@ -159265,7 +159248,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -160447,7 +160430,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -163602,6 +163585,32 @@
         ]
       }
     },
+    "uapgerb-on-a-possible-lockheed-insider-and-kona-blue-2006": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "uapgerb"
+        ],
+        "episodes": [
+          "u7g5Sn1DJF4"
+        ]
+      }
+    },
     "uapx-becomes-project-x-at-university-at-albany-2020": {
       "attestation": 1.0,
       "score": 2.0,
@@ -164107,7 +164116,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -164724,7 +164733,7 @@
         "contradicted": false,
         "strongest_kind": "host",
         "tellers": [
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -165374,7 +165383,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -165742,7 +165751,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -165872,7 +165881,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -165950,7 +165959,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "bob-maguire"
+          "bob-mcgwier"
         ],
         "episodes": [
           "2Xxmguz0GEQ"
@@ -166397,7 +166406,7 @@
         "contradicted": false,
         "strongest_kind": "official",
         "tellers": [
-          "bob-maguire",
+          "bob-mcgwier",
           "jonathan-caplan",
           "karl-nell",
           "matthew-brown"
@@ -167028,7 +167037,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -167329,17 +167338,17 @@
       }
     },
     "vallee-on-ransone-s-nro-satellite-work-1977": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "well-attested",
+      "attestation": 0.75,
+      "score": 1.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 1,
-        "researcher": 1,
+        "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
@@ -167347,8 +167356,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "greg-malatzi",
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670",
@@ -168965,7 +168973,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -169499,7 +169507,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "breaks-silence"
+          "brandon-fugal"
         ],
         "episodes": [
           "uYyXpx7ADJQ"
@@ -169785,7 +169793,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -170325,17 +170333,17 @@
       }
     },
     "von-neumann-starts-talking-about-self-replicating-machines-i-1948": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-by-several",
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
@@ -170343,8 +170351,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "deep-prasad",
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -170396,7 +170403,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "daniel-sheehan"
+          "jeremy-riss"
         ],
         "episodes": [
           "C4rSj5Aum7w"
@@ -172552,32 +172559,6 @@
         ]
       }
     },
-    "whitley-strieber-tries-to-steal-the-craft": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "grant-cameron"
-        ],
-        "episodes": [
-          "fpUa3xJN64Q"
-        ]
-      }
-    },
     "who-ran-the-cia-weird-desk-1960": {
       "attestation": 0.25,
       "score": 0.5,
@@ -172831,7 +172812,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "unnamed-guest"
+          "deep-prasad"
         ],
         "episodes": [
           "h6zMVkncTsE"
@@ -173391,7 +173372,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "unnamed-guest"
+          "greg-malatzi"
         ],
         "episodes": [
           "2-GeTxXi670"
@@ -175004,7 +174985,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"
@@ -175295,7 +175276,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "kiran-ilum-xenov"
+          "kirsan-ilyumzhinov"
         ],
         "episodes": [
           "IFaXi-NrPV0"

@@ -16,7 +16,7 @@
       "episode": "h6zMVkncTsE",
       "from_s": 6976.0,
       "to_s": 6987.0,
-      "teller": "unnamed-guest",
+      "teller": "deep-prasad",
       "quote": "The fact that it only took um 80 what was it? 88 hours to solve it. That stumped mathematicians for hundreds of years.",
       "kind": "host",
       "cites": [],
@@ -41,7 +41,7 @@
     "contradicted": false,
     "strongest_kind": "host",
     "tellers": [
-      "unnamed-guest"
+      "deep-prasad"
     ],
     "episodes": [
       "h6zMVkncTsE"
@@ -49,5 +49,6 @@
   },
   "attestation": 0.1,
   "tier": "told-once",
-  "plain": "An artificial intelligence is said to have solved, in just 88 hours, a problem about the Navier-Stokes equations, the mathematics that describes how liquids and gases flow. A researcher who is a guest on the show tells Michels this in 2026, saying the problem had \"stumped mathematicians for hundreds of years\". The episode's theme is that AI may itself be alien technology, and the speed of the solution is told as a sign of how far beyond human ability it has gone."
+  "plain": "An artificial intelligence is said to have solved, in just 88 hours, a problem about the Navier-Stokes equations, the mathematics that describes how liquids and gases flow. Deep Prasad, a researcher of quantum computing and artificial intelligence, tells Michels this in 2026, saying the problem had \"stumped mathematicians for hundreds of years\". The episode's theme is that AI may itself be alien technology, and the speed of the solution is told as a sign of how far beyond human ability it has gone.",
+  "plain_by": "hand"
 }

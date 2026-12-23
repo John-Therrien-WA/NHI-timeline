@@ -30,7 +30,7 @@
       "episode": "2-GeTxXi670",
       "from_s": 12123.0,
       "to_s": 12127.0,
-      "teller": "unnamed-guest",
+      "teller": "greg-malatzi",
       "quote": "Um and she brought Gordon Cooper there",
       "kind": "researcher",
       "cites": [
@@ -64,15 +64,15 @@
     }
   ],
   "tags": [],
-  "score": 1.5,
+  "score": 1.0,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 2,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
@@ -80,14 +80,14 @@
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
-      "greg-malatzi",
-      "unnamed-guest"
+      "greg-malatzi"
     ],
     "episodes": [
       "2-GeTxXi670"
     ]
   },
-  "attestation": 0.75,
-  "tier": "well-attested",
-  "plain": "The NASA astronaut Gordon Cooper is said to have gone in the 1970s to a private laboratory in Ossining, New York, where psychic powers were being tested. The lab belonged to Andrija Puharich, a doctor who researched the paranormal. A researcher named Greg Mallozzi says Cooper went there \"like many times\" and wrote about it in his own book, Leap of Faith. According to Mallozzi, Cooper describes watching experiments with a Faraday cage, a metal enclosure that blocks radio and electrical signals. He also describes meeting the \"space kids\", the young people Puharich studied for their supposed psychic gifts. Another researcher in the same conversation says it was Valerie Ransone, a woman who claimed to be in contact with aliens, who brought Cooper there in the late 1970s. The story is told because it would tie one of America's first astronauts to research into psychic powers and alien contact. Neither researcher was there: Mallozzi relies on Cooper's book, and the other adds how Cooper came to visit."
+  "attestation": 0.5,
+  "tier": "told-once",
+  "plain": "The NASA astronaut Gordon Cooper is said to have gone in the 1970s to a private laboratory in Ossining, New York, where psychic powers were being tested. The lab belonged to Andrija Puharich, a doctor who researched the paranormal. A researcher named Greg Mallozzi says Cooper went there \"like many times\" and wrote about it in his own book, Leap of Faith. According to Mallozzi, Cooper describes watching experiments with a Faraday cage, a metal enclosure that blocks radio and electrical signals. He also describes meeting the \"space kids\", the young people Puharich studied for their supposed psychic gifts. Later in the same conversation he says it was Valerie Ransone, a woman who claimed to be in contact with aliens, who brought Cooper there in the late 1970s. The story is told because it would tie one of America's first astronauts to research into psychic powers and alien contact. Mallozzi was not there himself and relies on Cooper's book.",
+  "plain_by": "hand"
 }

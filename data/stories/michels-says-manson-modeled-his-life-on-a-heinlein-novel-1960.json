@@ -1,0 +1,86 @@
+{
+  "id": "michels-says-manson-modeled-his-life-on-a-heinlein-novel-1960",
+  "title": "Michels says Manson modeled his life on Heinlein's Stranger in a Strange Land",
+  "era": "cold-war-early",
+  "years": {
+    "from": 1960,
+    "to": 1969
+  },
+  "place": "united-states",
+  "place_text": "California, USA",
+  "coordinates": null,
+  "kind": "theory",
+  "claims": [],
+  "tellings": [
+    {
+      "episode": "51N8OxqZIWY",
+      "from_s": 3443.0,
+      "to_s": 3449.0,
+      "teller": "jesse-michels",
+      "quote": "So Manson would carry around a book called Stranger in a Strange Land by Robert Heinline.",
+      "kind": "host",
+      "cites": [
+        "charles-manson",
+        "robert-heinlein",
+        "jolly-west"
+      ],
+      "documents": [
+        "stranger-in-a-strange-land"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "story": "families-selected-for-the-program-by-demographics-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "jfk-back-channels-with-khrushchev-and-dulles-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "jfk-s-planned-ussoviet-alliance-against-the-nordics-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "jolly-west-s-mk-ultra-violence-creation-for-mass-pacificatio-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    },
+    {
+      "story": "clay-shaw-permindex-and-the-wcc-1960",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
+  "tags": [],
+  "score": 0.7,
+  "profile": {
+    "independent_tellers": 1,
+    "firsthand": 0,
+    "official_records": 0,
+    "official_conclusions": 0,
+    "journalist": 0,
+    "secondhand": 0,
+    "researcher": 0,
+    "host": 1,
+    "documents": 0,
+    "credited_documents": 1,
+    "repetitions": 0,
+    "contradicted": false,
+    "strongest_kind": "host",
+    "tellers": [
+      "jesse-michels"
+    ],
+    "episodes": [
+      "51N8OxqZIWY"
+    ]
+  },
+  "attestation": 0.35,
+  "tier": "told-once",
+  "plain": "Charles Manson, the cult leader behind a series of murders in California in 1969, is said to have carried around a science fiction novel and modelled his life on it. The book was Stranger in a Strange Land by Robert Heinlein, published in 1961, about a human raised by Martians who comes to Earth and gathers followers. Michels tells this himself, adding that Manson was illiterate, and it would mean that one of the most notorious cults of the 1960s took part of its pattern from a story about a man from Mars.",
+  "plain_by": "hand"
+}

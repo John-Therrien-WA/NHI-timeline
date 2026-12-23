@@ -18,7 +18,7 @@
       "to_s": 7600.0,
       "teller": "daniel-sheehan",
       "quote": "it's an American facility. It's a top CIA security facility.",
-      "kind": "firsthand",
+      "kind": "secondhand",
       "cites": [
         "pat-price",
         "russell-targ",
@@ -62,21 +62,21 @@
     }
   ],
   "tags": [],
-  "score": 2.5,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 1,
+    "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "firsthand",
+    "strongest_kind": "secondhand",
     "tellers": [
       "daniel-sheehan"
     ],
@@ -84,7 +84,8 @@
       "C4rSj5Aum7w"
     ]
   },
-  "attestation": 1.25,
+  "attestation": 0.75,
   "tier": "told-once",
-  "plain": "In the 1970s, a man named Pat Price is said to have used remote viewing, a claimed practice of describing distant places with the mind alone, to read a file inside \"a top CIA security facility\" in the United States. A guest named Dan Sheehan tells Michels this from the reports that the remote viewer Ingo Swann wrote for the Guardian's Office, an office of the Church of Scientology, and he also names the researcher Russell Targ. If true, the CIA's own secrets were open to the people it was testing."
+  "plain": "In the 1970s, a man named Pat Price is said to have used remote viewing, a claimed practice of describing distant places with the mind alone, to read a file inside \"a top CIA security facility\" in the United States, guided by the researcher Russell Targ. A guest named Dan Sheehan tells Michels he read this in the files of the Guardian's Office, an office of the Church of Scientology, in reports the remote viewer Ingo Swann had sent it about a programme of the US Office of Naval Intelligence. If true, even the CIA's own secrets were open to such a viewer.",
+  "plain_by": "hand"
 }

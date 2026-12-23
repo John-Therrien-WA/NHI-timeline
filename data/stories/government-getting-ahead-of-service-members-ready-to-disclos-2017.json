@@ -18,28 +18,28 @@
       "to_s": 2106.0,
       "teller": "tyler-cowen",
       "quote": "And so many service people were on the verge of saying, \"I can't not tell them what I saw.\"",
-      "kind": "secondhand",
+      "kind": "researcher",
       "cites": [],
       "documents": []
     }
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 0.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
-    "researcher": 0,
+    "secondhand": 0,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "researcher",
     "tellers": [
       "tyler-cowen"
     ],
@@ -47,7 +47,8 @@
       "DRVaf3M4FHw"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 0.25,
   "tier": "told-once",
-  "plain": "The idea is that the US government began speaking openly about UFOs from 2017 because it had to get ahead of its own people: so many service members had seen things that they were about to go public anyway. The economist Tyler Cowen puts it this way to Michels, passing on what he was told: \"so many service people were on the verge of saying, 'I can't not tell them what I saw.'\" If so, the official openness of those years was less a choice than damage control."
+  "plain": "The idea is that the US government began speaking openly about UFOs from 2017 because it had to get ahead of its own people: so many service members had seen things that they were about to go public anyway. The economist Tyler Cowen puts it this way to Michels as his own belief (\"That's what I believe\"), naming no source: \"so many service people were on the verge of saying, 'I can't not tell them what I saw.'\" If so, the official openness of those years was less a choice than damage control.",
+  "plain_by": "hand"
 }

@@ -18,7 +18,7 @@
       "to_s": 4484.0,
       "teller": "joe-mcmoneagle",
       "quote": "started covering hunting for information on the psychic buying program",
-      "kind": "secondhand",
+      "kind": "firsthand",
       "cites": [],
       "documents": [
         "washington-post"
@@ -27,21 +27,21 @@
   ],
   "related": [],
   "tags": [],
-  "score": 1.5,
+  "score": 2.5,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 0,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "firsthand",
     "tellers": [
       "joe-mcmoneagle"
     ],
@@ -49,7 +49,8 @@
       "JpLThEF2dTM"
     ]
   },
-  "attestation": 0.75,
+  "attestation": 1.25,
   "tier": "told-once",
-  "plain": "A Washington Post reporter once began hunting for information on a secret US government programme that used psychics as spies, asking them to describe distant places and people with their minds alone. Joe McMoneagle, a former Army man who worked as one of those psychics, tells Michels this as something he was told. It would mean that the press was on the programme's trail while it was still meant to be hidden."
+  "plain": "A reporter, from the Washington Post as far as the teller remembers, once hunted for information on a secret US government programme that used psychics as spies, asking them to describe distant places and people with their minds alone. Joe McMoneagle, a former Army man who worked as one of those psychics, tells Michels that the reporter, whom he calls Anderson, \"would pick up little tidbits and put out articles on it\", which \"made it more difficult for us\". It would mean that the press was on the programme's trail while it was still meant to be hidden.",
+  "plain_by": "hand"
 }

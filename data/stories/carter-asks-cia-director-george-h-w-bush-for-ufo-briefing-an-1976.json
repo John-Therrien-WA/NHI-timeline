@@ -24,33 +24,95 @@
         "george-h-w-bush"
       ],
       "documents": []
+    },
+    {
+      "episode": "1f16VvXaSSE",
+      "from_s": 2468.0,
+      "to_s": 2474.0,
+      "teller": "daniel-sheehan",
+      "quote": "he sent for the head of the Central Intelligence Agency to come down to Plains Georgia to brief him on the UFO issue",
+      "kind": "secondhand",
+      "cites": [
+        "jimmy-carter",
+        "george-h-w-bush"
+      ],
+      "documents": [],
+      "difference": "A clip of the same interview, cut before Sheehan says the agency refused.",
+      "link_reason": "The same recording: Michels plays a clip of Sheehan's interview, in which Sheehan says Carter sent for the CIA director in 1976 to brief him on UFOs.",
+      "as_told": {
+        "title": "Dan Sheehan says Carter sent for CIA director George H.W. Bush in 1976 to brief him on UFOs",
+        "years": {
+          "from": 1976,
+          "to": 1976
+        },
+        "place_text": "Plains, Georgia",
+        "story_kind": "testimony"
+      },
+      "replay_of": {
+        "episode": "2SQXAPCdmPE",
+        "from_s": 4469.0
+      }
+    },
+    {
+      "episode": "ABw7EsWh2Us",
+      "from_s": 10584.0,
+      "to_s": 10593.0,
+      "teller": "jesse-michels",
+      "quote": "I think Carter wanted him to brief him on UFOs, but he then he wanted to be, you know, um made director of the CIA",
+      "kind": "host",
+      "cites": [
+        "jimmy-carter",
+        "george-h-w-bush"
+      ],
+      "documents": [],
+      "difference": "The host tells it without crediting Sheehan, does not name Plains, Georgia, and is unsure about the order of events in Bush's career.",
+      "link_reason": "Both say Carter, as president-elect, wanted CIA director George H.W. Bush to brief him on UFOs in 1976.",
+      "as_told": {
+        "title": "Carter wanted CIA director Bush to brief him on UFOs",
+        "years": {
+          "from": 1976,
+          "to": 1977
+        },
+        "place_text": "Washington, D.C.",
+        "story_kind": "testimony"
+      }
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "story": "bald-shin-patches-and-jack-s-tumors-sent-to-air-force-pathol-1976",
+      "relation": "same-event",
+      "note": "same years, place and kind (merge)"
+    }
+  ],
   "tags": [],
-  "score": 1.0,
+  "score": 1.2,
   "profile": {
-    "independent_tellers": 1,
+    "independent_tellers": 2,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 1,
     "researcher": 0,
-    "host": 0,
+    "host": 1,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
     "strongest_kind": "secondhand",
     "tellers": [
-      "daniel-sheehan"
+      "daniel-sheehan",
+      "jesse-michels"
     ],
     "episodes": [
-      "2SQXAPCdmPE"
+      "1f16VvXaSSE",
+      "2SQXAPCdmPE",
+      "ABw7EsWh2Us"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-once",
-  "plain": "After winning the 1976 election, and before he had even gone to Washington, Jimmy Carter is said to have sent for the head of the CIA, then George H. W. Bush, to come down to Plains, Georgia, and to have asked for a briefing on UFOs, which he was refused. A guest named Dan Sheehan tells this on the show as an account passed on to him. If true, an incoming president was denied what the CIA knew about UFOs."
+  "attestation": 0.6,
+  "tier": "told-by-several",
+  "plain": "In 1976, after he was elected president and before he had gone to Washington, Jimmy Carter sent for the head of the CIA to come to Plains, Georgia, and brief him on UFOs, and was refused, according to Dan Sheehan, a lawyer long involved in UFO matters. The man he sent for was George H. W. Bush. Michels later plays a clip of this, and in a looser version of his own says he thinks Carter wanted the briefing while Bush wanted to be made CIA director. If true, an incoming president was denied what the CIA knew about UFOs.",
+  "plain_by": "hand"
 }

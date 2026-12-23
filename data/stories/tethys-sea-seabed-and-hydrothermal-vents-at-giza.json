@@ -13,7 +13,7 @@
       "episode": "NvQXmtcwHA8",
       "from_s": 13008.0,
       "to_s": 13016.0,
-      "teller": "jeffrey-drum",
+      "teller": "geoffrey-drumm",
       "quote": "the Giza Plateau is the bottom of an ocean from millions of years ago, the Tethys Sea.",
       "kind": "researcher",
       "cites": [],
@@ -23,7 +23,7 @@
       "episode": "NvQXmtcwHA8",
       "from_s": 14648.0,
       "to_s": 14660.0,
-      "teller": "jeffrey-drum",
+      "teller": "geoffrey-drumm",
       "quote": "Here we have what Filippo's team is showing, which could be the remnants of some of these hydrothermal mineral vents,",
       "kind": "researcher",
       "cites": [
@@ -60,15 +60,15 @@
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 0.5,
   "profile": {
-    "independent_tellers": 2,
+    "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 2,
+    "researcher": 1,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
@@ -76,15 +76,14 @@
     "contradicted": false,
     "strongest_kind": "researcher",
     "tellers": [
-      "geoffrey-drumm",
-      "jeffrey-drum"
+      "geoffrey-drumm"
     ],
     "episodes": [
       "BSXdnsyCqxw",
       "NvQXmtcwHA8"
     ]
   },
-  "attestation": 0.5,
-  "tier": "told-by-several",
-  "plain": "The Giza Plateau in Egypt, where the great pyramids stand, was the floor of an ancient ocean called the Tethys Sea millions of years ago, says a researcher named Jeffrey Drum. He tells Michels that the vertical columns seen in radar scans under the plateau by a team led by Filippo Biondi \"could be the remnants of some of these hydrothermal mineral vents\". Hydrothermal vents are openings on the seabed where hot, mineral-rich water rises, and Drum puts a magma chamber beneath them. On a later episode, under the spelling Geoffrey Drumm, he says it again: \"Basically the Giza plateau was the bottom of the Tethus Sea.\" He offers this as part of his case that the pyramids sit on a natural source of energy below the ground."
+  "attestation": 0.25,
+  "tier": "told-once",
+  "plain": "The Giza Plateau in Egypt, where the great pyramids stand, was the floor of an ancient ocean called the Tethys Sea millions of years ago, says a researcher named Geoffrey Drumm. He tells Michels that the vertical columns seen in radar scans under the plateau by a team led by Filippo Biondi \"could be the remnants of some of these hydrothermal mineral vents\". Hydrothermal vents are openings on the seabed where hot, mineral-rich water rises, and Drumm puts a magma chamber beneath them. On another episode he says it again: \"Basically the Giza plateau was the bottom of the Tethus Sea.\" He offers this as part of his case that the pyramids sit on a natural source of energy below the ground."
 }

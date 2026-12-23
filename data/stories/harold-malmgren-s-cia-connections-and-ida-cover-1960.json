@@ -18,7 +18,7 @@
       "to_s": 4070.0,
       "teller": "jesse-michels",
       "quote": "Okay, here are a few a few fun facts. If you watch that interview I did with him, he says I was best friends with Tom Farmer. Happened to be the GC, the general counsel of the CIA.",
-      "kind": "firsthand",
+      "kind": "secondhand",
       "cites": [
         "harold-malmgren",
         "tom-farmer",
@@ -36,7 +36,7 @@
       "quote": "He had Paul Melon's walking stick in the interview, and I'm holding it for half the time in the interview",
       "kind": "host",
       "cites": [
-        "malmgren",
+        "harold-malmgren",
         "dean-johnson",
         "tom-farmer",
         "paul-mellon",
@@ -60,21 +60,21 @@
   ],
   "related": [],
   "tags": [],
-  "score": 2.5,
+  "score": 1.5,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 1,
+    "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "firsthand",
+    "strongest_kind": "secondhand",
     "tellers": [
       "jesse-michels"
     ],
@@ -83,7 +83,8 @@
       "u7g5Sn1DJF4"
     ]
   },
-  "attestation": 1.25,
+  "attestation": 0.75,
   "tier": "told-once",
-  "plain": "Michels argues, as his own reading, that Harold Malmgren, a former Washington official he interviewed, had quiet ties to the CIA from around 1960, and that his work for the Institute for Defense Analyses, a research group that works for the Pentagon, served as cover. Among his \"fun facts\": Malmgren told him he was best friends with Tom Farmer, who \"happened to be the GC, the general counsel of the CIA,\" and Malmgren brought the walking stick of the financier Paul Mellon to the interview, which Michels held for half of it; Michels also points to Malmgren's diaries. If he is right, Malmgren stood much closer to the intelligence world than his public career suggests."
+  "plain": "Michels argues, as his own reading, that Harold Malmgren, a former Washington official he interviewed, was part of the CIA from around 1960. Malmgren did not say so to him; by Michels's account he had said in another interview that his job at the Institute for Defense Analyses, a research group that works for the Pentagon, was a cover for helping the Joint Chiefs. Among Michels's \"fun facts\": Malmgren told him he was best friends with Tom Farmer, who \"happened to be the GC, the general counsel of the CIA,\" and had the walking stick of the financier Paul Mellon in his apartment; Michels also points to Malmgren's diaries. If he is right, Malmgren stood much closer to the intelligence world than his public career suggests.",
+  "plain_by": "hand"
 }

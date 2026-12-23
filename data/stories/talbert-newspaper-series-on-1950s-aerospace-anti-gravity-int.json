@@ -20,7 +20,7 @@
       "quote": "series came out in miami herald and other newspapers in probably the 50s the author was talbert and he did a series where he found out that a number of aerospace engineering companies were suddenly interested in anti-gravity",
       "kind": "researcher",
       "cites": [
-        "talbert",
+        "ansel-talbert",
         "bryce-dewitt"
       ],
       "documents": [
@@ -57,21 +57,20 @@
     },
     {
       "episode": "p0S0BfoZy0w",
-      "from_s": 947.0,
+      "from_s": 958.0,
       "to_s": 971.0,
-      "teller": "john-brandenburg",
-      "quote": "There's a famous series came out in the Miami Herald and other newspapers in um probably the '50s. The author was Talbot. And he did a series where he found out that a number of aerospace engineering companies were suddenly interested in anti-gravity.",
-      "kind": "secondhand",
+      "teller": "hal-puthoff",
+      "quote": "And he did a series where he found out that a number of aerospace engineering companies were suddenly interested in anti-gravity.",
+      "kind": "researcher",
       "cites": [
-        "talbot",
-        "dewitt",
-        "gravity-research-foundation"
+        "ansel-talbert",
+        "bryce-dewitt"
       ],
       "documents": [
-        "talbot-newspaper-series-miami-herald",
+        "talbert-anti-gravity-series-miami-herald",
         "gravity-essay"
       ],
-      "difference": "Spells the author Talbot and credits DeWitt and the Gravity Research Foundation's essay.",
+      "difference": "The same recording of Puthoff, played by Michels to John Brandenburg.",
       "link_reason": "The same 1950s Miami Herald newspaper series on aerospace companies' interest in anti-gravity.",
       "as_told": {
         "title": "Talbot newspaper series on aerospace companies' interest in anti-gravity",
@@ -81,6 +80,10 @@
         },
         "place_text": "United States (Miami Herald)",
         "story_kind": "document"
+      },
+      "replay_of": {
+        "episode": "iQOibpIDx-4",
+        "from_s": 617.0
       }
     },
     {
@@ -91,7 +94,7 @@
       "quote": "Anel Talbert wrote an article for the New York Herald Tribune in November of 1955 while Gray was president of the University of North [music] Carolina.",
       "kind": "host",
       "cites": [
-        "anel-talbert",
+        "ansel-talbert",
         "gordon-gray"
       ],
       "documents": [
@@ -117,7 +120,7 @@
       "note": "same years, place and kind (merge)"
     },
     {
-      "story": "duell-s-diary-records-meeting-the-president-on-the-mj-12-bri-1950",
+      "story": "dulles-s-diary-records-meeting-the-president-on-the-mj-12-da-1950",
       "relation": "same-event",
       "note": "same years, place and kind (merge)"
     },
@@ -188,26 +191,25 @@
     }
   ],
   "tags": [],
-  "score": 5.2,
+  "score": 3.7,
   "profile": {
-    "independent_tellers": 4,
+    "independent_tellers": 3,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 2,
     "host": 1,
     "documents": 0,
-    "credited_documents": 6,
+    "credited_documents": 5,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "researcher",
     "tellers": [
       "hal-puthoff",
       "jason-jorjani",
-      "jesse-michels",
-      "john-brandenburg"
+      "jesse-michels"
     ],
     "episodes": [
       "EzPmG_7WhXc",
@@ -216,7 +218,8 @@
       "p0S0BfoZy0w"
     ]
   },
-  "attestation": 2.6,
+  "attestation": 1.85,
   "tier": "well-attested",
-  "plain": "In the 1950s, a newspaper series is said to have revealed that big American aircraft companies had suddenly become interested in anti-gravity, meaning ways to cancel or control gravity. The physicist Hal Puthoff, who did research for the CIA, says the series ran in the Miami Herald and other papers, \"probably\" in the 50s, by a writer named Talbert, and he connects it to the work of the physicist Bryce DeWitt. The physicist John Brandenburg tells it in nearly the same words, spells the name Talbot, and ties it to DeWitt and the Gravity Research Foundation, a group that ran essay contests on gravity. The philosopher Jason Jorjani says the articles quoted the heads of Martin Aircraft, Lear and Convair as saying their firms had cracked anti-gravity, and he points to a book called Closer Encounters. Michels, telling it himself, is the most specific: he says Ansel Talbert wrote an article titled \"Conquest of gravity aim of top scientists in United States\" for the New York Herald Tribune in November 1955. He links its timing to Gordon Gray, then president of the University of North Carolina. If true, the series would show that serious gravity research was underway in industry decades ago, before it dropped from public view."
+  "plain": "In the 1950s, a newspaper series is said to have revealed that big American aircraft companies had suddenly become interested in anti-gravity, meaning ways to cancel or control gravity. The physicist Hal Puthoff, who did research for the CIA, says the series ran in the Miami Herald and other papers, \"probably\" in the 50s, by a writer named Talbert, and he connects it to the work of the physicist Bryce DeWitt. He also names the Gravity Research Foundation, a group that ran essay contests on gravity. Michels later plays this passage to the physicist John Brandenburg, who says he agrees with Puthoff. The philosopher Jason Jorjani says the articles quoted the heads of Martin Aircraft, Lear and Convair as saying their firms had cracked anti-gravity, and he points to a book called Closer Encounters. Michels, telling it himself, is the most specific: he says Ansel Talbert wrote an article titled \"Conquest of gravity aim of top scientists in United States\" for the New York Herald Tribune in November 1955. He links its timing to Gordon Gray, then president of the University of North Carolina. If true, the series would show that serious gravity research was underway in industry decades ago, before it dropped from public view.",
+  "plain_by": "hand"
 }

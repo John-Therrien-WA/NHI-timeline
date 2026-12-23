@@ -20,10 +20,10 @@
       "quote": "There is an organization which is created initially in 1945 and it's called the World Commerce Corporation. On the board, Donovan, Stephenson, Ambrose, Dulles [music] doing the legal counsel.",
       "kind": "researcher",
       "cites": [
-        "donovan",
-        "stephenson",
-        "ambrose",
-        "dulles",
+        "william-donovan",
+        "william-stephenson",
+        "charles-hambro",
+        "allen-dulles",
         "thomas-townsend-brown"
       ],
       "documents": []
@@ -45,7 +45,7 @@
         "peter-dale-scott"
       ],
       "documents": [],
-      "difference": "Adds the 1947 rebranding, places it in Panama, and credits Hambro, Levenda and Peter Dale Scott; Ambrose is not mentioned.",
+      "difference": "Adds the 1947 rebranding, places it in Panama, and credits Levenda and Peter Dale Scott.",
       "link_reason": "Both tell of the World Commerce Corporation, founded in 1945 with Donovan, Stephenson and Dulles involved.",
       "as_told": {
         "title": "The World Commerce Corporation",
@@ -95,5 +95,6 @@
   },
   "attestation": 0.25,
   "tier": "told-once",
-  "plain": "In 1945, a company called the World Commerce Corporation was set up with a board drawn from the Allied wartime spy world: William Donovan, William Stephenson and Allen Dulles, with Dulles as legal counsel. The researcher Jason Samosa tells this to Michels twice. In one telling he names a board member called Ambrose; in the other he says the firm was rebranded in 1947 and based in Panama, names Charles Hambro instead, and credits the writers Peter Levenda and Peter Dale Scott. Samosa ties the company to the start of a secret network that he links to the UFO cover-up."
+  "plain": "In 1945, a company called the World Commerce Corporation was set up with a board drawn from the Allied wartime spy world: William Donovan, William Stephenson and Charles Hambro, with Allen Dulles as legal counsel. The researcher Jason Samosa tells this to Michels, and a shorter cut of it opens the episode. He says the firm was rebranded in 1947 and was founded in Panama to hide where it came from, and he credits the writers Peter Levenda and Peter Dale Scott. Samosa ties the company to the start of a secret network that he links to the UFO cover-up.",
+  "plain_by": "hand"
 }

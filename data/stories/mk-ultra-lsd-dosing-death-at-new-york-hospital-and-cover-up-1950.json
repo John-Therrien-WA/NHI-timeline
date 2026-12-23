@@ -1,6 +1,6 @@
 {
   "id": "mk-ultra-lsd-dosing-death-at-new-york-hospital-and-cover-up-1950",
-  "title": "Sheehan on an MK Ultra LSD death at a New York hospital and a cover-up by Javits and Burger",
+  "title": "Sheehan says Javits and Burger covered up an MK Ultra LSD death at a New York hospital",
   "era": "cold-war-early",
   "years": {
     "from": 1950,
@@ -18,7 +18,7 @@
       "to_s": 7822.0,
       "teller": "daniel-sheehan",
       "quote": "it turns out they were doing MK Ultra uh experiments there at the place and so that after about two days of of General uh counseling with the psychiatrist there they dose him with a huge mass of LSD without telling him",
-      "kind": "firsthand",
+      "kind": "secondhand",
       "cites": [
         "jacob-javits",
         "warren-burger"
@@ -28,21 +28,21 @@
   ],
   "related": [],
   "tags": [],
-  "score": 2.0,
+  "score": 1.0,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 1,
+    "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 0,
+    "secondhand": 1,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "firsthand",
+    "strongest_kind": "secondhand",
     "tellers": [
       "daniel-sheehan"
     ],
@@ -50,7 +50,8 @@
       "2SQXAPCdmPE"
     ]
   },
-  "attestation": 1.0,
+  "attestation": 0.5,
   "tier": "told-once",
-  "plain": "A guest named Dan Sheehan says that in the 1950s a man was killed at a New York City hospital by MK Ultra, the CIA's secret programme of mind-control and drug experiments. He says that after about two days of counselling with a psychiatrist there, staff gave the man \"a huge mass of LSD without telling him\", and that Jacob Javits, a New York senator, and Warren Burger, later Chief Justice of the United States, helped hide what happened. Sheehan tells Michels this as something he was involved with, and if true it would tie two powerful public men to covering up a death caused by the programme."
+  "plain": "The lawyer Dan Sheehan says a man died at a New York City hospital because of MK Ultra, the CIA's secret programme of mind-control and drug experiments. He says that after about two days of counselling with a psychiatrist there, staff gave the man \"a huge mass of LSD without telling him\", and that about four days later a second dose was followed by a fatal heart attack. He says two lawyers came in and covered it up: Jacob Javits, later a New York senator, for the Army, and Warren Burger, later Chief Justice of the United States, for the intelligence community. Sheehan tells Michels this from a lawsuit brought for the man's daughter, which he says other lawyers handled for him and the judge had settled. He does not remember the man's name.",
+  "plain_by": "hand"
 }

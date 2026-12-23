@@ -7,7 +7,7 @@
     "to": 1949
   },
   "place": null,
-  "place_text": "Germany / Soviet Union",
+  "place_text": "Soviet Union",
   "coordinates": null,
   "kind": "testimony",
   "claims": [],
@@ -29,7 +29,13 @@
       ]
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "story": "podkletnov-s-father-retrieved-schauberger-s-files-1940",
+      "relation": "same-event",
+      "note": "The same claim by Michels in two episodes; only one names Nick Cook as his source."
+    }
+  ],
   "tags": [],
   "score": 1.5,
   "profile": {
@@ -55,5 +61,6 @@
   },
   "attestation": 0.75,
   "tier": "told-once",
-  "plain": "A scientist named Eugene Podkletnov is said to have explained that his father was a Soviet counterintelligence agent whose job in the 1940s was retrieving many of the files of the inventor Viktor Schauberger from Germany. Michels relays this from the writer Nick Cook's book The Hunt for Zero Point. If true, it would mean the Soviets gathered up wartime German research on unusual propulsion."
+  "plain": "A scientist named Eugene Podkletnov is said to have explained that his father was a Soviet counterintelligence agent whose job in the 1940s was retrieving many of the files of the inventor Viktor Schauberger. Michels relays this from the writer Nick Cook, author of The Hunt for Zero Point, who he says put the question to Podkletnov. If true, it would mean the Soviets went after an inventor's work on unusual propulsion.",
+  "plain_by": "hand"
 }

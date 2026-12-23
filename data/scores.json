@@ -18,16 +18,16 @@
   "median_floor": 0.5,
   "median_attestation": 0.5,
   "tiers": {
-    "well-attested": 351,
-    "told-by-several": 152,
-    "told-once": 6138
+    "well-attested": 347,
+    "told-by-several": 153,
+    "told-once": 6136
   },
   "counts": {
-    "stories": 6641,
-    "tellings": 9583,
-    "independent_tellers": 7280,
-    "repetitions": 354,
-    "documents": 2420,
+    "stories": 6636,
+    "tellings": 9580,
+    "independent_tellers": 7271,
+    "repetitions": 355,
+    "documents": 2415,
     "contradicted": 0,
     "by_kind": {
       "cosmology": 128,
@@ -38,7 +38,7 @@
       "program": 997,
       "reverse-engineering": 156,
       "sighting": 497,
-      "testimony": 1783,
+      "testimony": 1778,
       "theory": 833
     }
   },
@@ -1293,7 +1293,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -3878,6 +3878,32 @@
         ]
       }
     },
+    "a-hollywood-executive-touched-a-living-ufo-in-a-teton-meadow": {
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
+        "tellers": [
+          "daniel-sheehan"
+        ],
+        "episodes": [
+          "C4rSj5Aum7w"
+        ]
+      }
+    },
     "a-man-falls-from-a-hotel-window-on-telegraph-avenue-1977": {
       "attestation": 1.0,
       "score": 2.0,
@@ -4060,6 +4086,36 @@
         ]
       }
     },
+    "a-senior-intelligence-official-s-reported-abduction": {
+      "attestation": 1.5,
+      "score": 3.0,
+      "tier": "told-by-several",
+      "profile": {
+        "independent_tellers": 3,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 3,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
+        "tellers": [
+          "bob-mcgwier",
+          "jesse-michels",
+          "peter-levenda"
+        ],
+        "episodes": [
+          "2Xxmguz0GEQ",
+          "LpLFWdsIU7M",
+          "Y7PLeu5rTv4"
+        ]
+      }
+    },
     "a-small-pentagon-group-dealt-with-the-tall-whites-whose-base-1960": {
       "attestation": 1.0,
       "score": 2.0,
@@ -4157,7 +4213,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -4183,7 +4239,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -9239,32 +9295,6 @@
         ]
       }
     },
-    "amelia-evaluated-at-the-treffert-center-2020": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "diane-powell"
-        ],
-        "episodes": [
-          "0qlppHc3-gg"
-        ]
-      }
-    },
     "amelia-found-able-to-spell-read-minds-see-spirits-and-know-o-2020": {
       "attestation": 0.75,
       "score": 1.5,
@@ -10097,7 +10127,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -10603,8 +10633,8 @@
       }
     },
     "angleton-probably-leaked-the-mj12-documents": {
-      "attestation": 0.75,
-      "score": 1.5,
+      "attestation": 0.35,
+      "score": 0.7,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -10612,14 +10642,14 @@
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 1,
+        "secondhand": 0,
         "researcher": 0,
-        "host": 0,
+        "host": 1,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "secondhand",
+        "strongest_kind": "host",
         "tellers": [
           "jesse-michels"
         ],
@@ -12343,24 +12373,25 @@
       }
     },
     "ariel-school-girl-to-john-mack-in-space-there-s-no-love-1994": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
+      "attestation": 0.6,
+      "score": 1.2,
+      "tier": "told-by-several",
       "profile": {
-        "independent_tellers": 1,
+        "independent_tellers": 2,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 1,
         "researcher": 0,
-        "host": 0,
+        "host": 1,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
+          "ammar-kandil",
           "jesse-michels"
         ],
         "episodes": [
@@ -16817,7 +16848,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -16843,7 +16874,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -18342,32 +18373,6 @@
         ]
       }
     },
-    "betty-and-barney-hill-told-the-air-force-and-the-psychologis-1961": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "chris-ramsay"
-        ],
-        "episodes": [
-          "h3u8EkGI8OQ"
-        ]
-      }
-    },
     "betty-andreasson-luca-told-that-nordic-angels-brought-christ-1960": {
       "attestation": 0.25,
       "score": 0.5,
@@ -19187,32 +19192,6 @@
         ]
       }
     },
-    "bill-moore-did-work-for-the-cia-1960": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "grant-cameron"
-        ],
-        "episodes": [
-          "fpUa3xJN64Q"
-        ]
-      }
-    },
     "bill-moore-interviewed-t-townsend-brown-1970": {
       "attestation": 0.5,
       "score": 1.0,
@@ -19372,32 +19351,6 @@
         ]
       }
     },
-    "bill-todman-jr-touched-a-living-ufo-in-a-teton-meadow": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "daniel-sheehan"
-        ],
-        "episodes": [
-          "C4rSj5Aum7w"
-        ]
-      }
-    },
     "bill-uhouse-kingman-based-simulator-and-j-rod-2003": {
       "attestation": 0.5,
       "score": 1.0,
@@ -19447,32 +19400,6 @@
         ],
         "episodes": [
           "d9tdJ2SkBKQ"
-        ]
-      }
-    },
-    "billy-meier-s-faked-photos-including-dinosaur-from-a-book": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "clas-svahn"
-        ],
-        "episodes": [
-          "Rjr3Yq-dMUE"
         ]
       }
     },
@@ -25146,6 +25073,32 @@
         ]
       }
     },
+    "burlison-says-an-odni-official-was-apologizing-to-grusch": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "eric-burlison"
+        ],
+        "episodes": [
+          "A2-y_HasHEw"
+        ]
+      }
+    },
     "burn-marks-on-the-northeast-side-of-the-colossi-of-memnon": {
       "attestation": 0.25,
       "score": 0.5,
@@ -26833,7 +26786,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -27079,28 +27032,31 @@
       }
     },
     "carter-asks-cia-director-george-h-w-bush-for-ufo-briefing-an-1976": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
+      "attestation": 0.6,
+      "score": 1.2,
+      "tier": "told-by-several",
       "profile": {
-        "independent_tellers": 1,
+        "independent_tellers": 2,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 1,
         "researcher": 0,
-        "host": 0,
+        "host": 1,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "daniel-sheehan"
+          "daniel-sheehan",
+          "jesse-michels"
         ],
         "episodes": [
-          "2SQXAPCdmPE"
+          "1f16VvXaSSE",
+          "2SQXAPCdmPE",
+          "ABw7EsWh2Us"
         ]
       }
     },
@@ -27153,33 +27109,6 @@
         ],
         "episodes": [
           "LpLFWdsIU7M"
-        ]
-      }
-    },
-    "carter-s-1976-ufo-briefing-by-cia-director-george-h-w-bush": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "1f16VvXaSSE",
-          "ABw7EsWh2Us"
         ]
       }
     },
@@ -27494,7 +27423,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum",
+          "geoffrey-drumm",
           "luke-caverns"
         ],
         "episodes": [
@@ -30512,7 +30441,7 @@
         ]
       }
     },
-    "cia-offer-to-head-an-elf-research-department-brought-by-bob-1977": {
+    "cia-offer-to-head-an-elf-research-department-brought-by-bob-1990": {
       "attestation": 0.5,
       "score": 1.0,
       "tier": "told-once",
@@ -31463,34 +31392,6 @@
         ]
       }
     },
-    "clapper-and-brennan-speak-of-roswell-and-a-surviving-being-i-1947": {
-      "attestation": 0.35,
-      "score": 0.7,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "8Rr_nE65KkI",
-          "ATJwqp5twAg",
-          "kccrkCGGzX4"
-        ]
-      }
-    },
     "clapper-asks-nsa-director-mike-rogers-for-all-of-nsa-s-ufo-f-2010": {
       "attestation": 0.5,
       "score": 1.0,
@@ -31569,6 +31470,32 @@
         ]
       }
     },
+    "clas-svahn-says-billy-meier-faked-photos": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "clas-svahn"
+        ],
+        "episodes": [
+          "Rjr3Yq-dMUE"
+        ]
+      }
+    },
     "class-1-tetra-objects-fly-in-formations-of-three-to-twenty-2021": {
       "attestation": 1.0,
       "score": 2.0,
@@ -31588,7 +31515,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -31614,7 +31541,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -31640,7 +31567,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -31666,7 +31593,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -31772,7 +31699,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor",
+          "james-fowler",
           "skywatcher"
         ],
         "episodes": [
@@ -32086,7 +32013,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -34282,32 +34209,6 @@
         ],
         "episodes": [
           "hBrfe4hFuM0"
-        ]
-      }
-    },
-    "congressman-witnesses-odni-official-apologizing-to-david-gru-2026": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "eric-burlison"
-        ],
-        "episodes": [
-          "A2-y_HasHEw"
         ]
       }
     },
@@ -37625,7 +37526,7 @@
         ]
       }
     },
-    "danny-s-dmt-laser-experiments-reveal-code-behind-reality": {
+    "danny-s-dmt-laser-experiments-and-a-claimed-code": {
       "attestation": 0.1,
       "score": 0.2,
       "tier": "told-once",
@@ -39206,6 +39107,32 @@
         ]
       }
     },
+    "deep-prasad-on-esp-training-in-a-gifted-kids-program": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "deep-prasad"
+        ],
+        "episodes": [
+          "h6zMVkncTsE"
+        ]
+      }
+    },
     "deep-underground-bases-at-s4-and-dulce": {
       "attestation": 0.1,
       "score": 0.2,
@@ -40204,7 +40131,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -42599,7 +42526,7 @@
         "strongest_kind": "firsthand",
         "tellers": [
           "jake-barber",
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "OOr98r51Sj0",
@@ -44336,7 +44263,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -44496,34 +44423,6 @@
         ],
         "episodes": [
           "wlsQIbpEKSM"
-        ]
-      }
-    },
-    "duell-s-diary-records-meeting-the-president-on-the-mj-12-bri-1950": {
-      "attestation": 0.6,
-      "score": 1.2,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 2,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "Y7PLeu5rTv4",
-          "bVhSPH2A5Vw",
-          "jMJDFndJAwc"
         ]
       }
     },
@@ -44733,6 +44632,34 @@
         "episodes": [
           "09KP8XVf5nY",
           "LpLFWdsIU7M"
+        ]
+      }
+    },
+    "dulles-s-diary-records-meeting-the-president-on-the-mj-12-da-1950": {
+      "attestation": 0.6,
+      "score": 1.2,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 1,
+        "documents": 0,
+        "credited_documents": 2,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "host",
+        "tellers": [
+          "jesse-michels"
+        ],
+        "episodes": [
+          "Y7PLeu5rTv4",
+          "bVhSPH2A5Vw",
+          "jMJDFndJAwc"
         ]
       }
     },
@@ -46601,7 +46528,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -47436,32 +47363,6 @@
         ],
         "episodes": [
           "8XD1ZiuhXoY"
-        ]
-      }
-    },
-    "elevator-descent-at-the-facility-1980": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "randy-anderson"
-        ],
-        "episodes": [
-          "HxQN2tkQHs8"
         ]
       }
     },
@@ -49605,6 +49506,32 @@
         ]
       }
     },
+    "eric-davis-says-gaffney-headed-the-crash-retrieval-program-2008": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "eric-davis"
+        ],
+        "episodes": [
+          "xnxasfyHtfo"
+        ]
+      }
+    },
     "eric-davis-says-the-head-of-crash-retrieval-refused-to-talk-2000": {
       "attestation": 0.8,
       "score": 1.6,
@@ -51121,7 +51048,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -52582,7 +52509,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor",
+          "james-fowler",
           "skywatcher"
         ],
         "episodes": [
@@ -52694,7 +52621,7 @@
         ]
       }
     },
-    "felt-the-virgin-mary-s-presence-and-guidance-in-portugal-1998": {
+    "felt-the-virgin-mary-s-presence-and-guidance-in-portugal": {
       "attestation": 1.0,
       "score": 2.0,
       "tier": "told-once",
@@ -53522,7 +53449,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -54946,7 +54873,7 @@
         "strongest_kind": "firsthand",
         "tellers": [
           "jake-barber",
-          "james-valor",
+          "james-fowler",
           "matthew-pines"
         ],
         "episodes": [
@@ -57636,32 +57563,6 @@
         ]
       }
     },
-    "friend-with-the-same-slit-in-his-eye-is-a-raudive-expert": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "whitley-strieber"
-        ],
-        "episodes": [
-          "ABOP8ZJsyIk"
-        ]
-      }
-    },
     "friends-lab-work-becomes-a-weapon-in-months": {
       "attestation": 0.5,
       "score": 1.0,
@@ -57863,7 +57764,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -58031,34 +57932,6 @@
           "8Rr_nE65KkI",
           "u7g5Sn1DJF4",
           "zrmG2jBckgk"
-        ]
-      }
-    },
-    "gaffney-blocked-lockheed-to-bigelow-ufo-material-transfer-2008": {
-      "attestation": 1.6,
-      "score": 3.2,
-      "tier": "well-attested",
-      "profile": {
-        "independent_tellers": 2,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 1,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 2,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "journalist",
-        "tellers": [
-          "dylan-borland",
-          "jesse-michels"
-        ],
-        "episodes": [
-          "K4gYHs84BIc",
-          "ScE9FaDy-mE"
         ]
       }
     },
@@ -59177,32 +59050,6 @@
         ],
         "episodes": [
           "ABOP8ZJsyIk"
-        ]
-      }
-    },
-    "general-moelner-the-secret-craft-filled-a-reconnaissance-gap": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "nick-cook"
-        ],
-        "episodes": [
-          "G7Ns4Aq1tVc"
         ]
       }
     },
@@ -60711,32 +60558,6 @@
         ]
       }
     },
-    "gifted-kids-program-with-esp-training-from-miss-kaur": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "deep-prasad"
-        ],
-        "episodes": [
-          "h6zMVkncTsE"
-        ]
-      }
-    },
     "gillibrand-and-rubio-s-push-for-accountability-over-rogue-pr-2019": {
       "attestation": 0.25,
       "score": 0.5,
@@ -61174,7 +60995,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -61230,58 +61051,6 @@
         ],
         "episodes": [
           "ATJwqp5twAg"
-        ]
-      }
-    },
-    "glenn-gaffney-blocked-transfer-of-nhi-material-to-bigelow-2008": {
-      "attestation": 0.35,
-      "score": 0.7,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "u7g5Sn1DJF4"
-        ]
-      }
-    },
-    "glenn-gaffney-head-of-the-crash-retrieval-program-refused-to-2008": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "eric-davis"
-        ],
-        "episodes": [
-          "xnxasfyHtfo"
         ]
       }
     },
@@ -62547,7 +62316,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -62625,7 +62394,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -62685,8 +62454,8 @@
       }
     },
     "government-getting-ahead-of-service-members-ready-to-disclos-2017": {
-      "attestation": 0.5,
-      "score": 1.0,
+      "attestation": 0.25,
+      "score": 0.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -62694,14 +62463,14 @@
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
+        "secondhand": 0,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "secondhand",
+        "strongest_kind": "researcher",
         "tellers": [
           "tyler-cowen"
         ],
@@ -63364,6 +63133,58 @@
         ]
       }
     },
+    "grant-cameron-says-bill-moore-did-some-work-for-the-cia-1960": {
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
+        "tellers": [
+          "grant-cameron"
+        ],
+        "episodes": [
+          "fpUa3xJN64Q"
+        ]
+      }
+    },
+    "grant-cameron-says-carter-exposed-the-stealth-program-1980": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "grant-cameron"
+        ],
+        "episodes": [
+          "fpUa3xJN64Q"
+        ]
+      }
+    },
     "grant-cameron-told-disclosure-green-light-continued-after-cl-2016": {
       "attestation": 1.0,
       "score": 2.0,
@@ -63599,8 +63420,8 @@
       }
     },
     "gray-encounter-in-catskills-cabin-with-military-and-cia-obse-1980": {
-      "attestation": 0.75,
-      "score": 1.5,
+      "attestation": 0.5,
+      "score": 1.0,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -63612,7 +63433,7 @@
         "researcher": 0,
         "host": 0,
         "documents": 0,
-        "credited_documents": 1,
+        "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
         "strongest_kind": "secondhand",
@@ -64417,32 +64238,6 @@
         ]
       }
     },
-    "greer-briefed-clinton-s-cia-director-1993": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "steven-greer"
-        ],
-        "episodes": [
-          "areO7Mej44E"
-        ]
-      }
-    },
     "greer-briefs-admiral-wilson-j2-1997": {
       "attestation": 1.25,
       "score": 2.5,
@@ -64773,6 +64568,84 @@
         "repetitions": 0,
         "contradicted": false,
         "strongest_kind": "firsthand",
+        "tellers": [
+          "steven-greer"
+        ],
+        "episodes": [
+          "areO7Mej44E"
+        ]
+      }
+    },
+    "greer-says-he-briefed-clinton-s-cia-director-1993": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "steven-greer"
+        ],
+        "episodes": [
+          "areO7Mej44E"
+        ]
+      }
+    },
+    "greer-says-john-mack-s-abduction-cases-were-done-by-humans-1990": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "steven-greer"
+        ],
+        "episodes": [
+          "areO7Mej44E"
+        ]
+      }
+    },
+    "greer-says-most-of-the-stan-meyer-group-were-killed": {
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
         "tellers": [
           "steven-greer"
         ],
@@ -67919,23 +67792,23 @@
       }
     },
     "harold-malmgren-s-cia-connections-and-ida-cover-1960": {
-      "attestation": 1.25,
-      "score": 2.5,
+      "attestation": 0.75,
+      "score": 1.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
-        "firsthand": 1,
+        "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 0,
+        "secondhand": 1,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "firsthand",
+        "strongest_kind": "secondhand",
         "tellers": [
           "jesse-michels"
         ],
@@ -68979,7 +68852,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -69268,7 +69141,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -70095,32 +69968,6 @@
         ]
       }
     },
-    "hidden-weapons-bunker-under-a-fake-generator-at-saddam-s-com": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "lyn-buchanan"
-        ],
-        "episodes": [
-          "1sxmSMzqnmA"
-        ]
-      }
-    },
     "hieroglyphics-reported-at-historical-ufo-crashes-1947": {
       "attestation": 0.1,
       "score": 0.2,
@@ -70671,8 +70518,8 @@
       }
     },
     "hitler-orders-arrest-of-occultists-and-astrologers-after-hes-1941": {
-      "attestation": 0.5,
-      "score": 1.0,
+      "attestation": 0.25,
+      "score": 0.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -70684,7 +70531,7 @@
         "researcher": 1,
         "host": 0,
         "documents": 0,
-        "credited_documents": 1,
+        "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
         "strongest_kind": "researcher",
@@ -73026,7 +72873,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -74469,7 +74316,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -74495,7 +74342,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -74625,7 +74472,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -74808,7 +74655,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -76283,7 +76130,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -80584,32 +80431,6 @@
         ]
       }
     },
-    "jimmy-carter-exposes-the-stealth-program-1980": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "grant-cameron"
-        ],
-        "episodes": [
-          "fpUa3xJN64Q"
-        ]
-      }
-    },
     "jimmy-carter-s-1969-ufo-sighting": {
       "attestation": 0.75,
       "score": 1.5,
@@ -81777,32 +81598,6 @@
         ]
       }
     },
-    "john-mack-s-abduction-cases-were-done-by-humans-1990": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "steven-greer"
-        ],
-        "episodes": [
-          "areO7Mej44E"
-        ]
-      }
-    },
     "john-mack-s-death-in-a-car-crash-sheehan-looked-into-it-2004": {
       "attestation": 1.0,
       "score": 2.0,
@@ -81855,7 +81650,7 @@
         ]
       }
     },
-    "john-mack-s-final-manuscript-when-worldviews-collide-2000": {
+    "john-mack-s-final-manuscript-when-worldviews-collide": {
       "attestation": 1.25,
       "score": 2.5,
       "tier": "told-once",
@@ -82806,7 +82601,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -84469,17 +84264,17 @@
       }
     },
     "karst-cave-and-tunnel-system-venting-hydrogen-sulfide-under": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "well-attested",
+      "attestation": 0.75,
+      "score": 1.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 2,
@@ -84487,8 +84282,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "geoffrey-drumm",
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "BSXdnsyCqxw",
@@ -87635,17 +87429,17 @@
       }
     },
     "land-of-chem-theory-pyramids-as-chemical-plants": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-by-several",
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
@@ -87653,8 +87447,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "geoffrey-drumm",
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "51N8OxqZIWY",
@@ -91309,23 +91102,23 @@
       }
     },
     "liberation-times-piece-on-the-legacy-program-ecosystem-doe-c": {
-      "attestation": 0.85,
-      "score": 1.7,
+      "attestation": 0.35,
+      "score": 0.7,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
-        "journalist": 1,
+        "journalist": 0,
         "secondhand": 0,
         "researcher": 0,
-        "host": 0,
+        "host": 1,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "journalist",
+        "strongest_kind": "host",
         "tellers": [
           "jesse-michels"
         ],
@@ -94102,6 +93895,32 @@
         ]
       }
     },
+    "lyn-buchanan-remote-views-a-weapons-bunker-at-saddam-s-comp": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "lyn-buchanan"
+        ],
+        "episodes": [
+          "1sxmSMzqnmA"
+        ]
+      }
+    },
     "lynda-bird-johnson-says-lbj-valued-george-ball-1960": {
       "attestation": 0.5,
       "score": 1.0,
@@ -95569,6 +95388,32 @@
         ]
       }
     },
+    "man-who-said-he-was-naval-intelligence-courts-dark-skies-1993": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "brent-friedman"
+        ],
+        "episodes": [
+          "yJUBSuPh1pM"
+        ]
+      }
+    },
     "man-who-says-he-was-in-the-gate-program": {
       "attestation": 0.5,
       "score": 1.0,
@@ -95803,32 +95648,6 @@
         ],
         "episodes": [
           "fzvwBBSmWYA"
-        ]
-      }
-    },
-    "manson-modeled-his-life-on-heinlein-s-stranger-in-a-strange-1960": {
-      "attestation": 0.35,
-      "score": 0.7,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "51N8OxqZIWY"
         ]
       }
     },
@@ -97734,7 +97553,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -100377,17 +100196,17 @@
       }
     },
     "metal-ore-veins-with-rare-earths-gold-and-platinum-beneath-t": {
-      "attestation": 0.75,
-      "score": 1.5,
-      "tier": "well-attested",
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
@@ -100395,8 +100214,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "geoffrey-drumm",
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "BSXdnsyCqxw",
@@ -101457,6 +101275,60 @@
         ]
       }
     },
+    "michels-cites-knapp-that-gaffney-blocked-a-transfer-2008": {
+      "attestation": 1.6,
+      "score": 3.2,
+      "tier": "well-attested",
+      "profile": {
+        "independent_tellers": 2,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 1,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 2,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "journalist",
+        "tellers": [
+          "dylan-borland",
+          "jesse-michels"
+        ],
+        "episodes": [
+          "K4gYHs84BIc",
+          "ScE9FaDy-mE"
+        ]
+      }
+    },
+    "michels-cites-testimony-that-gaffney-blocked-a-transfer-2008": {
+      "attestation": 0.35,
+      "score": 0.7,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 1,
+        "documents": 0,
+        "credited_documents": 1,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "host",
+        "tellers": [
+          "jesse-michels"
+        ],
+        "episodes": [
+          "u7g5Sn1DJF4"
+        ]
+      }
+    },
     "michels-s-own-sighting-at-the-start-of-his-show": {
       "attestation": 1.0,
       "score": 2.0,
@@ -101480,6 +101352,60 @@
         ],
         "episodes": [
           "aGqFOxuYRT0"
+        ]
+      }
+    },
+    "michels-says-clapper-and-brennan-speak-of-roswell-in-a-film-1947": {
+      "attestation": 0.35,
+      "score": 0.7,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 1,
+        "documents": 0,
+        "credited_documents": 1,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "host",
+        "tellers": [
+          "jesse-michels"
+        ],
+        "episodes": [
+          "8Rr_nE65KkI",
+          "ATJwqp5twAg",
+          "kccrkCGGzX4"
+        ]
+      }
+    },
+    "michels-says-manson-modeled-his-life-on-a-heinlein-novel-1960": {
+      "attestation": 0.35,
+      "score": 0.7,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 1,
+        "documents": 0,
+        "credited_documents": 1,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "host",
+        "tellers": [
+          "jesse-michels"
+        ],
+        "episodes": [
+          "51N8OxqZIWY"
         ]
       }
     },
@@ -102615,6 +102541,32 @@
         ]
       }
     },
+    "mishlove-says-ted-owens-pressed-team-owners-for-money-1970": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "jeffrey-mishlove"
+        ],
+        "episodes": [
+          "lcaY-rd9Dhc"
+        ]
+      }
+    },
     "missile-fields-as-the-obvious-place-for-the-watchers-1945": {
       "attestation": 0.1,
       "score": 0.2,
@@ -103323,23 +103275,23 @@
       }
     },
     "mk-ultra-lsd-dosing-death-at-new-york-hospital-and-cover-up-1950": {
-      "attestation": 1.0,
-      "score": 2.0,
+      "attestation": 0.5,
+      "score": 1.0,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
-        "firsthand": 1,
+        "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 0,
+        "secondhand": 1,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "firsthand",
+        "strongest_kind": "secondhand",
         "tellers": [
           "daniel-sheehan"
         ],
@@ -104207,7 +104159,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -104237,32 +104189,6 @@
         ],
         "episodes": [
           "dfPfPB601hw"
-        ]
-      }
-    },
-    "mother-faking-telepathy-on-danny-jones-s-show": {
-      "attestation": 0.35,
-      "score": 0.7,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
-        "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "host",
-        "tellers": [
-          "jesse-michels"
-        ],
-        "episodes": [
-          "2-GeTxXi670"
         ]
       }
     },
@@ -104831,7 +104757,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -105041,7 +104967,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -108713,34 +108639,6 @@
         ]
       }
     },
-    "newton-and-gebauer-framed-in-fraud-trial-over-doodlebug-devi-1950": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "well-attested",
-      "profile": {
-        "independent_tellers": 2,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 2,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 2,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "scott-ramsey",
-          "uapgerb"
-        ],
-        "episodes": [
-          "OZ_oCpKYQJ0",
-          "u7g5Sn1DJF4"
-        ]
-      }
-    },
     "newton-diaries-sarbacher-tells-wilbur-smith-ufos-are-top-sec-1950": {
       "attestation": 1.0,
       "score": 2.0,
@@ -108947,6 +108845,32 @@
         ],
         "episodes": [
           "1zRWi_r3HRM"
+        ]
+      }
+    },
+    "nick-cook-infers-a-secret-craft-filled-a-reconnaissance-gap": {
+      "attestation": 0.5,
+      "score": 1.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 1,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "secondhand",
+        "tellers": [
+          "nick-cook"
+        ],
+        "episodes": [
+          "G7Ns4Aq1tVc"
         ]
       }
     },
@@ -109204,7 +109128,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -109851,8 +109775,8 @@
       }
     },
     "nixon-ended-the-apollo-program-and-scrapped-the-saturn-fleet-1969": {
-      "attestation": 0.25,
-      "score": 0.5,
+      "attestation": 0.1,
+      "score": 0.2,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -109861,15 +109785,15 @@
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
+        "researcher": 0,
+        "host": 1,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "researcher",
+        "strongest_kind": "host",
         "tellers": [
-          "randall-carlson"
+          "jesse-michels"
         ],
         "episodes": [
           "JGE1NIGhBzw"
@@ -113225,32 +113149,6 @@
         ]
       }
     },
-    "office-of-naval-intelligence-man-offers-dark-skies-creators-1993": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "brent-friedman"
-        ],
-        "episodes": [
-          "yJUBSuPh1pM"
-        ]
-      }
-    },
     "office-of-naval-intelligence-reports-tim-gallaudet-on-usos": {
       "attestation": 0.35,
       "score": 0.7,
@@ -115168,7 +115066,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -115220,7 +115118,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -115902,32 +115800,6 @@
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "jeffrey-mishlove"
-        ],
-        "episodes": [
-          "lcaY-rd9Dhc"
-        ]
-      }
-    },
-    "owens-extorts-sports-team-owners-and-a-suicide-follows-1970": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
         "strongest_kind": "researcher",
@@ -117778,23 +117650,23 @@
       }
     },
     "pat-price-remote-views-a-file-inside-a-cia-facility-1970": {
-      "attestation": 1.25,
-      "score": 2.5,
+      "attestation": 0.75,
+      "score": 1.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
-        "firsthand": 1,
+        "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 0,
+        "secondhand": 1,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "firsthand",
+        "strongest_kind": "secondhand",
         "tellers": [
           "daniel-sheehan"
         ],
@@ -119464,6 +119336,32 @@
         ],
         "episodes": [
           "4zd4LhS1WpM"
+        ]
+      }
+    },
+    "peter-levenda-worked-beside-a-cia-colleague-of-howard-hunt-1979": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 1,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 0,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "firsthand",
+        "tellers": [
+          "peter-levenda"
+        ],
+        "episodes": [
+          "Y7PLeu5rTv4"
         ]
       }
     },
@@ -123310,23 +123208,23 @@
       }
     },
     "primakov-proposes-that-the-svr-keep-arafat-alive-and-the-cia-1993": {
-      "attestation": 0.5,
-      "score": 1.0,
+      "attestation": 1.0,
+      "score": 2.0,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
-        "firsthand": 0,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 1,
+        "secondhand": 0,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "secondhand",
+        "strongest_kind": "firsthand",
         "tellers": [
           "rolf-mowatt-larssen"
         ],
@@ -124571,7 +124469,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -126858,7 +126756,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -127440,6 +127338,32 @@
         ]
       }
     },
+    "ramsay-on-the-hills-accounts-to-air-force-and-psychologist-1961": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "chris-ramsay"
+        ],
+        "episodes": [
+          "h3u8EkGI8OQ"
+        ]
+      }
+    },
     "ramsays-14-000-retrieval-reenactment": {
       "attestation": 1.0,
       "score": 2.0,
@@ -127650,6 +127574,7 @@
         "episodes": [
           "-0g3lLGxNfc",
           "GQlWf54K_7Y",
+          "HxQN2tkQHs8",
           "JE1oM89dpBc",
           "OOr98r51Sj0",
           "Sct30Qijfv8",
@@ -127791,27 +127716,26 @@
         ]
       }
     },
-    "ransone-s-college-ufo-sighting-in-the-eyes-on-cinema-video-1960": {
-      "attestation": 1.25,
-      "score": 2.5,
-      "tier": "well-attested",
+    "ransone-s-college-ufo-sighting-in-the-eyes-on-cinema-video-1971": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
-        "firsthand": 0,
+        "independent_tellers": 1,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 2,
+        "secondhand": 0,
         "researcher": 0,
         "host": 0,
         "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
+        "credited_documents": 0,
+        "repetitions": 1,
         "contradicted": false,
-        "strongest_kind": "secondhand",
+        "strongest_kind": "firsthand",
         "tellers": [
-          "greg-malatzi",
-          "jesse-michels"
+          "valerie-ransone"
         ],
         "episodes": [
           "2-GeTxXi670",
@@ -131267,6 +131191,34 @@
           "fpUa3xJN64Q",
           "nTiFs8LudUo",
           "wE_hmeP-Q30"
+        ]
+      }
+    },
+    "researchers-say-newton-and-gebauer-were-unfairly-tried-1950": {
+      "attestation": 1.0,
+      "score": 2.0,
+      "tier": "well-attested",
+      "profile": {
+        "independent_tellers": 2,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 2,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 2,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "scott-ramsey",
+          "uapgerb"
+        ],
+        "episodes": [
+          "OZ_oCpKYQJ0",
+          "u7g5Sn1DJF4"
         ]
       }
     },
@@ -137819,7 +137771,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -137871,7 +137823,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -138636,7 +138588,7 @@
         "strongest_kind": "researcher",
         "tellers": [
           "filippo-biondi",
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8",
@@ -140405,7 +140357,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor",
+          "james-fowler",
           "matthew-pines"
         ],
         "episodes": [
@@ -140433,7 +140385,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -141057,36 +141009,6 @@
         ]
       }
     },
-    "senior-intelligence-official-and-his-wife-abducted": {
-      "attestation": 1.5,
-      "score": 3.0,
-      "tier": "told-by-several",
-      "profile": {
-        "independent_tellers": 3,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 3,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "bob-mcgwier",
-          "jesse-michels",
-          "peter-levenda"
-        ],
-        "episodes": [
-          "2Xxmguz0GEQ",
-          "LpLFWdsIU7M",
-          "Y7PLeu5rTv4"
-        ]
-      }
-    },
     "senior-navy-sources-say-the-greys-genetic-collection-has-end": {
       "attestation": 0.5,
       "score": 1.0,
@@ -141470,7 +141392,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -145461,7 +145383,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -146802,32 +146724,6 @@
         ]
       }
     },
-    "stan-meyer-collection-group-killed": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "steven-greer"
-        ],
-        "episodes": [
-          "areO7Mej44E"
-        ]
-      }
-    },
     "stan-meyer-poisoned-per-his-twin-steve-1998": {
       "attestation": 0.5,
       "score": 1.0,
@@ -147037,8 +146933,8 @@
       }
     },
     "stargate-as-a-vestibule-for-a-deeper-black-program-pat-price-1970": {
-      "attestation": 0.1,
-      "score": 0.2,
+      "attestation": 0.25,
+      "score": 0.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
@@ -147047,15 +146943,15 @@
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 0,
-        "host": 1,
+        "researcher": 1,
+        "host": 0,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "host",
+        "strongest_kind": "researcher",
         "tellers": [
-          "jesse-michels"
+          "jason-jorjani"
         ],
         "episodes": [
           "EzPmG_7WhXc"
@@ -147967,6 +147863,32 @@
         "episodes": [
           "2SQXAPCdmPE",
           "9QMrhcpJq8I"
+        ]
+      }
+    },
+    "steven-greer-says-tesla-was-killed-in-1943": {
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
+      "profile": {
+        "independent_tellers": 1,
+        "firsthand": 0,
+        "official_records": 0,
+        "official_conclusions": 0,
+        "journalist": 0,
+        "secondhand": 0,
+        "researcher": 1,
+        "host": 0,
+        "documents": 0,
+        "credited_documents": 0,
+        "repetitions": 0,
+        "contradicted": false,
+        "strongest_kind": "researcher",
+        "tellers": [
+          "steven-greer"
+        ],
+        "episodes": [
+          "areO7Mej44E"
         ]
       }
     },
@@ -150526,7 +150448,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -150898,28 +150820,27 @@
       }
     },
     "talbert-newspaper-series-on-1950s-aerospace-anti-gravity-int": {
-      "attestation": 2.6,
-      "score": 5.2,
+      "attestation": 1.85,
+      "score": 3.7,
       "tier": "well-attested",
       "profile": {
-        "independent_tellers": 4,
+        "independent_tellers": 3,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 1,
+        "secondhand": 0,
         "researcher": 2,
         "host": 1,
         "documents": 0,
-        "credited_documents": 6,
+        "credited_documents": 5,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "secondhand",
+        "strongest_kind": "researcher",
         "tellers": [
           "hal-puthoff",
           "jason-jorjani",
-          "jesse-michels",
-          "john-brandenburg"
+          "jesse-michels"
         ],
         "episodes": [
           "EzPmG_7WhXc",
@@ -151680,7 +151601,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -153098,32 +153019,6 @@
         ]
       }
     },
-    "tesla-killed-in-1943": {
-      "attestation": 0.25,
-      "score": 0.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 1,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "researcher",
-        "tellers": [
-          "steven-greer"
-        ],
-        "episodes": [
-          "areO7Mej44E"
-        ]
-      }
-    },
     "tesla-offers-his-work-to-soviet-and-german-sources": {
       "attestation": 0.25,
       "score": 0.5,
@@ -153417,17 +153312,17 @@
       }
     },
     "tethys-sea-seabed-and-hydrothermal-vents-at-giza": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-by-several",
+      "attestation": 0.25,
+      "score": 0.5,
+      "tier": "told-once",
       "profile": {
-        "independent_tellers": 2,
+        "independent_tellers": 1,
         "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 2,
+        "researcher": 1,
         "host": 0,
         "documents": 0,
         "credited_documents": 0,
@@ -153435,8 +153330,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "geoffrey-drumm",
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "BSXdnsyCqxw",
@@ -153703,7 +153597,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -153729,7 +153623,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -154068,7 +153962,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -155878,7 +155772,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -156190,7 +156084,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -156294,7 +156188,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -163237,7 +163131,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "james-valor"
+          "james-fowler"
         ],
         "episodes": [
           "y_8IKKcTntQ"
@@ -165357,7 +165251,7 @@
         "contradicted": false,
         "strongest_kind": "researcher",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"
@@ -171075,23 +170969,23 @@
       }
     },
     "washington-post-reporter-hunts-for-information-on-the-psychi-1970": {
-      "attestation": 0.75,
-      "score": 1.5,
+      "attestation": 1.25,
+      "score": 2.5,
       "tier": "told-once",
       "profile": {
         "independent_tellers": 1,
-        "firsthand": 0,
+        "firsthand": 1,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
-        "secondhand": 1,
+        "secondhand": 0,
         "researcher": 0,
         "host": 0,
         "documents": 0,
         "credited_documents": 1,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "secondhand",
+        "strongest_kind": "firsthand",
         "tellers": [
           "joe-mcmoneagle"
         ],
@@ -171251,8 +171145,8 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
+          "geoffrey-drumm",
           "graham-hancock",
-          "jeffrey-drum",
           "jesse-michels",
           "matt-lacroix",
           "randall-carlson"
@@ -171905,23 +171799,23 @@
       }
     },
     "wewelsburg-castle-seances-of-himmler-s-ss-knights-1930": {
-      "attestation": 1.1,
-      "score": 2.2,
-      "tier": "well-attested",
+      "attestation": 0.35,
+      "score": 0.7,
+      "tier": "told-by-several",
       "profile": {
         "independent_tellers": 2,
-        "firsthand": 1,
+        "firsthand": 0,
         "official_records": 0,
         "official_conclusions": 0,
         "journalist": 0,
         "secondhand": 0,
-        "researcher": 0,
+        "researcher": 1,
         "host": 1,
         "documents": 0,
         "credited_documents": 0,
         "repetitions": 0,
         "contradicted": false,
-        "strongest_kind": "firsthand",
+        "strongest_kind": "researcher",
         "tellers": [
           "jesse-michels",
           "peter-levenda"
@@ -174094,32 +173988,6 @@
         ]
       }
     },
-    "working-beside-hunt-s-cia-colleague-arthur-hawkberg-in-queen-1979": {
-      "attestation": 1.0,
-      "score": 2.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 1,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 0,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "firsthand",
-        "tellers": [
-          "peter-levenda"
-        ],
-        "episodes": [
-          "Y7PLeu5rTv4"
-        ]
-      }
-    },
     "working-next-to-the-z-machine-at-sandia": {
       "attestation": 1.0,
       "score": 2.0,
@@ -174706,7 +174574,7 @@
         ]
       }
     },
-    "x-files-pilot-craft-design-based-on-john-duza-stories-1993": {
+    "x-files-pilot-craft-design-based-on-john-desouza-stories-1993": {
       "attestation": 0.25,
       "score": 0.5,
       "tier": "told-once",
@@ -175146,7 +175014,7 @@
         "contradicted": false,
         "strongest_kind": "secondhand",
         "tellers": [
-          "jeffrey-drum"
+          "geoffrey-drumm"
         ],
         "episodes": [
           "NvQXmtcwHA8"

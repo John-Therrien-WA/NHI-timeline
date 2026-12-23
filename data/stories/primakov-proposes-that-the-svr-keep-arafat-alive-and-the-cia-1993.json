@@ -18,7 +18,7 @@
       "to_s": 9987.0,
       "teller": "rolf-mowatt-larssen",
       "quote": ">> \"Our goal will be to keep Arafat alive. Your goal will be to keep Rabin alive.\"",
-      "kind": "secondhand",
+      "kind": "firsthand",
       "cites": [
         "yevgeny-primakov"
       ],
@@ -27,21 +27,21 @@
   ],
   "related": [],
   "tags": [],
-  "score": 1.0,
+  "score": 2.0,
   "profile": {
     "independent_tellers": 1,
-    "firsthand": 0,
+    "firsthand": 1,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
     "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "firsthand",
     "tellers": [
       "rolf-mowatt-larssen"
     ],
@@ -49,7 +49,8 @@
       "ATJwqp5twAg"
     ]
   },
-  "attestation": 0.5,
+  "attestation": 1.0,
   "tier": "told-once",
-  "plain": "In Moscow in 1993, Yevgeny Primakov, then head of the SVR, Russia's foreign intelligence service, is said to have offered the CIA a deal: \"Our goal will be to keep Arafat alive. Your goal will be to keep Rabin alive.\" Rolf Mowatt-Larssen, a former CIA officer, tells Michels this as something Primakov said to him, an offer that would have had rival spy services each guarding a different side's leader in the Middle East peace process."
+  "plain": "In Moscow in 1993, Yevgeny Primakov, then head of the SVR, Russia's foreign intelligence service, is said to have offered the CIA a deal: \"Our goal will be to keep Arafat alive. Your goal will be to keep Rabin alive.\" Rolf Mowatt-Larssen, a former CIA officer, tells Michels this as something Primakov said to him, an offer that would have had rival spy services each guarding a different side's leader in the Middle East. He thought it was genius and sent it on to his superiors, he says, but everybody thought he was insane and it was never considered.",
+  "plain_by": "hand"
 }

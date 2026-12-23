@@ -1,6 +1,6 @@
 {
   "id": "angleton-probably-leaked-the-mj12-documents",
-  "title": "Michels, citing Harold Malmgren, says Angleton probably leaked the MJ12 documents",
+  "title": "Michels says Angleton probably leaked the MJ12 documents",
   "era": null,
   "years": null,
   "place": "united-states",
@@ -15,9 +15,8 @@
       "to_s": 7937.0,
       "teller": "jesse-michels",
       "quote": "is probably responsible for the MJ12 docks getting leaked",
-      "kind": "secondhand",
+      "kind": "host",
       "cites": [
-        "harold-malmgren",
         "james-angleton"
       ],
       "documents": [
@@ -29,25 +28,25 @@
     {
       "story": "falcon-and-the-mj-12-films-from-dia-humint-and-angleton-s-ch-1980",
       "relation": "variant",
-      "note": "Both concern Angleton's part in the MJ12 documents. This telling says Angleton probably leaked them, per Malmgren; the story says his chop shop made them and a DIA officer passed them on."
+      "note": "Both concern Angleton's part in the MJ12 documents. This telling says Angleton probably leaked them, as Michels's own aside; the story says his chop shop made them and a DIA officer passed them on."
     }
   ],
   "tags": [],
-  "score": 1.5,
+  "score": 0.7,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
     "official_records": 0,
     "official_conclusions": 0,
     "journalist": 0,
-    "secondhand": 1,
+    "secondhand": 0,
     "researcher": 0,
-    "host": 0,
+    "host": 1,
     "documents": 0,
     "credited_documents": 1,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "secondhand",
+    "strongest_kind": "host",
     "tellers": [
       "jesse-michels"
     ],
@@ -55,8 +54,8 @@
       "CiQTBOQ1dTg"
     ]
   },
-  "attestation": 0.75,
+  "attestation": 0.35,
   "tier": "told-once",
-  "plain": "Michels says that James Jesus Angleton, the CIA's longtime head of counterintelligence, \"is probably responsible for\" the leak of the MJ-12 papers. He credits Harold Malmgren, a former adviser to US presidents whom he interviewed. The papers describe a supposed top-secret committee called Majestic 12, set up to handle crashed saucers. Michels adds that part of it may have been bait to catch Soviet spies, Angleton's great concern. If true, it would mean the papers came out through a deliberate move by an intelligence insider.",
+  "plain": "Michels says that James Jesus Angleton, the CIA's longtime head of counterintelligence, \"is probably responsible for\" the leak of the MJ-12 papers. He says it as an aside of his own, while retelling what Harold Malmgren, a former adviser to US presidents, told him about Angleton and a UFO crash in Italy. The papers describe a supposed top-secret committee called Majestic 12, set up to handle crashed saucers. Michels adds that part of it may have been bait to catch Soviet spies, Angleton's great concern. If true, it would mean the papers came out through a deliberate move by an intelligence insider.",
   "plain_by": "hand"
 }

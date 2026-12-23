@@ -1,6 +1,6 @@
 {
   "id": "stargate-as-a-vestibule-for-a-deeper-black-program-pat-price-1970",
-  "title": "Michels calls Stargate a vestibule for a deeper black program; Pat Price",
+  "title": "Jorjani suggests Stargate was a vestibule for a deeper black program; Pat Price",
   "era": "cold-war-late",
   "years": {
     "from": 1970,
@@ -16,9 +16,9 @@
       "episode": "EzPmG_7WhXc",
       "from_s": 10250.0,
       "to_s": 10265.0,
-      "teller": "jesse-michels",
+      "teller": "jason-jorjani",
       "quote": "The SRRI stargate program, etc. was shut down in '95 was really actually like a a >> vestibule >> for a darker deep black project that still exists. the one that you know Pat Price uh was recruited into and killed over.",
-      "kind": "host",
+      "kind": "researcher",
       "cites": [
         "pat-price"
       ],
@@ -33,7 +33,7 @@
     }
   ],
   "tags": [],
-  "score": 0.2,
+  "score": 0.5,
   "profile": {
     "independent_tellers": 1,
     "firsthand": 0,
@@ -41,21 +41,22 @@
     "official_conclusions": 0,
     "journalist": 0,
     "secondhand": 0,
-    "researcher": 0,
-    "host": 1,
+    "researcher": 1,
+    "host": 0,
     "documents": 0,
     "credited_documents": 0,
     "repetitions": 0,
     "contradicted": false,
-    "strongest_kind": "host",
+    "strongest_kind": "researcher",
     "tellers": [
-      "jesse-michels"
+      "jason-jorjani"
     ],
     "episodes": [
       "EzPmG_7WhXc"
     ]
   },
-  "attestation": 0.1,
+  "attestation": 0.25,
   "tier": "told-once",
-  "plain": "Michels suggests that Stargate, the US government's programme for psychic spying (known as remote viewing), which was run partly at SRI, a research institute in California, and shut down in 1995, was really only \"a vestibule\" for a darker, fully secret \"deep black project\" that still exists. He says this while talking with the philosopher Jason Jorjani, and adds that a remote viewer named Pat Price was recruited into that deeper project and \"killed over\" it. If true, the end of Stargate was only for show, and the real work went on out of sight."
+  "plain": "Stargate, the US government's programme for psychic spying (known as remote viewing), which was run partly at SRI, a research institute in California, and shut down in 1995, may really have been only a \"vestibule\" for a \"darker deep black project that still exists\". The philosopher Jason Jorjani puts this to Michels as \"one possible interpretation\", and adds that a remote viewer named Pat Price was recruited into that deeper project and \"killed over\" it. If true, the end of Stargate was only for show, and the real work went on out of sight.",
+  "plain_by": "hand"
 }

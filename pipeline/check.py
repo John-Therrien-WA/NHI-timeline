@@ -2321,6 +2321,11 @@ def public_build_problems(root: Root) -> list[str]:
                 out.append("expect: in the public data the vault keeps its free picture and the other story has none")
             if (root.site / "data.json").read_bytes() != full:
                 out.append("expect: the public build changed site/data.json")
+            f = root.stories / f"{alone}.json"
+            was = f.read_bytes()
+            save_json(f, {**load_json(f), "title": "Reworded since the build"})
+            refusal("a story reworded since the build", f"story {alone} (its words)", lambda: public.run(root, tmp / "stale", fetch))
+            f.write_bytes(was)
             asked.clear()
             public.run(root, to, fetch)
             if asked or snapshot(to) != first:

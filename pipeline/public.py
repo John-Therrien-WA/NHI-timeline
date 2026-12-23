@@ -4,7 +4,8 @@
     .venv/bin/python -m pipeline.public --hosts
 
 Run after `build`. The private artifact is built as before by the desktop-app kit from site/app.json; this stage
-reads the same page and data and edits neither. What it writes:
+reads the same page and data and edits neither. Built data that is not what data/ holds now (`stale`: a story taken out, reworded or given other
+pictures since) stops the run, so nothing withdrawn goes public. What it writes:
 
 - index.html: site/index.html with a title (the app's name in site/app.json), the Open Graph title and description,
   no kit/ scripts, an import map that names the served three.js, and two passages of the About overlay that differ
@@ -158,16 +159,27 @@ def picture_blocks(data: dict):
             yield f"person {pid}", p["image"]
 
 
-def public_data(root: Root, data: dict) -> tuple[dict, dict[str, Path], int]:
-    """(the data with the free-licensed pictures alone, each naming its public copy; {public path: source file}; the
-    number left out). Built data whose pictures are not those of the records in data/images/ stop the run."""
+def stale(root: Root, data: dict, plain: dict) -> list[str]:
+    """What the built data says otherwise than the repo's files: the stories held, their words and their pictures, the
+    headshots. A story taken out or reworded since the last build must not go public in its old form."""
     stories, people = root.load_dir(root.stories), root.load_dir(root.people)
     now, faces = images.blocks(root, stories, root.story_aliases(stories), people)
-    stale = [f"story {s['id']}" for s in data["stories"] if s["images"] != now.get(s["id"], [])]
-    stale += [f"person {pid}" for pid, p in data["people"].items() if p["image"] != faces.get(pid)]
-    if stale:
-        raise SystemExit(f"public: site/data.json has other pictures than data/images/ for {', '.join(stale[:5])}"
-                         + (f" and {len(stale) - 5} more" if len(stale) > 5 else "") + ": run pipeline.build first")
+    words = lambda s: ([s.get(k) or None for k in ("title", "claims", "years", "place", "place_text", "kind")],
+                       [(t["teller"], t.get("quote"), t.get("difference")) for t in s["tellings"]],
+                       [(e.get("by"), e.get("text")) for e in s.get("discussion", [])])
+    built = {s["id"]: s for s in data["stories"]}
+    out = [f"story {sid} (in one alone)" for sid in sorted(set(built) ^ set(stories))]
+    for sid in sorted(set(built) & set(stories)):
+        if words(built[sid]) != words(stories[sid]) or plain.get(sid) != (stories[sid].get("plain") or None):
+            out.append(f"story {sid} (its words)")
+        elif built[sid]["images"] != now.get(sid, []):
+            out.append(f"story {sid} (its pictures)")
+    return out + [f"person {pid} (the headshot)" for pid, p in data["people"].items() if p["image"] != faces.get(pid)]
+
+
+def public_data(root: Root, data: dict) -> tuple[dict, dict[str, Path], int]:
+    """(the data with the free-licensed pictures alone, each naming its public copy; {public path: source file}; the
+    number left out)."""
     copies: dict[str, Path] = {}
     dropped = 0
 
@@ -313,8 +325,11 @@ def run(root: Root, out: Path, fetch=images.download) -> dict:
     earlier = index.is_file() and GENERATOR in index.read_text(encoding="utf-8")
     if out.exists() and not earlier and any(out.iterdir()):
         raise SystemExit(f"public: {out} is neither empty nor an earlier public build: name another folder")
-    data, copies, dropped = public_data(root, load_json(root.site / "data.json"))
-    plain = load_json(root.site / "plain.json")
+    built, plain = load_json(root.site / "data.json"), load_json(root.site / "plain.json")
+    if old := stale(root, built, plain):
+        raise SystemExit(f"public: the built data is not what data/ holds for {', '.join(old[:5])}"
+                         + (f" and {len(old) - 5} more" if len(old) > 5 else "") + ": run pipeline.build first")
+    data, copies, dropped = public_data(root, built)
     scripts = {to: public_script(to, src.read_text(encoding="utf-8")) for to, src in page_sources().items()}
     if p := addon_problem(scripts):
         raise SystemExit(f"public: {p}")

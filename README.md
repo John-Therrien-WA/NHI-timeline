@@ -26,6 +26,7 @@ uv run python -m pipeline.score                         # score into each story,
 uv run python -m pipeline.explain --all --model opus    # claude -p, about twelve stories a call: a plain telling for every story, written ground up
 uv run python -m pipeline.images <manifest.json>        # found photographs in: site/images/<owner>/<n>.jpg, data/images/<owner>/<n>.json (--hosts: the sites it reaches)
 uv run python -m pipeline.build                         # site/data.json and site/data.js, the plain tellings in site/plain.json and site/plain.js
+uv run python -m pipeline.public --out <folder>         # the public copy of the page: a static folder with no fair-use picture and nothing loaded from other sites
 uv run python -m pipeline.check                         # every story has a telling, every id resolves, every quote is verbatim
 open site/index.html                                    # the 3D page from disk (reads site/data.js)
 python3 -m http.server -d site 8000                     # or over http (reads site/data.json): http://127.0.0.1:8000/
@@ -73,8 +74,18 @@ republished; `check` validates the map against `site/images/` and warns on an un
 Uploads and the map are a mechanical agent's chore (Haiku), with the exact file lists in its
 brief and the map written from the results; a builder spent 170k tokens on one such run. A
 publish with `files` from a new conversation is refused until the artifact has been seen there:
-first `action: list, scope: files`, then `action: read` of the page, then the publish. While any
-`fair-use` image is in `site/images/` the artifact stays private.
+first `action: list, scope: files`, then `action: read` of the page, then the publish. A fair-use picture is never in the public build (below); while one is in
+`site/images/`, the artifact stays private.
+
+To publish the public copy: it is the folder `nhi-timeline/` of the band site's checkout, linked from no menu, and holds
+only what `public` writes. After `build` and a commit, run `.venv/bin/python -m pipeline.public --out <folder>` where
+exactly the hosts `.venv/bin/python -m pipeline.public --hosts` prints are allowed (a rebuild of a folder that holds
+three.js already fetches nothing), with the folder in that checkout as `<folder>`; then commit there. A
+rebuild writes only the files that changed and removes those no longer in it. The stage needs `cwebp` on the path in the
+version it names. It writes the page with its own title and no `kit/` scripts, three.js from the folder itself, the
+free-licensed pictures as WebP copies of at most `PICTURE_PX`, and `legal/` from `site/public/legal.html`; then it reads the folder back and exits non-zero on
+anything that must not be public (`problems` in `pipeline/public.py`). The notes boxes copy a note as text there.
+It finds its places in `site/index.html` and `site/app.js` by tag, id or heading, and stops when one is gone: change it with them.
 
 To check a source: when a story names a public source (a paper, a book, a memo, a patent, a court
 record, an article), a scout finds it and returns a manifest entry (`schema.md`, Document): the
@@ -133,7 +144,7 @@ guidance instead of the keys: one finger looks around, two fingers move along ti
 pinch the globe.
 
 To see a change, walk the page: `CHROME_LAUNCHER_DIR=<folder of the shared Chrome launcher> node tests/walk.mjs <out folder>
-[stop,stop]` opens it in headless Chrome at each stop a visitor makes (desk and phone), leaves a picture per stop and
+[stop,stop] [--site=<folder>]` opens it (`site/`, or a public build with `--site`) in headless Chrome at each stop a visitor makes (desk and phone), leaves a picture per stop and
 `walk.json` with the load time, the frame times and the draw calls, and fails on a page error, an unmet expectation or more than 100 draw calls a frame. The marks to hold: at most
 about 100 draw calls and 6 ms of work a frame in every view, no text over text, no picture mostly behind another (it gives way to its star).
 
@@ -149,7 +160,7 @@ file; until it arrives the panel shows the story without its plain telling. At l
 every attestation and score from the profiles and refuses to draw when they differ from the stored values.
 
 Published as an artifact with the `db` capability, the notes box saves to the collection `notes` (the
-page's own box to `feedback`); anywhere else it copies the note as text. The published page also carries
+page's own box to `feedback`); anywhere else it copies the note as text and says where to take it (`data-notes-to` on the page's body, which the public copy sets). The published page also carries
 the `desktop` capability: "Install as app" (in the Claude desktop app's artifact menu, or the kit's offer
 in the page's footer where the install is available) makes it an app with its own window, Dock icon and
 application menu. The menu, its keys and the window come from the desktop-app kit's `KitApp`

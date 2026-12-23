@@ -147,6 +147,9 @@ def save_json(f: Path, obj) -> bool:
     return True
 
 
+# A path on one machine, written in pieces so this source never matches it: refused in every tracked text file
+# (check.public_tree_problems) and in every served one (public.problems).
+MACHINE_PATH = re.compile(r"/User" r"s/|~" r"/|/private" r"/tmp|/var" r"/folders")
 PICTURE_DATE_RULE = ("A picture date is YYYY, YYYY-MM or YYYY-MM-DD, or absent (the key left out or null); "
                      "a range, a decade or a century goes into the caption in words.")
 # The desktop-app kit is the one home of what a published artifact allows (its limits.json). Its folder is the

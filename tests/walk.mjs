@@ -1,21 +1,26 @@
 // walk.mjs: walks the page the way a visitor does, in real headless Chrome, and leaves a picture of every stop and a
 // table of how smoothly it ran. The page is WebGL, so a plain page capture cannot show it.
 //
-//   CHROME_LAUNCHER_DIR=<folder of chrome.mjs> node tests/walk.mjs <out folder> [stop,stop,...]
+//   CHROME_LAUNCHER_DIR=<folder of chrome.mjs> node tests/walk.mjs <out folder> [stop,stop,...] [--site=<folder>]
 //
-// Serves site/ itself on a free loopback port and stops it at the end. Writes <out>/<stop>.png and <out>/walk.json.
+// Serves site/ itself (or the folder --site names, such as a public build of pipeline.public) on a free loopback port and stops it at the end. Writes <out>/<stop>.png and <out>/walk.json.
 // A stop is an entry of STOPS below: a hash to open the page with, a viewport, and steps (click, key, hold, type, wheel,
 // wait, and expect: a line of JavaScript that must hold in the page). With no list, every stop is walked. Exit 1 when the page logged an error, showed its
 // failure screen, or drew more than DRAWS_MAX calls a frame.
 import { createServer } from "node:http";
+import { existsSync } from "node:fs";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { join, normalize, extname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const SITE = fileURLToPath(new URL("../site/", import.meta.url));
+const args = process.argv.slice(2).filter(a => !a.startsWith("--")), flags = process.argv.slice(2).filter(a => a.startsWith("--"));
+const other = flags.map(f => /^--site=(.+)$/.exec(f));
+if (other.length > 1 || other.includes(null)) throw new Error("walk.mjs: the one option is --site=<folder>, got " + flags.join(" "));
+const SITE = other.length ? join(resolve(other[0][1]), "/") : fileURLToPath(new URL("../site/", import.meta.url));
+if (!existsSync(join(SITE, "index.html"))) throw new Error("walk.mjs: no index.html in " + SITE);
 const dir = process.env.CHROME_LAUNCHER_DIR;
 if (!dir) throw new Error("walk.mjs: set CHROME_LAUNCHER_DIR to the folder that holds chrome.mjs");
-const out = process.argv[2];
+const out = args[0];
 if (!out) throw new Error("walk.mjs: name the output folder");
 const { launchChrome } = await import(pathToFileURL(resolve(dir, "chrome.mjs")).href);
 
@@ -72,7 +77,7 @@ const STOPS = {
   phonestory: { hash: "nohint", view: PHONE, steps: [...FIND("roswell"), ["wait", 4000]] },
 };
 
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png" };
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 const server = createServer(async (q, r) => {
   const p = normalize(decodeURIComponent(new URL(q.url, "http://x").pathname)).replace(/^(\.\.[\/\\])+/, "");
   const f = join(SITE, p === "/" ? "index.html" : p);
@@ -84,7 +89,7 @@ await new Promise(ok => server.listen(0, "127.0.0.1", ok));
 const base = "http://127.0.0.1:" + server.address().port + "/";
 
 const wait = ms => new Promise(ok => setTimeout(ok, ms));
-const names = process.argv[3] ? process.argv[3].split(",") : Object.keys(STOPS);
+const names = args[1] ? args[1].split(",") : Object.keys(STOPS);
 for (const n of names) if (!STOPS[n]) throw new Error("walk.mjs: no stop " + n + "; known: " + Object.keys(STOPS).join(", "));
 await mkdir(out, { recursive: true });
 const report = {};

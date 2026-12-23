@@ -2,7 +2,8 @@
    (the About overlay). On the published page with the db capability a story note is saved to the collection
    "notes" as { story, by, date, text, status: "open" } and a page note to the collection "feedback" as
    { by, date, text, status: "open", where }, and each box lists its open notes; anywhere else (from disk, over
-   local http) the note is copied as text for pasting into the chat. The name is remembered once for both boxes. */
+   local http, the public copy) the note is copied as text, and the box says where it goes next: into the chat, or what
+   the page's body names in data-notes-to. The name is remembered once for both boxes. */
 (function () {
   "use strict";
   const NHI = window.NHI = window.NHI || {};
@@ -20,6 +21,8 @@
   const NAME_KEY = "nhi-note-name";
   function remembered() { try { return localStorage.getItem(NAME_KEY) || ""; } catch (e) { return ""; } }
   function remember(name) { try { localStorage.setItem(NAME_KEY, name); } catch (e) { /* no storage: the name is asked again */ } }
+
+  const NEXT = document.body.dataset.notesTo || "paste it into the chat";   // what to do with a copied note
 
   // the clipboard, then the old copy command, then the text shown to copy by hand
   function copy(text) {
@@ -53,12 +56,12 @@
     const list = el("ul", { class: "notelist" });
     root.appendChild(list);
     let store = null;
-    status.textContent = "This copy of the page cannot save notes: the button copies the note as text, to paste back into the chat.";
+    status.textContent = "This copy of the page cannot save notes: the button copies the note as text; then " + NEXT + ".";
 
     function copyOut(n, why) {
       const t = spec.asText(n);
       return copy(t).then(ok => {
-        if (ok) { status.textContent = (why ? why + " " : "") + "The note is copied: paste it into the chat."; manual.hidden = true; text.value = ""; }
+        if (ok) { status.textContent = (why ? why + " " : "") + "The note is copied: " + NEXT + "."; manual.hidden = true; text.value = ""; }
         else { status.textContent = (why ? why + " " : "") + "The clipboard refused; copy the note below by hand."; manual.textContent = t; manual.hidden = false; }
       });
     }
@@ -79,7 +82,7 @@
 
     db().then(d => {
       if (stopped || !root.isConnected) return;
-      if (!d) { if (dbWhy) status.textContent = "Notes cannot be saved here (" + dbWhy + "): the button copies the note as text, to paste back into the chat."; return; }
+      if (!d) { if (dbWhy) status.textContent = "Notes cannot be saved here (" + dbWhy + "): the button copies the note as text; then " + NEXT + "."; return; }
       store = d;
       btn.textContent = "Save note";
       status.textContent = "Notes are saved with this page and read by a person before anything changes.";

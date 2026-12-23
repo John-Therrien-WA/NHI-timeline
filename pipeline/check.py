@@ -81,11 +81,11 @@ from . import clips, explain, extract, images, sources
 from .build import STORY_KEYS
 from . import documents as documents_stage
 from . import people as people_stage
-from .common import (artifact_limit, ASSET_URL_OFFSITE, ASSET_URL_PREFIXES, DATE, DESKTOP_PERMISSIONS_ALLOWED, DISCUSSION_KEYS, DISCUSSION_KINDS, DISCUSSION_ROLES, HTTP, NOTE_KEYS, PICTURE_DATE_RULE, REPO, RELATIONS,
+from .common import (artifact_limit, ASSET_URL_OFFSITE, ASSET_URL_PREFIXES, DATE, DESKTOP_PERMISSIONS_ALLOWED, DISCUSSION_KEYS, DISCUSSION_KINDS, DISCUSSION_ROLES, HTTP, MACHINE_PATH, NOTE_KEYS, PICTURE_DATE_RULE, REPO, RELATIONS,
                      STORY_KINDS, TELLING_KINDS, Captions, Root, document_aliases, is_document_id, load_json, norm_ws, person_aliases, person_id, rel, save_json, seconds, text_field)
 
 FIXTURES = REPO / "tests" / "fixtures"
-TEMP_PREFIXES = ("nhi-fixture-", "nhi-link-group-", "nhi-sources-", "nhi-fold-", "nhi-docfold-", "nhi-explain-shard-", "nhi-fetch-")
+TEMP_PREFIXES = ("nhi-fixture-", "nhi-link-group-", "nhi-sources-", "nhi-fold-", "nhi-docfold-", "nhi-explain-shard-", "nhi-fetch-", "nhi-public-")
 KEEP_TEMP = False  # --keep-temp: the temporary folders stay, each path printed
 
 
@@ -167,8 +167,7 @@ def page_manifest_problems() -> list[str]:
 
 # The repo is public: no tracked text carries a path on one machine or a note on how its tools are set up.
 # The patterns are written in pieces so this file's own source never matches them.
-# MACHINE_PATH holds in every tracked text file, the corpus included: no exemption.
-MACHINE_PATH = re.compile(r"/User" r"s/|~" r"/|/private" r"/tmp|/var" r"/folders")
+# common.MACHINE_PATH holds in every tracked text file, the corpus included: no exemption.
 # MACHINE_NOTE holds outside MACHINE_NOTE_EXEMPT, where third-party speech may use the words. MACHINE_NOTE_LOWER holds
 # its word in lower case only, so a proper name (Larry Hatch's *U* database in notes/prior-art.md) passes.
 MACHINE_NOTE = re.compile(r"allowed_" r"domains|sand" r"box|guard" r"rail|write" r" set|permission" r" prompt|shape" r" guard",
@@ -2262,6 +2261,114 @@ def stale_build_problems(root: Root) -> list[str]:
         f.write_text(kept, encoding="utf-8")
 
 
+def public_build_problems(root: Root) -> list[str]:
+    """`public.run` on the finished fixture root, the vault given a fair-use picture beside its free one and another
+    story a fair-use picture alone, three.js answered by invented bytes: the build holds the free picture and the
+    headshots as WebP and nothing of the fair-use ones, site/data.json is not touched, and a second build fetches
+    nothing and changes no byte. Then one fault at a time is planted in the build and `public.problems` must name it; a
+    three.js with other bytes, a data file older than its records and a folder of something else must be refused."""
+    from . import build, public
+    vault = "the-vault-beneath-mount-fictus-1971"
+    stories = root.load_dir(root.stories)
+    survivor = root.story_aliases(stories).get(vault, vault)  # the story that shows the vault's pictures
+    alone = next(s for s in sorted(stories) if s != survivor)
+    record = load_json(root.data / "images" / vault / "1.json")
+    jpeg = (root.site / "images" / vault / "1.jpg").read_bytes()
+    kept = {f: f.read_bytes() for f in (root.site / n for n in ("data.json", "data.js", "plain.json", "plain.js"))}
+    fake = {k: f"// {k}".encode() for k in public.THREE_SHA256}
+    asked: list[str] = []
+    made: list[Path] = []
+    out: list[str] = []
+
+    def fetch(url: str) -> bytes:
+        asked.append(url)
+        return fake[url.removeprefix(public.THREE_NPM)]
+
+    def refusal(what: str, needle: str, call) -> None:
+        try:
+            call()
+        except SystemExit as x:
+            if needle not in str(x):
+                out.append(f"expect: public refused {what} with {str(x)!r}, expected {needle!r}")
+        else:
+            out.append(f"expect: public did not refuse {what}")
+
+    tmp = make_temp("nhi-public-")
+    try:
+        for sid, n in ((vault, 90), (alone, 90)):
+            f, side = root.site / "images" / sid / f"{n}.jpg", root.data / "images" / sid / f"{n}.json"
+            made += [f, side]
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_bytes(jpeg)
+            save_json(side, {**record, "kind": "object", "file": f"images/{sid}/{n}.jpg", "credit": "Fixture Press",
+                             "licence": "Press image (fixture)", "licence_kind": "fair-use"})
+        with mock.patch.object(public, "THREE_SHA256", {k: hashlib.sha256(v).hexdigest() for k, v in fake.items()}), \
+                mock.patch("builtins.print"):
+            refusal("a data file older than its picture records", "run pipeline.build", lambda: public.run(root, tmp / "stale", fetch))
+            build.run(root, root.site / "data.json")
+            full = (root.site / "data.json").read_bytes()
+            to = tmp / "build"
+            public.run(root, to, fetch)
+            first = snapshot(to)
+            text = (to / "data.json").read_text(encoding="utf-8")
+            pictures = sorted(k for k in first if k.startswith("images/"))
+            want = sorted(["images/bo-fixture/1.webp", "images/fay-fixture/1.webp", f"images/{vault}/1.webp"])
+            if pictures != want:
+                out.append(f"expect: the public build holds the pictures {pictures}, expected {want}")
+            if "fair-use" in text or "Fixture Press" in text:
+                out.append("expect: the public data.json still names a fair-use picture or its credit")
+            if {s["id"]: len(s["images"]) for s in json.loads(text)["stories"] if s["id"] in (survivor, alone)} != {survivor: 1, alone: 0}:
+                out.append("expect: in the public data the vault keeps its free picture and the other story has none")
+            if (root.site / "data.json").read_bytes() != full:
+                out.append("expect: the public build changed site/data.json")
+            asked.clear()
+            public.run(root, to, fetch)
+            if asked or snapshot(to) != first:
+                out.append(f"expect: a second public build changes nothing, it fetched {asked} or changed a file")
+
+            def planted(what: str, needle: str, name: str, body: bytes) -> None:
+                f = to / name
+                was = f.read_bytes() if f.is_file() else None
+                f.parent.mkdir(parents=True, exist_ok=True)
+                f.write_bytes(body)
+                found = public.problems(to)
+                if not any(needle in p for p in found):
+                    out.append(f"expect: public.problems on {what} gives {found}, expected {needle!r}")
+                f.unlink() if was is None else f.write_bytes(was)
+
+            data, page = json.loads(text), (to / "index.html").read_bytes()
+            block = next(s for s in data["stories"] if s["id"] == survivor)["images"][0]
+            for what, change in (("a fair-use picture in the data", {"licence_kind": "fair-use"}),
+                                 ("a picture whose licence forbids the use", {"licence": "CC BY-NC-ND 4.0"})):
+                was = dict(block)
+                block.update(change)
+                planted(what, "has no free licence", "data.json", json.dumps(data).encode())
+                block.clear()
+                block.update(was)
+            planted("a picture file nothing names", "a picture nothing names", f"images/{vault}/90.webp", b"x")
+            planted("the asset map", "assets.json: not a file of the build", "assets.json", b"{}")
+            planted("a hidden file", "a name the public site does not serve", "js/_x.js", b"")
+            planted("a script from another site", "not a relative address", "index.html",
+                    page.replace(b"</body>", b'<script src="https://example.org/x.js"></script></body>'))
+            planted("a robots tag", "has a robots tag", "index.html", page.replace(b"</head>", b'<meta name="robots" content="noindex"></head>'))
+            planted("a storage key the legal page does not name", "browser-storage keys", "js/notes.js",
+                    (to / "js" / "notes.js").read_bytes() + b'\nlocalStorage.setItem("nhi-new-key", 1);')
+            refusal("a three.js with other bytes", "has the sha256", lambda: public.run(root, tmp / "other", lambda url: b"altered"))
+            (tmp / "taken").mkdir()
+            (tmp / "taken" / "letter.txt").write_text("not a build", encoding="utf-8")
+            refusal("a folder that is no public build", "neither empty nor an earlier public build", lambda: public.run(root, tmp / "taken", fetch))
+    finally:
+        for f in made:
+            f.unlink(missing_ok=True)
+        for d in {f.parent for f in made}:
+            if d.exists() and not any(d.iterdir()):
+                d.rmdir()
+        for f, body in kept.items():
+            f.write_bytes(body)
+        drop_temp(tmp)
+    return out
+
+
 def fixture_readme_problems() -> list[str]:
     """Every `*_problems` case run_fixture or expectations calls is named in tests/fixtures/README.md, which says
     what each proves."""
@@ -2439,6 +2546,7 @@ def _run_fixture(fixtures: Path, tmp: Path) -> list[str]:
     out += retired_summary_problems(root)
     out += quote_timecode_problems(root)
     out += stale_build_problems(root)
+    out += public_build_problems(root)
     out += explain_shard_problems(root)
     out += explain_answer_problems()
     out += review_size_problems(root)

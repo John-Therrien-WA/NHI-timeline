@@ -236,6 +236,16 @@ refuses, by name, a story file that still carries the retired `summary` field,
 `check.stale_build_problems` that it refuses a story in site/data.json whose keys are not the set
 `build.STORY_KEYS` names (a stale build still carrying `summary`).
 
+`check.public_build_problems` proves the public copy (`pipeline.public`), with invented bytes in place of three.js and
+the repo's own page. The vault gets a fair-use picture beside its free one and another story a fair-use picture
+alone: before `build` runs again the stage refuses the stale data; after it, the public folder holds the free picture and the
+two headshots as WebP, no fair-use picture, record or credit, the other story stands without a picture, `site/data.json` is
+untouched, and a second build fetches nothing and changes no byte. Then one fault at a time is planted in the folder (a
+fair-use picture in the data, a licence that forbids the use, a picture nothing names, the asset map, a hidden
+name, a script from another site, a robots tag, a browser-storage key the legal page does not name) and
+`public.problems` must name each. A three.js with other bytes and a folder that holds something else are refused. It
+needs `cwebp` on the path.
+
 `check.temp_cleanup_problems` proves that a fixture run that fails leaves no temporary folder behind:
 it copies the fixtures, writes the first prepared extract answer as broken JSON, runs the copy through
 `run_fixture` with `tempfile` pointed at a folder of its own, sees the run fail, and finds no folder of

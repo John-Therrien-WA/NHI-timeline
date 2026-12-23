@@ -1,5 +1,6 @@
 /* The story panel: what is told, by whom, where to hear it, how well it is attested at the reader's
    institutional trust, what it is linked to, the back and forth about it, and a box for notes.
+   Above the title stands what a story is here (as told, not a fact) and who tells it, so a visitor who comes by a story's link reads that first.
    A story's pictures (objects, places, people it is about, artworks) sit under the plain telling, a stand-in labelled as one; a teller's headshot sits only
    beside that teller's own tellings, never as the story's picture.
    NHI.panel(C) returns { render(sid) }. */
@@ -59,6 +60,12 @@
       const off = p.official_records + p.official_conclusions; if (off) bits.push(off + " official");
       const docs = p.documents + p.credited_documents;
       return "Told by " + (n === 1 ? "one person" : n + " people independently") + (bits.length ? ", " + bits.join(" and ") : "") + (docs ? ", with " + docs + (docs === 1 ? " document" : " documents") : "") + (p.contradicted ? ". Another story contradicts it" : "") + ".";
+    }
+    // what a story is here and who tells it: the independent tellers first, up to three names, the rest as a count
+    function toldLine(s) {
+      const names = [...new Set([...s.profile.tellers, ...s.tellings.map(t => t.teller)])].map(M.personName), more = names.length - 3;
+      const who = more > 0 ? names.slice(0, 3).join(", ") + " and " + more + " more" : names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names[0];
+      return "A story as told, not a fact. Told by " + who + ".";
     }
     // the first few, and a button for the rest
     function firstFew(items, few, build, what) {
@@ -184,6 +191,7 @@
       tag.appendChild(el("span", { class: "tierpill t" + s._tier }, M.TIERS[s._tier].name));
       if (s.notes_open) tag.appendChild(el("span", { class: "notebadge", title: "notes viewers left that are not yet read into the data" }, s.notes_open + (s.notes_open === 1 ? " open note" : " open notes")));
       body.appendChild(tag);
+      body.appendChild(el("p", { class: "told" }, toldLine(s)));
       body.appendChild(el("h2", null, s.title));
       const era = s.era ? M.eraById[s.era].era : null;
       body.appendChild(el("p", { class: "meta", title: era ? era.name + " (" + era.from + " to " + era.to + ")" : "no era" }, M.yearsText(s.years) + " · " + M.placeText(s)));

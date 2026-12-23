@@ -25,6 +25,10 @@ const FIND = q => [["click", "#search"], ["type", q], ["wait", 300], ["key", "En
 // no era or region name of the globe lies under the touch pad
 const PAD_CLEAR = `(() => { const p = document.getElementById("pad").getBoundingClientRect(), n = [...document.querySelectorAll(".era, .region")].map(e => e.getBoundingClientRect()).filter(r => r.width);
   return p.width > 0 && n.length > 0 && n.every(r => r.right <= p.left || r.left >= p.right || r.bottom <= p.top || r.top >= p.bottom); })()`;
+// the framing: the words under the page's name are to be read in full; an open story says it is told, and by whom, above its title, and About opens beside it
+const FRAMED = `(() => { const f = document.getElementById("framing"), p = f.parentElement; return f.textContent === "Stories, not facts." && f.offsetWidth > 0 && f.offsetWidth <= p.clientWidth; })()`;
+const TOLD = [["wait", 2500], ["expect", FRAMED], ["expect", "/^A story as told, not a fact\\. Told by .+\\.$/.test(document.querySelector('#panel h2').previousElementSibling.textContent)"],
+  ["click", "#btn-about"], ["expect", "!document.getElementById('about').hidden"], ["click", "#about-close"]];
 const STOPS = {
   welcome:   { hash: "", steps: [] },
   entrance:  { hash: "nohint", steps: [] },
@@ -57,6 +61,10 @@ const STOPS = {
   reset:     { hash: "nohint&year=1964", steps: [["click", "#legend-toggle"], ["click", "#tiers li"], ["click", "#kinds li"], ["expect", "document.querySelectorAll('.off').length === 3"], ["click", "#filters-reset"],
     ["expect", "document.querySelectorAll('.off').length === 0"]] },
   about:     { hash: "about", steps: [] },
+  told:      { hash: "story=robert-hastings-interviews-on-ufos-at-nuclear-bases-1940", steps: TOLD },   // a visitor who comes by a story's link
+  narrowtold: { hash: "story=robert-hastings-interviews-on-ufos-at-nuclear-bases-1940", view: { width: 1024, height: 768 }, steps: TOLD },
+  phonetold: { hash: "story=robert-hastings-interviews-on-ufos-at-nuclear-bases-1940", view: PHONE, steps: TOLD },
+  narrow:    { hash: "nohint&mode=map", view: { width: 1024, height: 768 }, steps: [["expect", FRAMED], ["click", "[data-mode=globe]"], ["wait", 1200], ["expect", FRAMED], ["click", "[data-mode=corridor]"], ["wait", 500], ["expect", FRAMED]] },
   phone:     { hash: "nohint", view: PHONE, steps: [["wait", 500]] },
   phonemap:  { hash: "nohint&mode=map", view: PHONE, steps: [["wait", 1000]] },
   phoneglobe: { hash: "nohint&mode=globe", view: PHONE, steps: [["wait", 2000], ["expect", PAD_CLEAR]] },

@@ -487,7 +487,7 @@
       const at = view.name === "globe" ? "globe" : view.sub() === "map" ? "map" : "corridor";
       document.querySelectorAll("#mode-seg button").forEach(b => { b.classList.toggle("on", b.dataset.mode === at); b.setAttribute("aria-selected", String(b.dataset.mode === at)); });
       document.body.classList.toggle("on-map", at === "map");
-      $("subtitle").textContent = { corridor: "Told on the podcast American Alchemy. Stories, not facts.", map: "All of time on one sheet, a lane for each kind of story.", globe: "Each story where it is set, rising from the ground with time. The ring: no place named." }[at];
+      $("view-says").textContent = { corridor: "Told on the podcast American Alchemy.", map: "All of time on one sheet, a lane for each kind of story.", globe: "Each story where it is set, rising from the ground with time. The ring: no place named." }[at];
       writeHash();
       if (desk) desk.refresh();
     }

@@ -47,7 +47,7 @@ the map leaves out are listed as one warning. When site/data.json exists, every 
 carries exactly the keys build writes (`build.STORY_KEYS`), so a stale build fails until build runs. Prints every problem, naming the
 story and the entry, and exits 1 when there is one. Then it lists, as warnings that never fail the
 check, the pairs of person ids of eight letters or more (hyphens dropped) within two edits of each
-other ("greg-malatzi" and "greg-malazzi"): usually one person under two spellings, to fold by hand
+other ("greg-malatzi" and "greg-malazzi"; also the told-once tellings `gap_claims` finds): usually one person under two spellings, to fold by hand
 through data/person-folds.json (a pair the file folds into one canonical, or lists as `distinct`, is not
 listed: `warned_pairs`). The repo is public: every text file git tracks holds no path on one machine
 (`MACHINE_PATH`), no tracked code builds one from the home folder (`MACHINE_HOME`), and every one outside the corpus,
@@ -77,7 +77,7 @@ from unittest import mock
 
 import json
 
-from . import clips, extract, images, sources
+from . import clips, explain, extract, images, sources
 from .build import STORY_KEYS
 from . import documents as documents_stage
 from . import people as people_stage
@@ -1367,6 +1367,17 @@ def warned_pairs(ids, doc: dict) -> list[tuple[str, str]]:
             if to.get(x, x) != to.get(y, y) and frozenset((x, y)) not in judged]
 
 
+def gap_claims(r: Root) -> list[tuple[str, str]]:
+    """The told-once stories whose plain telling, not written by hand, matches explain.GAP_CLAIM, with the words."""
+    tiers, out = load_json(r.data / "scores.json")["stories"], []
+    for f in sorted(r.stories.glob("*.json")):
+        s = load_json(f)
+        m = explain.GAP_CLAIM.search(s.get("plain") or "")
+        if m and s.get("plain_by") != "hand" and tiers[s["id"]]["tier"] == "told-once":
+            out.append((s["id"], m.group(0)))
+    return out
+
+
 def near_duplicate_problems() -> list[str]:
     """The near-duplicate warning pairs two spellings of one name and leaves short or distinct ids alone."""
     ids = ["greg", "greg-malatzi", "greg-malazzi", "james-fox", "james-woods", "bob-jameson", "robert-jameson", "donald-trump"]
@@ -2422,6 +2433,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"warning: people {x} and {y} may be one person; fold them through data/person-folds.json or list them there as distinct")
         if pairs:
             print(f"check: {len(pairs)} near-duplicate person pair(s), warnings only")
+        for sid, words in gap_claims(r):
+            print(f"warning: story {sid}: its plain telling may claim a gap (\"{words}\"); tell it again with explain --force, or leave it when the words are innocent")
         unmapped = unmapped_pictures(r, read[0])
         if unmapped:
             print(f"warning: {len(unmapped)} picture(s) under site/images have no asset in {ASSET_MAP}; the published page "

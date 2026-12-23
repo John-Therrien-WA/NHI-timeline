@@ -40,6 +40,15 @@ from . import llm
 from .common import REPO, Root, load_json, norm_ws, rel, save_json
 from .sources import note_only_documents, url_index
 
+# The wordings in which a plain telling claims that a teller leaves something unsaid (prompts/explain.md forbids it).
+# `check` lists the told-once stories that match as warnings: a match can be innocent (words inside a quotation).
+GAP_CLAIM = re.compile(
+    r"\bwithout (?:naming|saying|giving (?!away)|identifying|citing|stating|specifying|explaining|mentioning|describing|quoting|elaborating)"
+    r"|\b(?:does not|did not|do not|doesn't|didn't|never) (?:VERBS)s?\b"
+    r"|\b(?:gives?|offers?|names?|cites?|provides?) no\b|\b(?:is|are) not (?:given|identified|said|stated|named|explained)\b"
+    r"|\bno (?:source|name|date|place) (?:is |are )?(?:given|named)\b|\bunnamed\b|\bnot named\b|\b(?:leaves?|left) (?:unsaid|unnamed|unexplained|vague)\b"
+    .replace("VERBS", "say|name|identify|explain|specify|give|cite|mention|describe|elaborate|spell out|state"), re.I)
+
 BATCH = 12
 TIER_ORDER = {"well-attested": 0, "told-by-several": 1, "told-once": 2}
 TELLING_KINDS = {

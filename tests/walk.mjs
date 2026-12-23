@@ -40,6 +40,7 @@ const STOPS = {
   hover:     { hash: "nohint&year=1964", steps: [["wait", 1500], ["hover", 552, 640], ["wait", 400]] },
   search:    { hash: "nohint", steps: [["click", "#search"], ["type", "roswell"], ["wait", 500]] },
   story:     { hash: "nohint", steps: [...FIND("roswell"), ["wait", 4000]], measure: true },
+  standin:   { hash: "nohint&story=tweet-the-murder-of-the-first-public-sentient-ais", steps: [["wait", 4000], ["expect", "/^stand-in, /.test(document.querySelector('.imgstrip .ik').textContent)"]] },   // a story led by a picture that stands in says so
   rail:      { hash: "nohint&year=1947", steps: [["click", "#step-next"], ["wait", 1500], ["click", "#step-next"], ["wait", 2000]] },
   filters:   { hash: "nohint&year=1964", steps: [["click", "#legend-toggle"], ["wait", 600]] },
   trust:     { hash: "nohint&year=1964&trust=0.6", steps: [["wait", 800]] },

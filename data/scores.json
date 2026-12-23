@@ -20,14 +20,14 @@
   "tiers": {
     "well-attested": 351,
     "told-by-several": 152,
-    "told-once": 6140
+    "told-once": 6138
   },
   "counts": {
-    "stories": 6643,
-    "tellings": 9585,
-    "independent_tellers": 7282,
+    "stories": 6641,
+    "tellings": 9583,
+    "independent_tellers": 7280,
     "repetitions": 354,
-    "documents": 2421,
+    "documents": 2420,
     "contradicted": 0,
     "by_kind": {
       "cosmology": 128,
@@ -38,7 +38,7 @@
       "program": 997,
       "reverse-engineering": 156,
       "sighting": 497,
-      "testimony": 1785,
+      "testimony": 1783,
       "theory": 833
     }
   },
@@ -85432,32 +85432,6 @@
         ]
       }
     },
-    "king-charles-mountbatten-and-savile-s-black-berets-1970": {
-      "attestation": 0.5,
-      "score": 1.0,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 0,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "unidentified-guest"
-        ],
-        "episodes": [
-          "51N8OxqZIWY"
-        ]
-      }
-    },
     "king-frederick-shelters-hermetic-thinkers-descartes-fights-o": {
       "attestation": 0.35,
       "score": 0.7,
@@ -127739,32 +127713,6 @@
         ]
       }
     },
-    "ransone-as-a-patient-of-kit-green-1977": {
-      "attestation": 0.75,
-      "score": 1.5,
-      "tier": "told-once",
-      "profile": {
-        "independent_tellers": 1,
-        "firsthand": 0,
-        "official_records": 0,
-        "official_conclusions": 0,
-        "journalist": 0,
-        "secondhand": 1,
-        "researcher": 0,
-        "host": 0,
-        "documents": 0,
-        "credited_documents": 1,
-        "repetitions": 0,
-        "contradicted": false,
-        "strongest_kind": "secondhand",
-        "tellers": [
-          "greg-malatzi"
-        ],
-        "episodes": [
-          "wE_hmeP-Q30"
-        ]
-      }
-    },
     "ransone-predicts-a-rocket-launch-failure-1977": {
       "attestation": 0.25,
       "score": 0.5,
@@ -149982,7 +149930,7 @@
         ]
       }
     },
-    "swedish-1970s-ufo-photographers-admitted-faking-sunstrom-hol": {
+    "swedish-1970s-ufo-photographers-admitted-faking-all-but-one": {
       "attestation": 1.0,
       "score": 2.0,
       "tier": "told-once",
@@ -168711,7 +168659,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "juliet-byron"
+          "an-epstein-accuser-name-uncertain"
         ],
         "episodes": [
           "51N8OxqZIWY"
@@ -174060,7 +174008,7 @@
         "contradicted": false,
         "strongest_kind": "firsthand",
         "tellers": [
-          "juliet-byron"
+          "an-epstein-accuser-name-uncertain"
         ],
         "episodes": [
           "51N8OxqZIWY"

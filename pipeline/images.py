@@ -26,7 +26,8 @@ person picture, a person picture the story's tellers do not allow, a stand-in th
 whose `image_url` already has a sidecar under the owner (or under the story's id or aliases) is
 `kept`; the others are downloaded (urllib, with a descriptive User-Agent), resized and converted
 in memory with macOS ImageIO (`encode`), and written under the resolved owner with the next free `n`, one
-line printed per image. A download that is neither a JPEG, a PNG nor a GIF is refused before ImageIO; a GIF (a
+line printed per image, counted against the manifest (`12/207`). A 429 is waited out for as long as its Retry-After
+asks (`throttle_wait`). A download that is neither a JPEG, a PNG nor a GIF is refused before ImageIO; a GIF (a
 scanned page on Commons, often) is converted to a JPEG, so a stored file is always a JPEG or a PNG. A failed
 download or conversion raises with the URL (and the HTTP status where there is one); with `--keep-going` the run
 goes on to the next entry, lists the failures at the end and exits 1.
@@ -53,6 +54,7 @@ import argparse
 import ctypes
 import datetime as dt
 import http.client
+import itertools
 import json
 import re
 import struct
@@ -400,13 +402,14 @@ def blocks(root: Root, stories: dict, story_alias: dict[str, str], people: dict)
 # ---------- ingest ----------
 
 DOWNLOAD_PAUSE_S = 2.0  # Wikimedia answers 429 to a burst of thumbnail requests
-THROTTLE_WAITS_S = (30, 90, 180)  # after a 429, the waits before each new try; then the download fails
+THROTTLE_WAITS_S = (30, 90, 180)  # after a 429 that names no wait of its own, the waits before each new try; then the download fails
 
 # ---------- the network (both fetching stages, sources.py too) ----------
 # A run behind a network allowlist names the hosts it may reach; the allowlist's proxy refuses every other.
 # `hosts` and `sources.hosts` print a run's list from the same URLs the run fetches.
 REDIRECT_HOSTS = {  # the hosts a URL's host is known to redirect to, added to a run's list
     "commons.wikimedia.org": ("thumb.wikimedia.org", "upload.wikimedia.org"),  # Special:FilePath, with and without ?width
+    "archive.org": ("*.us.archive.org",),  # /download/ answers from a storage node that changes from one request to the next
 }
 PROXY_REFUSAL_HEADER = ("X-Proxy-Error", "blocked-by-allowlist")  # the proxy's answer to a plain-http host it refuses
 PROXY_REFUSAL_TUNNEL = "Tunnel connection failed: 403"  # its answer to an https host it refuses
@@ -496,6 +499,14 @@ def request_url(url: str) -> str:
     return urllib.parse.quote(url, safe=":/?=&%,()'!*;+@~$#")
 
 
+def throttle_wait(retry_after: str | None, default: float) -> float:
+    """The seconds to wait after a 429: what its Retry-After header asks for and one more, at most the longest wait
+    of `THROTTLE_WAITS_S`; `default` when it names no number of seconds."""
+    if retry_after is None or not retry_after.strip().isdigit():
+        return default
+    return min(int(retry_after) + 1, THROTTLE_WAITS_S[-1])
+
+
 def download(url: str) -> bytes:
     for wait in THROTTLE_WAITS_S + (None,):
         try:
@@ -503,6 +514,8 @@ def download(url: str) -> bytes:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 429 and wait is not None:
+                wait = throttle_wait(e.headers.get("Retry-After"), wait)
+                print(f"throttled, waiting {wait:g} s: {url}", flush=True)
                 time.sleep(wait)
                 continue
             raise SystemExit(f"download failed: {url}: HTTP {e.code} {e.reason}")
@@ -821,7 +834,12 @@ def main(argv: list[str] | None = None) -> int:
     if a.hosts:
         print(json.dumps(hosts(Root(a.root), load_json(a.manifest), from_root)))
         return 0
-    _, failures = ingest(Root(a.root), load_json(a.manifest), keep_going=a.keep_going, from_root=from_root)
+    entries = load_json(a.manifest)
+    count = itertools.count(1)
+
+    def echo(line: str) -> None:  # one line an entry, so the count is the run's progress
+        print(f"{next(count)}/{len(entries)}  {line}", flush=True)
+    _, failures = ingest(Root(a.root), entries, keep_going=a.keep_going, echo=echo, from_root=from_root)
     if failures:
         print(f"images: {len(failures)} download(s) failed:", file=sys.stderr)
         for f in failures:

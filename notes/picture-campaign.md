@@ -25,7 +25,7 @@ Prefer a striking, legible picture to a dull exact one when both are honest: it 
 For each story return a `pick` and an `alternate`, two different photographs. No photograph may appear twice anywhere in your answer. Stories in your batch belong together, so plan the whole set first: give each its own object, spot or angle.
 
 ### Hard rules
-- **Honest captions.** One or two plain sentences: what the photograph shows and when, then how it relates to the story ("the account is told of ..."). Never state that the story happened. A picture that is not of the very thing, place, document, person or subject of the story is a stand-in: set `"stand_in": true` and say in the caption what it really shows and that it stands in, using the words "stands in for". An artwork of the story's own subject is not a stand-in; a later artist's picture says who made it and when. No em dashes.
+- **Honest captions.** One or two plain sentences: what the photograph shows and when, then how it relates to the story ("the account is told of ..."). Never state that the story happened. A picture that is not of the very thing, place, document, person or subject of the story is a stand-in: set `"stand_in": true` and say in the caption what it really shows and that it stands in, using the words "stands in for", with the picture as the subject so that a plural needs no second sentence ("The picture stands in for the interviews the account describes."). An artwork of the story's own subject is not a stand-in; a later artist's picture says who made it and when. No em dashes.
 - **Stand-ins are free-licensed only, never show an identifiable face, and are never kind `person`.**
 - **People.** Kind `person` needs a free licence and `independent_tellers` of 2 or more, or the person shown among `tellers`; put their person id in `person` (a file name in `data/people/`, without `.json`; if they have none, their name). Only someone the story itself is about, and only where the story does not accuse them of a crime or wrongdoing. For any other kind, no recognisable living person's face.
 - **Never**: the scene, victim or grave of a death, or a photograph taken in connection with one (several stories concern deaths: use the person's field of work, a document or an instrument); an AI-generated, digitally faked or altered image, or a claimed UFO or alien photograph presented as real (Commons has some: read the file's description and categories); an image of a real person in a made-up situation.
@@ -37,8 +37,8 @@ Wikimedia Commons first, through WebFetch:
 - search: `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=<words>&srnamespace=6&srlimit=20&format=json`, or `https://commons.wikimedia.org/w/index.php?search=<words>&ns6=1`
 - licence, author, date, size: `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url|mime|size&titles=File:<name>&format=json` (several titles joined with `|`)
 - the images of the Wikipedia article on the subject; Commons categories.
-Then NASA, NARA, Library of Congress, DVIDS, government sites, Google Patents, archive.org. WebSearch is a shared, limited resource: your prompt says how many calls the batch may spend (none unless it says so), for a story whose subject you cannot name or place otherwise. If a site throttles you, go on with another story and come back.
-You cannot see pixels: judge a picture by its description, title and categories, and say `"doubt"` where you are unsure what it looks like.
+Then NASA, NARA, Library of Congress, DVIDS, government sites, Google Patents, archive.org. WebSearch is a shared, limited resource: your prompt says how many calls the batch may spend (none unless it says so), for a story whose subject you cannot name or place otherwise. Join titles in one imageinfo call instead of asking for them one by one. When a site answers 429, wait the seconds its Retry-After names before the next request to it: another story on the same site is throttled too.
+Judge a picture by its description, title and categories, or fetch a small thumbnail and look at it; say `"doubt"` where you are unsure what it looks like.
 
 ### Answer
 One fenced JSON block, a list with one object per story in batch order:
@@ -49,6 +49,13 @@ where E is
 For a Commons file `image_url` is `https://commons.wikimedia.org/wiki/Special:FilePath/<File_name_with_underscores>?width=1280` (`?width=480` for fair use) and `source` is `https://commons.wikimedia.org/wiki/File:<File_name>`; percent-encode special characters. For another host, `image_url` is the direct file and `source` the page it is on. `credit` is the Artist field as it stands, else the Source field.
 A range or a decade goes into the caption in words, never into `date`.
 After the block, two lines: `Stand-ins: N of M`, and `WebSearch calls: N`.
+
+## Running a wave
+
+- A scout's final message is capped at 6,000 characters, which the JSON form above passes at about four stories. Give the wave a compact line form (a line per picture: story number, file name, kind, caption of at most 110 characters, doubt) and batches of at most 12, and build the manifest from the lines with a script.
+- Compare each scout's picks and alternates with every batch already chosen as the answer arrives, before a contact sheet is made: scouts cannot see each other's picks.
+- Build the contact sheets one after another, never side by side: Wikimedia throttles the previews too.
+- The download prints its count (`12/207`) and its waits. Report progress from that count, never from a count of files in the folder.
 
 ## State
 

@@ -1027,6 +1027,9 @@ def image_ingest_problems(root: Root) -> list[str]:
         except SystemExit as x:
             if "HTTP 404" not in str(x) or "gone.jpg" not in str(x):
                 out.append(f"expect: a failed download raised {x!s}, expected the URL and the HTTP status")
+        waits = [images.throttle_wait(v, 30) for v in ("14", None, "Wed, 21 Oct 2026 07:28:00 GMT", "9999")]
+        if waits != [15, 30, 30, images.THROTTLE_WAITS_S[-1]]:
+            out.append(f"expect: throttle_wait gave {waits}, expected the header's seconds and one more, the default twice, the longest wait")
         lines, failures = images.ingest(root, [gone, later], fetch=fetch, echo=quiet, keep_going=True)
         if len(failures) != 1 or not (made_dir / "2.json").exists():
             out.append(f"expect: images.ingest with keep_going listed {failures} and wrote {sorted(p.name for p in made_dir.iterdir())}, expected one failure and 2.json")

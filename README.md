@@ -80,7 +80,8 @@ first `action: list, scope: files`, then `action: read` of the page, then the pu
 To publish the public copy: it is the folder `nhi-timeline/` of the band site's checkout, linked from no menu, and holds
 only what `public` writes. After `build` and a commit, run `.venv/bin/python -m pipeline.public --out <folder>` where
 exactly the hosts `.venv/bin/python -m pipeline.public --hosts` prints are allowed (a rebuild of a folder that holds
-three.js already fetches nothing), with the folder in that checkout as `<folder>`; then commit there. A
+three.js already fetches nothing), with the folder in that checkout as `<folder>`; walk that build in the browser (`tests/walk.mjs <out folder>
+--site=<folder>`, The page) and look at the pictures; then commit there. Once it is live, fetch every file and compare it with the build. A
 rebuild writes only the files that changed and removes those no longer in it. The stage needs `cwebp` on the path in the
 version it names. It writes the page with its own title and no `kit/` scripts, three.js from the folder itself, the
 free-licensed pictures as WebP copies of at most `PICTURE_PX`, and `legal/` from `site/public/legal.html`; then it reads the folder back and exits non-zero on

@@ -4,7 +4,7 @@
 //   CHROME_LAUNCHER_DIR=<folder of chrome.mjs> node tests/walk.mjs <out folder> [stop,stop,...] [--site=<folder>]
 //
 // Serves site/ itself (or the folder --site names, such as a public build of pipeline.public) on a free loopback port and stops it at the end. Writes <out>/<stop>.png and <out>/walk.json.
-// A stop is an entry of STOPS below: a hash to open the page with, a viewport, and steps (click, key, hold, type, wheel,
+// A stop is an entry of STOPS below: a hash to open the page with, a viewport, and steps (click, key, down, up, hold, type, wheel,
 // wait, and expect: a line of JavaScript that must hold in the page). With no list, every stop is walked. Exit 1 when the page logged an error, showed its
 // failure screen, or drew more than DRAWS_MAX calls a frame.
 import { createServer } from "node:http";
@@ -34,10 +34,14 @@ const PAD_CLEAR = `(() => { const p = document.getElementById("pad").getBounding
 const FRAMED = `(() => { const f = document.getElementById("framing"), p = f.parentElement; return f.textContent === "Stories, not facts." && f.offsetWidth > 0 && f.offsetWidth <= p.clientWidth; })()`;
 const TOLD = [["wait", 2500], ["expect", FRAMED], ["expect", "/^A story as told, not a fact\\. Told by .+\\.$/.test(document.querySelector('#panel h2').previousElementSibling.textContent)"],
   ["click", "#btn-about"], ["expect", "!document.getElementById('about').hidden"], ["click", "#about-close"]];
+// a glide under way: which way the status line says it flies, and the year it has reached
+const GLIDES = (way, year) => `document.getElementById("status").textContent.startsWith("flying ${way},") && parseInt(document.getElementById("year").textContent) ${year}`;
 const STOPS = {
   welcome:   { hash: "", steps: [] },
   entrance:  { hash: "nohint", steps: [] },
   flight:    { hash: "nohint", steps: [["hold", "KeyW", 4000]], measure: "hold" },
+  glide:     { hash: "nohint&year=1963", steps: [["down", "Shift"], ["key", "Space"], ["up", "Shift"], ["wait", 3000], ["expect", GLIDES("back", "< 1963")],
+    ["down", "Shift"], ["key", "Space"], ["up", "Shift"], ["wait", 7000], ["expect", GLIDES("on", "> 1963")], ["key", "Space"], ["wait", 200], ["expect", "document.getElementById('status').textContent === ''"]] },   // Shift+Space glides back in time, then turns round; Space pauses
   roswell:   { hash: "nohint&year=1947", steps: [["wait", 1500]], measure: true },
   hastings:  { hash: "nohint&story=robert-hastings-interviews-on-ufos-at-nuclear-bases-1940", steps: [["wait", 2500], ["key", "Escape"], ["hold", "KeyS", 700]] },   // his neighbours once showed one photograph three times
   modern:    { hash: "nohint&year=2017", steps: [["wait", 1500]], measure: true },
@@ -122,6 +126,8 @@ try {
         if (op === "wait") await wait(a);
         else if (op === "click") await page.click(a);
         else if (op === "key") await page.keyboard.press(a);
+        else if (op === "down") await page.keyboard.down(a);
+        else if (op === "up") await page.keyboard.up(a);
         else if (op === "hold") { await page.keyboard.down(a); await wait(b); if (S.measure === "hold") Object.assign(row, await measure()); await page.screenshot({ path: join(out, name + ".png") }); await page.keyboard.up(a); }
         else if (op === "type") await page.keyboard.type(a, { delay: 30 });
         else if (op === "hover") await page.mouse.move(a, b);

@@ -347,7 +347,7 @@
     // ---------- flight ----------
     const START = { pos: new THREE.Vector3(0, 0, 19) };
     const fl = { pos: START.pos.clone(), yaw: 0, pitch: 0, vel: new THREE.Vector3(), yawV: 0, pitchV: 0 };
-    let auto = null, glide = false, pendingScroll = 0, tween = null;
+    let auto = null, glide = 0, pendingScroll = 0, tween = null;
     // the map's camera: the point of the chart under the middle of the screen, and the distance to it
     const mv = { x: 0, y: 0, dist: 100, fit: 100, goal: null, vx: 0, vy: 0 };
     let vw = 1, vh = 1, shift = 0, lift = 0;   // the canvas in px, and how far the story panel pushes the picture aside
@@ -389,12 +389,12 @@
     }
     function setMode(m) {
       if (m === mode) return;
-      if (m === "overview") { glide = false; stopAuto(); C.leaveRail(); fl.vel.set(0, 0, 0); mapHome(true); if (selectedSid) mapTo(selectedSid); }
+      if (m === "overview") { glide = 0; stopAuto(); C.leaveRail(); fl.vel.set(0, 0, 0); mapHome(true); if (selectedSid) mapTo(selectedSid); }
       else if (selectedSid) { const P = storyPose(selectedSid); fl.pos.copy(P.pos); fl.yaw = P.yaw; fl.pitch = P.pitch; }
       else if (mv.dist < mv.fit * 0.7) { fl.pos.set(0, 0, -((mv.x / MW + 0.5) * totalLen - 10)); fl.yaw = fl.pitch = 0; }   // back into the tunnel at the time looked at
       mode = m; C.hover(null); C.onSub();
     }
-    function startAuto(pos, yaw, pitch, label) { glide = false; tween = null; C.leaveRail(); auto = { pos, yaw, pitch, label }; setMode("corridor"); }
+    function startAuto(pos, yaw, pitch, label) { glide = 0; tween = null; C.leaveRail(); auto = { pos, yaw, pitch, label }; setMode("corridor"); }
     function stopAuto() { auto = null; tween = null; }
     function storyPose(sid) {
       const p = nodes.get(sid).tun, pos = new THREE.Vector3(p.x * 0.45, p.y * 0.45, p.z + 8);
@@ -422,7 +422,7 @@
       // the velocity term peaks at a third of the move, so free-flight momentum fades out over about 0.3 s
       const m0 = fl.vel.clone().multiplyScalar(dur); const cap = 2 + dist * 0.6; if (m0.length() > cap) m0.setLength(cap);
       tween = { p0: fl.pos.clone(), p1: pose.pos, m0, y0: fl.yaw, y1: pose.yaw, my: fl.yawV * dur, q0: fl.pitch, q1: pose.pitch, mq: fl.pitchV * dur, t: 0, dur };
-      auto = null; glide = false; pendingScroll = 0; setMode("corridor");
+      auto = null; glide = 0; pendingScroll = 0; setMode("corridor");
     }
     function stepTween(dt) {
       const T = tween; T.t += dt; const s = Math.min(1, T.t / T.dur);
@@ -550,8 +550,9 @@
       if (c === "KeyC") { setAngleMode(angleMode === "kind" ? "region" : "kind"); return true; }
       if (c === "Space") {
         e.preventDefault();
-        if (mode === "overview") return true;
-        if (auto || tween) { stopAuto(); glide = false; } else if (!C.onRail()) glide = !glide;
+        if (mode === "overview" || e.repeat) return true;   // a held key is one press
+        if (auto || tween) { stopAuto(); glide = 0; }
+        else if (!C.onRail()) glide = e.shiftKey ? (glide < 0 ? 1 : -1) : glide ? 0 : 1;   // with Shift it turns the glide round, or starts one back in time
         if (glide) setMode("corridor");
         C.usedOnce(); return true;
       }
@@ -567,7 +568,7 @@
         if (mode === "overview") { mv.goal = null; return true; }
         auto = null; tween = null;
         if (!c.startsWith("Arrow")) C.leaveRail();   // a flight key leaves the rail; the arrows only look around
-        if (c === "KeyW" || c === "KeyS") glide = false;
+        if (c === "KeyW" || c === "KeyS") glide = 0;
         return true;
       }
       return false;
@@ -792,7 +793,7 @@
         vTarget.y += k("KeyQ") - k("KeyE");
         if (vTarget.lengthSq() > 1) vTarget.normalize();
         vTarget.multiplyScalar(SPEED * (keys.has("Shift") ? 2.5 : 1));
-        if (glide && !auto) vTarget.z -= GLIDE * (keys.has("Shift") ? 2.5 : 1);
+        if (glide && !auto) vTarget.z -= glide * GLIDE * (keys.has("Shift") ? 2.5 : 1);
         fl.vel.lerp(vTarget, damp(5, dt));
         fl.pos.addScaledVector(fl.vel, dt);
         const take = pendingScroll * damp(8, dt); pendingScroll -= take; fl.pos.z -= take;
@@ -803,7 +804,7 @@
         }
         if (tween) stepTween(dt);
         clampFlight();
-        if (glide && fl.pos.z <= -(totalLen - 2.5)) glide = false;
+        if (glide > 0 && fl.pos.z <= -(totalLen - 2.5) || glide < 0 && fl.pos.z >= START.pos.z) glide = 0;
       } else {
         const px = k("ArrowRight") + k("KeyD") - k("ArrowLeft") - k("KeyA"), py = k("ArrowUp") + k("KeyW") - k("ArrowDown") - k("KeyS"), zm = k("KeyE") - k("KeyQ");
         const v = mv.dist * 0.9; mv.vx += (px * v - mv.vx) * damp(9, dt); mv.vy += (py * v - mv.vy) * damp(9, dt);
@@ -888,7 +889,7 @@
       const rk = ro.year + ro.era;
       if (rk !== lastReadout) { yearEl.textContent = ro.year; eraEl.textContent = ro.era; lastReadout = rk; }
       const stop = C.touch ? "Glide" : "Space";
-      const st = auto ? "" : glide ? "flying on, " + stop + " pauses" : "";
+      const st = auto ? "" : glide ? (glide > 0 ? "flying on, " : "flying back, ") + stop + " pauses" : "";
       if (st !== lastStatus) { statusEl.textContent = st; statusEl.style.display = st ? "inline-block" : "none"; lastStatus = st; }
 
       C.renderer.render(scene, camera);
@@ -928,7 +929,7 @@
     }
 
     return {
-      name: "corridor", sub: () => mode === "overview" ? "map" : "tunnel", setSub: m => setMode(m === "map" ? "overview" : "corridor"), glide: () => { setMode("corridor"); if (!C.onRail()) glide = true; },
+      name: "corridor", sub: () => mode === "overview" ? "map" : "tunnel", setSub: m => setMode(m === "map" ? "overview" : "corridor"), glide: () => { setMode("corridor"); if (!C.onRail()) glide = 1; },
       activate() { active = true; requestAnimationFrame(resizeMinimap); },
       deactivate() { active = false; heads.hidden = true; keys.clear(); dragging = null; touches.clear(); twoF = null; },
       blur() { keys.clear(); },
